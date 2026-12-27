@@ -5,7 +5,8 @@ the full text of every retrieved passage. Neither may be redistributed (see THIR
 writes a copy of each finished run with
 
   removed   `prompts` (question text), and `ctx.text` of every passage; `ctx.title` where the passage has no
-            retriever id (the web-search passages of the *_w_gs files, whose rights are unknown)
+            retriever id (the web-search passages of the *_w_gs files; the articles of those that an answer
+            quotes are listed by quoted_passage_titles.py)
   kept      everything the model generated or the script computed: final answers, per-passage answers, saved
             scores, relevance / support / utility / sequence signals and their token probabilities, the
             pre-retrieval answer, the saved 0/1 metric, and each passage's position, retriever id, title and

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite the paper below."
+message: "If you use this repository, please cite the paper below. The MIT licence covers the code only; see NOTICE."
 title: "Code and outputs for: A Reproducibility Study of Self-RAG"
 type: software
 authors:

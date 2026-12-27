@@ -116,7 +116,7 @@ into its result file. Each run also holds `withheld` (below), `answers_with_pass
 `answers_with_question`: of the 365,927 released answers of the 96 retrieval runs, 23,910 (6.5%) contain a
 verbatim span of 60 or more characters of the passages in their prompt (at most 10.5% in one run), and 8,177 of
 all 647,199 released answers of these three folders repeat their own question. In the second configuration on the PopQA and
-7,313-question TriviaQA files five of the ten passages have no stated source.
+7,313-question TriviaQA files up to five of the ten passages have no retriever identifier; `quoted_passage_titles.csv` names the articles of those that an answer quotes.
 
 #### Third configuration
 
@@ -247,9 +247,10 @@ passage answer holds a span of its passage when it contains 60 or more consecuti
   of Table 2 it is 6,776 of 422,090 (3,851 and 2,925); on PubHealth and ARC-Challenge none.
   `tables/content_counts.txt` has every run. In the long-form files, 57 to 68 of the 9,429 removed strings of 40 or more
 characters per 7B configuration, and 86 and 83 of about 9,430 in the two 13B configurations, are equal to a span of
-generated text: passage summaries and passage extracts that
-the evaluation file carries (the longest 436 characters) and, in the released-behaviour run, four gold answers
-(the longest 321 characters) that the model reproduced, presumably from the passage. These are model outputs and
+generated text: mostly passage summaries and passage extracts that the evaluation file carries (the longest 436 characters).
+By the 60-character rule the overlap is larger: of the 948 final answers, 376 to 383 in the 7B configurations and 398 in
+the 13B ones share a span with one of their five passages, and 118 to 122 (7B) and 140 to 141 (13B) with an ASQA
+reference answer. At most three final answers per run contain a whole reference answer. These are model outputs and
 were kept; anyone who needs outputs free of passage text should filter on length of overlap with the passages.
 
 ## Terms for model outputs
@@ -273,10 +274,12 @@ it was fine-tuned from. The Meta Llama 3 Community License (version release date
 `https://dev.meta.ai/llama/llama3/license/` on 2026-12-25) has no general bar on sharing outputs. Its Section
 1.b.v says: "You will not use the Llama Materials or any output or results of the Llama Materials to improve any
 other large language model (excluding Meta Llama 3 or derivative works thereof)." Its naming and notice duties
-(Section 1.b.i and 1.b.iii) fall on those who distribute the Llama Materials or a model built with them; this
-repository distributes neither. Anyone using the `arm3` files should observe the restriction on outputs.
+(Section 1.b.i and 1.b.iii) fall on those who distribute the Llama Materials, a product or service that uses them, or a model built with them. We read a set of
+saved outputs as none of these. Anyone using the `arm3` files should observe the restriction on outputs.
 
 ## Attribution for quoted passage text and repeated questions
+
+`per_question/` is not under the MIT licence of this repository (`NOTICE`).
 
 The questions that some answers repeat come from PopQA (Mallen et al., 2023; source repository under the MIT
 licence), TriviaQA (Joshi et al., 2017; its repository states Apache-2.0 for code and data, and the dataset's home
@@ -285,15 +288,28 @@ Toni, 2020; repository under the MIT licence) and ARC-Challenge (Clark et al., 2
 `https://creativecommons.org/licenses/by-sa/4.0/`). A repeated ARC-Challenge question stays under CC BY-SA 4.0.
 Each answer file names its evaluation file, and `ids` names the question.
 
-Generated answers can reproduce text of the passage they were written from (counts above). The passages that
-carry a retriever identifier are text of English Wikipedia, as split into passages by the DPR project and
-retrieved by the Self-RAG and ALCE authors; the original paper names Wikipedia snapshots of 2018 and of December
-2020. Wikipedia's text is available under the Creative Commons Attribution-ShareAlike License: version 3.0,
+Generated answers can reproduce text of the passage they were written from (counts above). ASQA answers can also reproduce
+text of ASQA reference answers (Stelmakh et al., 2022; repository Apache-2.0, no separate licence stated for the data) and of the
+passage summaries and extracts that ALCE added (Gao et al., 2023; repository MIT, none stated for the data).
+
+The passages that carry a retriever identifier are text of English Wikipedia, retrieved by the Self-RAG and ALCE authors. According to the original
+paper, those for PopQA come from the December 2020 corpus of the Atlas project (Izacard et al., 2022; `github.com/facebookresearch/atlas`,
+which licenses its Wikipedia-derived data under CC BY-SA), and those for the other short-form tasks from a 2018 snapshot. Wikipedia's text is available under the Creative Commons Attribution-ShareAlike License: version 3.0,
 `https://creativecommons.org/licenses/by-sa/3.0/`, from 2009, and version 4.0,
 `https://creativecommons.org/licenses/by-sa/4.0/`, under the terms of use in force since 7 June 2023, so those
 snapshots were published under version 3.0 (`THIRD_PARTY.md`). The article
 each such passage comes from is named by the `title` field beside the answer (`ctx.title` in the short-form
 files, `ctx_title` in the ASQA logs, `passage_titles` in the baseline files). The answers are otherwise unmodified model output; any span that quotes a
 Wikipedia passage is an excerpt and stays under CC BY-SA, which the MIT licence of this repository does not
-replace. The passages without a retriever identifier in the `_w_gs` files have no stated source; their titles
-are not released, and answers generated from them can still quote them (`THIRD_PARTY.md`, "Generated answers that quote passages").
+replace.
+
+The passages without a retriever identifier in the `_w_gs` files were added through a web search. The original paper
+(arXiv:2310.11511v1, Appendix B.2) says that it searched English Wikipedia and took the introductory paragraphs of the articles found. We take
+these passages to be those paragraphs: of 700 sampled titles, 698 are articles on English Wikipedia today. The date of the text is not
+stated, so either version of the licence may apply.
+The answer files have no title for them (`title` or `passage_titles` is empty). `quoted_passage_titles.csv` names the article for every such
+passage that a released answer quotes: evaluation file, row, question identifier, position in the passage list and title. The article
+"Edward Corser" is at `https://en.wikipedia.org/wiki/Edward_Corser`, and so on.
+
+The restriction of the Llama licences above is Meta's condition on model outputs. We do not apply it to the quoted Wikipedia or
+ARC-Challenge text itself, which anyone may reuse under CC BY-SA.

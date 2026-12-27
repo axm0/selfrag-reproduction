@@ -10,7 +10,7 @@ passage. This script counts both, by stated rules, in the released short-form fi
              fewer than 20 characters are not counted
   span       a passage answer of a Self-RAG run contains 60 or more consecutive characters of the text of the
              passage it was written from; counted separately for passages with a retriever identifier (Wikipedia)
-             and without one (the web-search passages of the two *_w_gs files, whose source is not stated)
+             and without one (the web-search passages of the two *_w_gs files)
 
 Texts counted: for a Self-RAG run every passage answer and the pre-retrieval answer of every question (the final
 answer is one of these); for a baseline run every released answer. An answer that is withheld for identifier-like

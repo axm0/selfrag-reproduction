@@ -2618,7 +2618,7 @@ DECISION_SUMS = {  # run: entries, questions retrieved for, sum of the logged lo
     C13_WS2: (987, 987, -7642.613573, -9667.179972, -13133.953409),         # two GPUs: other low digits
     C13_ENV1: (987, 987, -7641.579618, -9666.53273, -13132.714369),         # three packages changed, one GPU: the sums of the original run
 }
-MANIFEST_COUNT = (359,)     # files listed in MANIFEST.sha256 when this kit was last keyed (verify/make_manifest.py)
+MANIFEST_COUNT = (360,)     # files listed in MANIFEST.sha256 when this kit was last keyed (verify/make_manifest.py)
 EIGHT = [r for r in TEN if r not in (TQF, TQF13)]     # the eight published numbers, the two TriviaQA ones on the _w_gs file
 EIGHT_F = [TQF if r == TQW else TQF13 if r == TQW13 else r for r in EIGHT]   # the same with TriviaQA on the 11,313-row file
 

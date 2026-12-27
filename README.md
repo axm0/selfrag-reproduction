@@ -51,10 +51,12 @@ The other 58 checks need the evaluation files. Rerunning the models needs a GPU.
 | `data/` | file hashes only |
 | `docs/` | [which command makes which table](docs/reproducing.md) and [other behaviours of the official code](docs/code_behaviours.md) |
 
+**The answers in `outputs/per_question/` are not MIT.** Meta's licences say Llama outputs may not be used to improve other language
+models. See [NOTICE](NOTICE).
+
 ## Data and licence
 
-Our code is MIT. The datasets and model weights are not included. The model outputs have their own terms: they may not be used to
-improve other language models, and passages they quote from Wikipedia stay under CC BY-SA. See
+Our code is MIT. The datasets and model weights are not included. Passages that the answers quote from Wikipedia stay under CC BY-SA. See
 [outputs/README.md](outputs/README.md) and [THIRD_PARTY.md](THIRD_PARTY.md). Baseline answers that looked like someone's contact
 details or account were removed; their scores are kept.
 
