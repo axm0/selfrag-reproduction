@@ -1,0 +1,110 @@
+{
+ "inputs": {
+  "pinned": {
+   "file": "tok_old.json",
+   "sha256": "4f5704ef2129f1476f3db2a30b8ecf5ecf2663d58086e313aaa4290569d53ebc"
+  },
+  "current": {
+   "file": "tok_new.json",
+   "sha256": "d783c8b7b949c1c41d1a4bf2f6ecfaedd462d4f859f2c4489b2f0594c3e8fe54"
+  }
+ },
+ "pinned": {
+  "transformers": "4.36.2",
+  "tokenizer_class": "LlamaTokenizerFast",
+  "is_fast": true,
+  "vocab": 32016,
+  "n_prompts": 2200,
+  "n_tokens": 354430,
+  "sha256_ids": "3e62b039dbddcdb02ca0136c49cc4445c65aea43653f25d702d341cf8f42c046",
+  "reflection_ids": {
+   "[No Retrieval]": 32000,
+   "[Retrieval]": 32001,
+   "[Continue to Use Evidence]": 32002,
+   "[Irrelevant]": 32003,
+   "[Relevant]": 32004,
+   "<paragraph>": 32005,
+   "</paragraph>": 32006,
+   "[Utility:1]": 32007,
+   "[Utility:2]": 32008,
+   "[Utility:3]": 32009,
+   "[Utility:4]": 32010,
+   "[Utility:5]": 32011,
+   "[Fully supported]": 32012,
+   "[Partially supported]": 32013,
+   "[No support / Contradictory]": 32014
+  },
+  "all_special_tokens": [
+   "<s>",
+   "</s>",
+   "<unk>",
+   "<pad>",
+   "[No Retrieval]",
+   "[Retrieval]",
+   "[Continue to Use Evidence]",
+   "[Irrelevant]",
+   "[Relevant]",
+   "<paragraph>",
+   "</paragraph>",
+   "[Utility:1]",
+   "[Utility:2]",
+   "[Utility:3]",
+   "[Utility:4]",
+   "[Utility:5]",
+   "[Fully supported]",
+   "[Partially supported]",
+   "[No support / Contradictory]"
+  ],
+  "decode_skip_true": " world",
+  "decode_skip_false": "[Irrelevant]  world</paragraph>[No Retrieval][Retrieval]</s>"
+ },
+ "current": {
+  "transformers": "5.25.1",
+  "tokenizer_class": "LlamaTokenizer",
+  "is_fast": true,
+  "vocab": 32016,
+  "n_prompts": 2200,
+  "n_tokens": 355555,
+  "sha256_ids": "f41625dddf5ed1bf96ee6d3b344a5aa7d3ba6903b9987bac3e02f9e962d72448",
+  "reflection_ids": {
+   "[No Retrieval]": 32000,
+   "[Retrieval]": 32001,
+   "[Continue to Use Evidence]": 32002,
+   "[Irrelevant]": 32003,
+   "[Relevant]": 32004,
+   "<paragraph>": 32005,
+   "</paragraph>": 32006,
+   "[Utility:1]": 32007,
+   "[Utility:2]": 32008,
+   "[Utility:3]": 32009,
+   "[Utility:4]": 32010,
+   "[Utility:5]": 32011,
+   "[Fully supported]": 32012,
+   "[Partially supported]": 32013,
+   "[No support / Contradictory]": 32014
+  },
+  "all_special_tokens": [
+   "<s>",
+   "</s>",
+   "<unk>",
+   "<pad>"
+  ],
+  "decode_skip_true": "[Irrelevant]  world</paragraph>[No Retrieval][Retrieval]",
+  "decode_skip_false": "[Irrelevant]  world</paragraph>[No Retrieval][Retrieval]</s>"
+ },
+ "special_tokens": {
+  "pinned": 19,
+  "current": 4
+ },
+ "reflection_token_ids_equal": true,
+ "questions": 200,
+ "pre_retrieval_prompts": {
+  "n": 200,
+  "same_ids": 200
+ },
+ "passage_prompts": {
+  "n": 2000,
+  "same_ids": 0,
+  "different_ids": 2000
+ }
+}

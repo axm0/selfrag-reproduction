@@ -1,0 +1,342 @@
+{
+ "thresholds": [
+  0.0,
+  0.1,
+  0.5,
+  0.7
+ ],
+ "published": {
+  "PubHealth": {
+   "frequency": [
+    1.0,
+    1.0,
+    0.16,
+    0.0
+   ],
+   "normalised_accuracy": {
+    "step_0.005": [
+     1.0,
+     1.0,
+     0.9851,
+     0.9905
+    ],
+    "step_0.00667": [
+     1.0,
+     1.0,
+     0.9801,
+     0.9873
+    ]
+   }
+  },
+  "PopQA": {
+   "frequency": [
+    1.0,
+    1.0,
+    0.6,
+    0.1999
+   ],
+   "normalised_accuracy": {
+    "as_printed": [
+     1.0,
+     0.8897,
+     0.7523,
+     0.4437
+    ]
+   }
+  }
+ },
+ "runs": {
+  "PubHealth": {
+   "released 7B": {
+    "n": 987,
+    "run": "pc_run/out2/pubhealth",
+    "fallback": "pod_run/out/pubhealth_noret",
+    "retrieved_at_0.2_in_the_run": 987,
+    "code_rule_share": [
+     100.0,
+     100.0,
+     9.22,
+     0.0
+    ],
+    "code_rule_count": [
+     987,
+     987,
+     91,
+     0
+    ],
+    "code_rule_max_gap_to_published": 6.78,
+    "code_rule_accuracy": [
+     71.94,
+     71.94,
+     70.52,
+     70.11
+    ],
+    "code_rule_normalised_accuracy": [
+     1.0,
+     1.0,
+     0.9803,
+     0.9746
+    ],
+    "paper_rule_share": [
+     100.0,
+     99.19,
+     90.78,
+     82.37
+    ],
+    "paper_rule_count": [
+     987,
+     979,
+     896,
+     813
+    ],
+    "paper_rule_max_gap_to_published": 82.37,
+    "paper_rule_accuracy": [
+     71.94,
+     71.63,
+     71.53,
+     70.42
+    ],
+    "paper_rule_normalised_accuracy": [
+     1.0,
+     0.9958,
+     0.9944,
+     0.9789
+    ]
+   },
+   "released 13B": {
+    "n": 987,
+    "run": "pod_run/out/pubhealth_13b",
+    "fallback": "pre-retrieval answer of the same run",
+    "retrieved_at_0.2_in_the_run": 987,
+    "code_rule_share": [
+     100.0,
+     100.0,
+     7.29,
+     0.0
+    ],
+    "code_rule_count": [
+     987,
+     987,
+     72,
+     0
+    ],
+    "code_rule_max_gap_to_published": 8.71,
+    "code_rule_accuracy": [
+     76.39,
+     76.39,
+     73.25,
+     72.34
+    ],
+    "code_rule_normalised_accuracy": [
+     1.0,
+     1.0,
+     0.9589,
+     0.9469
+    ],
+    "paper_rule_share": [
+     100.0,
+     99.59,
+     92.4,
+     85.41
+    ],
+    "paper_rule_count": [
+     987,
+     983,
+     912,
+     843
+    ],
+    "paper_rule_max_gap_to_published": 85.41,
+    "paper_rule_accuracy": [
+     76.39,
+     76.39,
+     75.28,
+     74.67
+    ],
+    "paper_rule_normalised_accuracy": [
+     1.0,
+     1.0,
+     0.9854,
+     0.9775
+    ]
+   },
+   "other checkpoint (Llama-3 8B)": {
+    "n": 987,
+    "run": "pod_run/replication/arm3/out/pubhealth_llama3",
+    "fallback": "pre-retrieval answer of the same run",
+    "retrieved_at_0.2_in_the_run": 200,
+    "code_rule_share": [
+     100.0,
+     29.58,
+     11.65,
+     8.0
+    ],
+    "code_rule_count": [
+     987,
+     292,
+     115,
+     79
+    ],
+    "code_rule_max_gap_to_published": 70.42,
+    "paper_rule_share": [
+     100.0,
+     98.38,
+     88.35,
+     82.07
+    ],
+    "paper_rule_count": [
+     987,
+     971,
+     872,
+     810
+    ],
+    "paper_rule_max_gap_to_published": 82.07
+   }
+  },
+  "PopQA": {
+   "released 7B": {
+    "n": 1399,
+    "run": "pc_run/out2/popqa_adaptive",
+    "fallback": "pc_run/out2/popqa_noret",
+    "retrieved_at_0.2_in_the_run": 1399,
+    "code_rule_share": [
+     100.0,
+     100.0,
+     23.66,
+     0.0
+    ],
+    "code_rule_count": [
+     1399,
+     1399,
+     331,
+     0
+    ],
+    "code_rule_max_gap_to_published": 36.34,
+    "code_rule_accuracy": [
+     55.04,
+     55.04,
+     32.31,
+     28.66
+    ],
+    "code_rule_normalised_accuracy": [
+     1.0,
+     1.0,
+     0.587,
+     0.5208
+    ],
+    "paper_rule_share": [
+     100.0,
+     94.28,
+     76.34,
+     62.54
+    ],
+    "paper_rule_count": [
+     1399,
+     1319,
+     1068,
+     875
+    ],
+    "paper_rule_max_gap_to_published": 42.55,
+    "paper_rule_accuracy": [
+     55.04,
+     54.61,
+     51.39,
+     47.68
+    ],
+    "paper_rule_normalised_accuracy": [
+     1.0,
+     0.9922,
+     0.9338,
+     0.8662
+    ]
+   },
+   "released 13B": {
+    "n": 1399,
+    "run": "pod_run/out/popqa_13b",
+    "fallback": "pre-retrieval answer of the same run",
+    "retrieved_at_0.2_in_the_run": 1399,
+    "code_rule_share": [
+     100.0,
+     100.0,
+     18.08,
+     0.0
+    ],
+    "code_rule_count": [
+     1399,
+     1399,
+     253,
+     0
+    ],
+    "code_rule_max_gap_to_published": 41.92,
+    "code_rule_accuracy": [
+     55.9,
+     55.9,
+     30.16,
+     25.16
+    ],
+    "code_rule_normalised_accuracy": [
+     1.0,
+     1.0,
+     0.5396,
+     0.4501
+    ],
+    "paper_rule_share": [
+     100.0,
+     99.64,
+     81.77,
+     66.19
+    ],
+    "paper_rule_count": [
+     1399,
+     1394,
+     1144,
+     926
+    ],
+    "paper_rule_max_gap_to_published": 46.2,
+    "paper_rule_accuracy": [
+     55.9,
+     55.83,
+     50.82,
+     45.82
+    ],
+    "paper_rule_normalised_accuracy": [
+     1.0,
+     0.9987,
+     0.9092,
+     0.8197
+    ]
+   },
+   "other checkpoint (Llama-3 8B)": {
+    "n": 1399,
+    "run": "pod_run/replication/arm3/out/popqa_wgs_llama3",
+    "fallback": "pre-retrieval answer of the same run",
+    "retrieved_at_0.2_in_the_run": 884,
+    "code_rule_share": [
+     100.0,
+     73.34,
+     45.25,
+     33.1
+    ],
+    "code_rule_count": [
+     1399,
+     1026,
+     633,
+     463
+    ],
+    "code_rule_max_gap_to_published": 26.66,
+    "paper_rule_share": [
+     100.0,
+     86.92,
+     54.47,
+     39.31
+    ],
+    "paper_rule_count": [
+     1399,
+     1216,
+     762,
+     550
+    ],
+    "paper_rule_max_gap_to_published": 19.32
+   }
+  }
+ }
+}

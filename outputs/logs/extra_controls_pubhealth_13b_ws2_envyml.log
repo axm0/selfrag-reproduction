@@ -1,0 +1,119 @@
+$WORK/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+WARNING 12-26 02:22:03 config.py:467] Casting torch.bfloat16 to torch.float16.
+2026-12-26 02:22:05,028	WARNING utils.py:575 -- Detecting docker specified CPUs. In previous versions of Ray, CPU detection in containers was incorrect. Please ensure that Ray has enough CPUs allocated. As a temporary workaround to revert to the prior behavior, set `RAY_USE_MULTIPROCESSING_CPU_COUNT=1` as an env var before starting Ray. Set the env var: `RAY_DISABLE_DOCKER_CPU_WARNING=1` to mute this warning.
+2026-12-26 02:22:05,029	WARNING utils.py:587 -- Ray currently does not support initializing Ray with fractional cpus. Your num_cpus will be truncated from 44.2 to 44.
+2026-12-26 02:22:06,151	INFO worker.py:1724 -- Started a local Ray instance.
+INFO 12-26 02:22:07 llm_engine.py:73] Initializing an LLM engine with config: model='selfrag/selfrag_llama2_13b', tokenizer='selfrag/selfrag_llama2_13b', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=2, quantization=None, enforce_eager=False, seed=0)
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+INFO 12-26 02:22:43 llm_engine.py:223] # GPU blocks: 2398, # CPU blocks: 655
+[36m(RayWorkerVllm pid=4283)[0m [W CUDAGraph.cpp:145] Warning: Waiting for pending NCCL work to finish before starting graph capture. (function operator())
+[36m(RayWorkerVllm pid=4283)[0m INFO 12-26 02:22:45 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+[36m(RayWorkerVllm pid=4284)[0m INFO 12-26 02:23:20 model_runner.py:437] Graph capturing finished in 35 secs.
+[36m(RayWorkerVllm pid=4284)[0m INFO 12-26 02:22:45 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+1it [00:00,  2.69it/s]average: 0.0
+11it [00:04,  2.35it/s]average: 0.7272727272727273
+21it [00:09,  2.26it/s]average: 0.7619047619047619
+31it [00:13,  2.36it/s]average: 0.6774193548387096
+41it [00:17,  2.21it/s]average: 0.6829268292682927
+51it [00:22,  2.07it/s]average: 0.7058823529411765
+61it [00:26,  2.72it/s]average: 0.7377049180327869
+71it [00:30,  2.28it/s]average: 0.7464788732394366
+81it [00:34,  2.26it/s]average: 0.7407407407407407
+91it [00:39,  2.13it/s]average: 0.7692307692307693
+101it [00:44,  2.19it/s]average: 0.7623762376237624
+111it [00:48,  2.19it/s]average: 0.7567567567567568
+121it [00:53,  2.16it/s]average: 0.7520661157024794
+131it [00:57,  2.10it/s]average: 0.7633587786259542
+141it [01:02,  2.12it/s]average: 0.7659574468085106
+151it [01:06,  2.10it/s]average: 0.7615894039735099
+161it [01:11,  2.06it/s]average: 0.7639751552795031
+171it [01:16,  2.28it/s]average: 0.7602339181286549
+181it [01:20,  2.15it/s]average: 0.7679558011049724
+191it [01:25,  2.25it/s]average: 0.7696335078534031
+201it [01:29,  2.22it/s]average: 0.7611940298507462
+211it [01:34,  2.13it/s]average: 0.7677725118483413
+221it [01:38,  2.09it/s]average: 0.7737556561085973
+231it [01:43,  2.13it/s]average: 0.7792207792207793
+241it [01:47,  2.06it/s]average: 0.7842323651452282
+251it [01:52,  2.22it/s]average: 0.7848605577689243
+261it [01:56,  2.21it/s]average: 0.7777777777777778
+271it [02:00,  2.26it/s]average: 0.7749077490774908
+281it [02:04,  2.15it/s]average: 0.7722419928825622
+291it [02:09,  2.19it/s]average: 0.7663230240549829
+301it [02:13,  2.80it/s]average: 0.7674418604651163
+311it [02:17,  2.35it/s]average: 0.7717041800643086
+321it [02:20,  2.79it/s]average: 0.7694704049844237
+331it [02:24,  2.69it/s]average: 0.7734138972809668
+341it [02:27,  2.75it/s]average: 0.7683284457478006
+351it [02:31,  2.65it/s]average: 0.7720797720797721
+361it [02:35,  2.47it/s]average: 0.7700831024930748
+371it [02:38,  2.52it/s]average: 0.77088948787062
+381it [02:42,  2.44it/s]average: 0.7716535433070866
+391it [02:46,  3.03it/s]average: 0.7595907928388747
+401it [02:49,  3.15it/s]average: 0.7531172069825436
+411it [02:52,  3.02it/s]average: 0.754257907542579
+421it [02:55,  3.05it/s]average: 0.7553444180522565
+431it [02:58,  2.81it/s]average: 0.7540603248259861
+441it [03:02,  2.82it/s]average: 0.7551020408163265
+451it [03:06,  2.69it/s]average: 0.7583148558758315
+461it [03:09,  2.67it/s]average: 0.7613882863340564
+471it [03:12,  3.02it/s]average: 0.7600849256900213
+481it [03:16,  2.90it/s]average: 0.7546777546777547
+491it [03:19,  2.47it/s]average: 0.7556008146639511
+501it [03:23,  2.79it/s]average: 0.7564870259481038
+511it [03:26,  2.80it/s]average: 0.7553816046966731
+521it [03:29,  2.76it/s]average: 0.7600767754318618
+531it [03:32,  2.74it/s]average: 0.7570621468926554
+541it [03:36,  2.80it/s]average: 0.756007393715342
+551it [03:39,  2.85it/s]average: 0.7549909255898367
+561it [03:43,  2.57it/s]average: 0.7540106951871658
+571it [03:47,  2.63it/s]average: 0.7530647985989493
+581it [03:50,  2.72it/s]average: 0.7521514629948365
+591it [03:54,  2.55it/s]average: 0.751269035532995
+601it [03:58,  2.50it/s]average: 0.7520798668885191
+611it [04:01,  2.42it/s]average: 0.7528641571194763
+621it [04:05,  2.40it/s]average: 0.7520128824476651
+631it [04:09,  2.62it/s]average: 0.751188589540412
+641it [04:12,  2.90it/s]average: 0.750390015600624
+651it [04:16,  2.55it/s]average: 0.7480798771121352
+661it [04:19,  2.79it/s]average: 0.7503782148260212
+671it [04:23,  2.40it/s]average: 0.7526080476900149
+681it [04:26,  2.75it/s]average: 0.7518355359765051
+691it [04:29,  3.18it/s]average: 0.7525325615050651
+701it [04:32,  2.71it/s]average: 0.7517831669044223
+711it [04:36,  2.57it/s]average: 0.7524613220815752
+721it [04:39,  2.79it/s]average: 0.7545076282940361
+731it [04:43,  2.55it/s]average: 0.7551299589603283
+741it [04:46,  2.68it/s]average: 0.7584345479082322
+751it [04:50,  2.50it/s]average: 0.7563249001331558
+761it [04:54,  2.36it/s]average: 0.7568988173455979
+771it [04:57,  2.63it/s]average: 0.7587548638132295
+781it [05:01,  2.31it/s]average: 0.7580025608194623
+791it [05:05,  2.42it/s]average: 0.7585335018963337
+801it [05:09,  2.60it/s]average: 0.7590511860174781
+811it [05:12,  2.36it/s]average: 0.7583230579531443
+821it [05:16,  2.64it/s]average: 0.7600487210718636
+831it [05:19,  2.39it/s]average: 0.7617328519855595
+841it [05:23,  2.74it/s]average: 0.7633769322235434
+851it [05:26,  2.44it/s]average: 0.763807285546416
+861it [05:30,  2.69it/s]average: 0.7630662020905923
+871it [05:33,  2.60it/s]average: 0.764638346727899
+881it [05:37,  2.43it/s]average: 0.7639046538024972
+891it [05:40,  2.59it/s]average: 0.7631874298540965
+901it [05:44,  2.72it/s]average: 0.7658157602663707
+911it [05:47,  2.75it/s]average: 0.7639956092206367
+921it [05:51,  2.79it/s]average: 0.7654723127035831
+931it [05:55,  2.36it/s]average: 0.765843179377014
+941it [05:58,  2.75it/s]average: 0.7651434643995749
+951it [06:02,  2.41it/s]average: 0.7644584647739222
+961it [06:06,  2.51it/s]average: 0.7658688865764828
+971it [06:09,  2.60it/s]average: 0.7662203913491246
+981it [06:14,  2.14it/s]average: 0.764525993883792
+Final result: 0.7629179331306991
+Retrieval Frequencies: 123.375
+[36m(RayWorkerVllm pid=4284)[0m [W CUDAGraph.cpp:145] Warning: Waiting for pending NCCL work to finish before starting graph capture. (function operator())
+[36m(RayWorkerVllm pid=4283)[0m INFO 12-26 02:23:20 model_runner.py:437] Graph capturing finished in 35 secs.

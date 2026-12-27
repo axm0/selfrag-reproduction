@@ -1,0 +1,17 @@
+# never commit: evaluation files, corrected copies of them, retrieved passages, raw run outputs (they contain
+# passage text), weights
+data/*
+!data/*.sha256
+raw_outputs/
+corrected/
+eval_data/
+eval_data.zip
+*.safetensors
+*.bin
+# local
+*.bak_*
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.part

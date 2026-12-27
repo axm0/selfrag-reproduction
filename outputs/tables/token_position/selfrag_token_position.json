@@ -1,0 +1,293 @@
+{
+ "PopQA, released 7B, current stack": {
+  "run": "pod_run/replication/arm2/out/popqa_wgs_7b_new",
+  "n": 1399,
+  "full_text": {
+   "answers_with_any_reflection_token": 1399,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 397,
+   "contain_[Retrieval]_after_answer_text": 397,
+   "contain_[No Retrieval]": 100,
+   "contain_[Continue to Use Evidence]": 112,
+   "first_reflection_token": {
+    "[Utility:5]": 881,
+    "[Retrieval]": 340,
+    "[Continue to Use Evidence]": 102,
+    "[No Retrieval]": 73,
+    "[Utility:1]": 2,
+    "[Utility:4]": 1
+   },
+   "token_before_first_[Retrieval]": {
+    "(none)": 340,
+    "[Continue to Use Evidence]": 54,
+    "[No Retrieval]": 3
+   },
+   "characters_before_first_[Retrieval]": {
+    "min": 5,
+    "median": 73.0,
+    "max": 401
+   },
+   "sentence_ends_before_first_[Retrieval]": {
+    "0": 23,
+    "1": 347,
+    "2": 25,
+    "3": 2
+   }
+  },
+  "first_paragraph": {
+   "answers_with_any_reflection_token": 1397,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 395,
+   "contain_[Retrieval]_after_answer_text": 395,
+   "contain_[No Retrieval]": 94,
+   "contain_[Continue to Use Evidence]": 109,
+   "first_reflection_token": {
+    "[Utility:5]": 881,
+    "[Retrieval]": 338,
+    "[Continue to Use Evidence]": 102,
+    "[No Retrieval]": 73,
+    "(none)": 2,
+    "[Utility:1]": 2,
+    "[Utility:4]": 1
+   },
+   "token_before_first_[Retrieval]": {
+    "(none)": 338,
+    "[Continue to Use Evidence]": 54,
+    "[No Retrieval]": 3
+   },
+   "characters_before_first_[Retrieval]": {
+    "min": 5,
+    "median": 73.0,
+    "max": 401
+   },
+   "sentence_ends_before_first_[Retrieval]": {
+    "0": 23,
+    "1": 345,
+    "2": 25,
+    "3": 2
+   }
+  },
+  "hard_constraint_share_percent": 28.38,
+  "hard_constraint_count": 397,
+  "hard_constraint_count_with_blank_line_cut": 395,
+  "accuracy_percent": {
+   "always_retrieve_(the run)": 55.04,
+   "pre_retrieval_answer_only": 27.81,
+   "hard_constraint_estimate": 34.6,
+   "retrieval_answer_correct_where_hard_constraint_retrieves": 41.31,
+   "pre_retrieval_answer_correct_where_it_does_not": 31.94
+  },
+  "pre_retrieval_answers_same_text_as_pinned_stack": 1366
+ },
+ "PubHealth, released 7B, current stack": {
+  "run": "pod_run/replication/arm2/out/pubhealth_7b_new",
+  "n": 987,
+  "full_text": {
+   "answers_with_any_reflection_token": 987,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 1,
+   "contain_[Retrieval]_after_answer_text": 1,
+   "contain_[No Retrieval]": 0,
+   "contain_[Continue to Use Evidence]": 0,
+   "first_reflection_token": {
+    "[Utility:5]": 986,
+    "[Retrieval]": 1
+   },
+   "token_before_first_[Retrieval]": {
+    "(none)": 1
+   },
+   "characters_before_first_[Retrieval]": {
+    "min": 2,
+    "median": 2.0,
+    "max": 2
+   },
+   "sentence_ends_before_first_[Retrieval]": {
+    "1": 1
+   }
+  },
+  "first_paragraph": {
+   "answers_with_any_reflection_token": 987,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 1,
+   "contain_[Retrieval]_after_answer_text": 1,
+   "contain_[No Retrieval]": 0,
+   "contain_[Continue to Use Evidence]": 0,
+   "first_reflection_token": {
+    "[Utility:5]": 986,
+    "[Retrieval]": 1
+   },
+   "token_before_first_[Retrieval]": {
+    "(none)": 1
+   },
+   "characters_before_first_[Retrieval]": {
+    "min": 2,
+    "median": 2.0,
+    "max": 2
+   },
+   "sentence_ends_before_first_[Retrieval]": {
+    "1": 1
+   }
+  },
+  "hard_constraint_share_percent": 0.1,
+  "hard_constraint_count": 1,
+  "hard_constraint_count_with_blank_line_cut": 1,
+  "accuracy_percent": {
+   "always_retrieve_(the run)": 72.24,
+   "pre_retrieval_answer_only": 70.11,
+   "hard_constraint_estimate": 70.01,
+   "retrieval_answer_correct_where_hard_constraint_retrieves": 0.0,
+   "pre_retrieval_answer_correct_where_it_does_not": 70.08
+  },
+  "pre_retrieval_answers_same_text_as_pinned_stack": 986
+ },
+ "PopQA, released 7B, pinned stack": {
+  "run": "pc_run/out2/popqa_adaptive",
+  "n": 1399,
+  "full_text": {
+   "answers_with_any_reflection_token": 0,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 0,
+   "contain_[Retrieval]_after_answer_text": 0,
+   "contain_[No Retrieval]": 0,
+   "contain_[Continue to Use Evidence]": 0,
+   "first_reflection_token": {
+    "(none)": 1399
+   },
+   "token_before_first_[Retrieval]": {}
+  },
+  "first_paragraph": {
+   "answers_with_any_reflection_token": 0,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 0,
+   "contain_[Retrieval]_after_answer_text": 0,
+   "contain_[No Retrieval]": 0,
+   "contain_[Continue to Use Evidence]": 0,
+   "first_reflection_token": {
+    "(none)": 1399
+   },
+   "token_before_first_[Retrieval]": {}
+  },
+  "hard_constraint_share_percent": 0.0,
+  "hard_constraint_count": 0,
+  "hard_constraint_count_with_blank_line_cut": 0,
+  "accuracy_percent": {
+   "always_retrieve_(the run)": 55.04,
+   "pre_retrieval_answer_only": 27.81,
+   "hard_constraint_estimate": 27.81,
+   "retrieval_answer_correct_where_hard_constraint_retrieves": null,
+   "pre_retrieval_answer_correct_where_it_does_not": 27.81
+  }
+ },
+ "PubHealth, released 7B, pinned stack": {
+  "run": "pc_run/out2/pubhealth",
+  "n": 987,
+  "full_text": {
+   "answers_with_any_reflection_token": 0,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 0,
+   "contain_[Retrieval]_after_answer_text": 0,
+   "contain_[No Retrieval]": 0,
+   "contain_[Continue to Use Evidence]": 0,
+   "first_reflection_token": {
+    "(none)": 987
+   },
+   "token_before_first_[Retrieval]": {}
+  },
+  "first_paragraph": {
+   "answers_with_any_reflection_token": 0,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 0,
+   "contain_[Retrieval]_after_answer_text": 0,
+   "contain_[No Retrieval]": 0,
+   "contain_[Continue to Use Evidence]": 0,
+   "first_reflection_token": {
+    "(none)": 987
+   },
+   "token_before_first_[Retrieval]": {}
+  },
+  "hard_constraint_share_percent": 0.0,
+  "hard_constraint_count": 0,
+  "hard_constraint_count_with_blank_line_cut": 0,
+  "accuracy_percent": {
+   "always_retrieve_(the run)": 71.94,
+   "pre_retrieval_answer_only": 70.01,
+   "hard_constraint_estimate": 70.01,
+   "retrieval_answer_correct_where_hard_constraint_retrieves": null,
+   "pre_retrieval_answer_correct_where_it_does_not": 70.01
+  }
+ },
+ "PopQA, other checkpoint (Llama-3 8B), current stack": {
+  "run": "pod_run/replication/arm3/out/popqa_wgs_llama3",
+  "n": 1399,
+  "full_text": {
+   "answers_with_any_reflection_token": 0,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 0,
+   "contain_[Retrieval]_after_answer_text": 0,
+   "contain_[No Retrieval]": 0,
+   "contain_[Continue to Use Evidence]": 0,
+   "first_reflection_token": {
+    "(none)": 1399
+   },
+   "token_before_first_[Retrieval]": {}
+  },
+  "first_paragraph": {
+   "answers_with_any_reflection_token": 0,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 0,
+   "contain_[Retrieval]_after_answer_text": 0,
+   "contain_[No Retrieval]": 0,
+   "contain_[Continue to Use Evidence]": 0,
+   "first_reflection_token": {
+    "(none)": 1399
+   },
+   "token_before_first_[Retrieval]": {}
+  },
+  "hard_constraint_share_percent": 0.0,
+  "hard_constraint_count": 0,
+  "hard_constraint_count_with_blank_line_cut": 0
+ },
+ "PubHealth, other checkpoint (Llama-3 8B), current stack": {
+  "run": "pod_run/replication/arm3/out/pubhealth_llama3",
+  "n": 987,
+  "full_text": {
+   "answers_with_any_reflection_token": 0,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 0,
+   "contain_[Retrieval]_after_answer_text": 0,
+   "contain_[No Retrieval]": 0,
+   "contain_[Continue to Use Evidence]": 0,
+   "first_reflection_token": {
+    "(none)": 987
+   },
+   "token_before_first_[Retrieval]": {}
+  },
+  "first_paragraph": {
+   "answers_with_any_reflection_token": 0,
+   "begin_with_a_retrieval_token": 0,
+   "begin_with_any_reflection_token": 0,
+   "contain_[Retrieval]": 0,
+   "contain_[Retrieval]_after_answer_text": 0,
+   "contain_[No Retrieval]": 0,
+   "contain_[Continue to Use Evidence]": 0,
+   "first_reflection_token": {
+    "(none)": 987
+   },
+   "token_before_first_[Retrieval]": {}
+  },
+  "hard_constraint_share_percent": 0.0,
+  "hard_constraint_count": 0,
+  "hard_constraint_count_with_blank_line_cut": 0
+ }
+}

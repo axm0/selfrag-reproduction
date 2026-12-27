@@ -1,0 +1,9 @@
+a_run,b_run,n,a,b,diff,dlo,dhi,se,mdd,p,test,gained,lost
+"PopQA, 7B, plain list","PopQA, 7B, _w_gs list (pinned stack, PC)",1399,52.6805,55.0393,-2.35883,-4.00286,-0.714796,0.841634,2.35658,0.00643481,McNemar exact,53,86
+"TriviaQA, 7B, plain list, shared questions","TriviaQA (7,313), 7B, _w_gs list",7313,64.8434,66.1698,-1.32641,-1.99644,-0.642691,0.345481,0.967346,0.000167816,McNemar exact,278,375
+"PopQA, 7B, pinned stack on the H100","PopQA, 7B, _w_gs list (pinned stack, PC)",1399,54.9678,55.0393,-0.0714796,-0.285919,0.142959,0.121294,0.339624,1,McNemar exact,1,2
+"PubHealth, 7B, pinned stack on the H100","PubHealth, 7B (pinned stack, PC)",987,71.9352,71.9352,0,0,0,0,0,1,McNemar exact,0,0
+"PopQA, 7B, current stack","PopQA, 7B, _w_gs list (pinned stack, PC)",1399,55.0393,55.0393,0,-0.643317,0.643317,0.31885,0.892781,1,McNemar exact,10,10
+"PubHealth, 7B, current stack","PubHealth, 7B (pinned stack, PC)",987,72.2391,71.9352,0.303951,-0.303951,1.01317,0.33622,0.941415,0.548828,McNemar exact,7,4
+"PopQA, other checkpoint, retrieval forced","PopQA, other checkpoint, README command",1399,52.6805,41.3867,11.2938,9.57827,13.0093,0.8708,2.43824,6.68628e-43,McNemar exact,162,4
+"PubHealth, other checkpoint, retrieval forced","PubHealth, other checkpoint, README command",987,65.0456,65.0456,0,-1.11449,1.01317,0.547203,1.53217,1,McNemar exact,15,15

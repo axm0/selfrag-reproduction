@@ -1,0 +1,5 @@
+dataset,subset,n,wgs_list,plain_list
+PopQA,selected passage has no retriever identifier,543,42.5414,36.6483
+PopQA,elsewhere,856,62.9673,62.8505
+"TriviaQA (7,313 shared questions)",selected passage has no retriever identifier,2712,61.7257,58.9233
+"TriviaQA (7,313 shared questions)",elsewhere,4601,68.7894,68.333

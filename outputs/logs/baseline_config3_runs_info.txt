@@ -1,0 +1,755 @@
+===== llama2-13b-chat_noret_arc_config3
+name: llama2-13b-chat_noret_arc_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b-chat_noret_arc_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task arc_c --prompt_name llama_chat_prompt --batch_size 100 --choices A\ B\ C\ D 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=3 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b-chat_noret_arc_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 3, NVIDIA A100-SXM4-80GB, GPU-H, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-chat-hf
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_file: $BL/data/eval_data/arc_challenge_processed.jsonl
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+expected_rows: 1172
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T20:52:01Z
+end_utc: 2026-12-26T20:53:01Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.004266211604095563
+result_file: slim rows=1172 raw_sha256=9c6bf2b0551d36dfe941a26424f4b97409dac73a5889c8c1f9acc8c60087677d raw_bytes=18026504 rebuilt_equals_raw=True mean_metric=0.0042662116 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: e1f4c01665ad67a92944a17ea1d58bc6487f2c6cbaadba86cd80038e9dad3a51
+
+===== llama2-13b-chat_noret_popqa_config3
+name: llama2-13b-chat_noret_popqa_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/popqa_longtail_w_gs.jsonl --result_fp $BL/out/llama2-13b-chat_noret_popqa_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name llama_chat_prompt --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b-chat_noret_popqa_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 1, NVIDIA A100-SXM4-80GB, GPU-E, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-chat-hf
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_file: $BL/data/eval_data/popqa_longtail_w_gs.jsonl
+input_sha256: 3b9ae00ff8ad42995bf5b0f7c5b920e369c8be2c2f2772d3a8cf728d4795efc3
+expected_rows: 1399
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:25:51Z
+end_utc: 2026-12-26T22:27:01Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.16368834882058614
+result_file: slim rows=1399 raw_sha256=b2307af03d28140f4208b53c2dcce3cdeb77673c33c3479b8cf55c8dba625b5e raw_bytes=21921102 rebuilt_equals_raw=True mean_metric=0.1636883488 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 7b81e7f300a781196cdfbed7b8b57fa1aa467baf4bfa6f123c940bcc19048be3
+
+===== llama2-13b-chat_noret_popqa_config3_repeat
+name: llama2-13b-chat_noret_popqa_config3_repeat
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/popqa_longtail_w_gs.jsonl --result_fp $BL/out/llama2-13b-chat_noret_popqa_config3_repeat.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name llama_chat_prompt --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=2 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b-chat_noret_popqa_config3_repeat.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 2, NVIDIA A100-SXM4-80GB, GPU-G, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-chat-hf
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_file: $BL/data/eval_data/popqa_longtail_w_gs.jsonl
+input_sha256: 3b9ae00ff8ad42995bf5b0f7c5b920e369c8be2c2f2772d3a8cf728d4795efc3
+expected_rows: 1399
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:26:20Z
+end_utc: 2026-12-26T22:27:30Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.16368834882058614
+result_file: slim rows=1399 raw_sha256=b2307af03d28140f4208b53c2dcce3cdeb77673c33c3479b8cf55c8dba625b5e raw_bytes=21921102 rebuilt_equals_raw=True mean_metric=0.1636883488 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: f46e687a61b09a01853778cfbd4c501462051e67dccf8ff0002e74b28e50f81b
+
+===== llama2-13b-chat_noret_pubhealth_config3
+name: llama2-13b-chat_noret_pubhealth_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/health_claims_processed.jsonl --result_fp $BL/out/llama2-13b-chat_noret_pubhealth_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task fever --prompt_name llama_chat_prompt --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b-chat_noret_pubhealth_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 0, NVIDIA A100-SXM4-80GB, GPU-F, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-chat-hf
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_file: $BL/data/eval_data/health_claims_processed.jsonl
+input_sha256: 64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0
+expected_rows: 987
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:24:56Z
+end_utc: 2026-12-26T22:25:44Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.5288753799392097
+result_file: slim rows=987 raw_sha256=a1e5d11869333f54907330fde41b89a3f25df9aae99cde4405fe5d16a5b58325 raw_bytes=15140342 rebuilt_equals_raw=True mean_metric=0.5288753799 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 10837f5711ceab7d155a5821e2ff187b8de1ec34f11da70acaa6cb48a4cb765f
+
+===== llama2-13b-chat_noret_tqa11313_config3
+name: llama2-13b-chat_noret_tqa11313_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/triviaqa_test.jsonl --result_fp $BL/out/llama2-13b-chat_noret_tqa11313_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name llama_chat_prompt --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b-chat_noret_tqa11313_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 1, NVIDIA A100-SXM4-80GB, GPU-E, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-chat-hf
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_file: $BL/data/eval_data/triviaqa_test.jsonl
+input_sha256: 4119dd342b16a3d7e5d129035366f4217d9a1b24f2c0b8cad3f585413eb78ff2
+expected_rows: 11313
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:13:56Z
+end_utc: 2026-12-26T22:21:11Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.555997524971272
+result_file: slim rows=11313 raw_sha256=f09c0178af930934cf2d12c50670829ac1538dccbfdad85117d733ad9f00d9dc raw_bytes=182797483 rebuilt_equals_raw=True mean_metric=0.5559975250 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 4d0c96d392c0baf6d707ee38e86ef48d91374578bc9c601b2ac8ddd079618c6b
+
+===== llama2-13b-chat_ret_arc_config3
+name: llama2-13b-chat_ret_arc_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b-chat_ret_arc_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task arc_c --prompt_name llama_chat_prompt_retrieval --mode retrieval --top_n 5 --batch_size 100 --choices A\ B\ C\ D 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b-chat_ret_arc_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 1, NVIDIA A100-SXM4-80GB, GPU-E, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-chat-hf
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_file: $BL/data/eval_data/arc_challenge_processed.jsonl
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+expected_rows: 1172
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:22:27Z
+end_utc: 2026-12-26T22:25:49Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.3412969283276451
+result_file: slim rows=1172 raw_sha256=42b0d7a6a6394a2af239faa966e2a4abe2df2ea490fac1f7f99d524ecefad7b3 raw_bytes=21985611 rebuilt_equals_raw=True mean_metric=0.3412969283 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 2ceb3efad4daf02724a3b1aa7afafd67678761e6e3825af24cfc6385c760d6cf
+
+===== llama2-13b-chat_ret_popqa_config3
+name: llama2-13b-chat_ret_popqa_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/popqa_longtail_w_gs.jsonl --result_fp $BL/out/llama2-13b-chat_ret_popqa_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name llama_chat_prompt_retrieval --mode retrieval --top_n 10 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b-chat_ret_popqa_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 1, NVIDIA A100-SXM4-80GB, GPU-E, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-chat-hf
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_file: $BL/data/eval_data/popqa_longtail_w_gs.jsonl
+input_sha256: 3b9ae00ff8ad42995bf5b0f7c5b920e369c8be2c2f2772d3a8cf728d4795efc3
+expected_rows: 1399
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:07:16Z
+end_utc: 2026-12-26T22:13:54Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.5625446747676912
+result_file: slim rows=1399 raw_sha256=d0298c311cbc7c667f483d8e64339f136a441bfc57fb778801bf51cea648ecb8 raw_bytes=28961288 rebuilt_equals_raw=True mean_metric=0.5625446748 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 73b728834853def997e3fa87c35ee32b9b0cf552f432c96c071b94a1396c4312
+
+===== llama2-13b-chat_ret_pubhealth_config3
+name: llama2-13b-chat_ret_pubhealth_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/health_claims_processed.jsonl --result_fp $BL/out/llama2-13b-chat_ret_pubhealth_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task fever --prompt_name llama_chat_prompt_retrieval --mode retrieval --top_n 5 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=2 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b-chat_ret_pubhealth_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 2, NVIDIA A100-SXM4-80GB, GPU-G, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-chat-hf
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_file: $BL/data/eval_data/health_claims_processed.jsonl
+input_sha256: 64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0
+expected_rows: 987
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T20:51:59Z
+end_utc: 2026-12-26T20:54:42Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.5329280648429585
+result_file: slim rows=987 raw_sha256=85dbed1b554f8681b0859a5e2561422503262fb08ea44c17bdc89a60f514a768 raw_bytes=18600320 rebuilt_equals_raw=True mean_metric=0.5329280648 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 1728d1b848958a4817f549e56677b82f857f4a3baa621601a22145cfa8972241
+
+===== llama2-13b-chat_ret_tqa11313_config3
+name: llama2-13b-chat_ret_tqa11313_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/triviaqa_test.jsonl --result_fp $BL/out/llama2-13b-chat_ret_tqa11313_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name llama_chat_prompt_retrieval --mode retrieval --top_n 10 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=3 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b-chat_ret_tqa11313_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 3, NVIDIA A100-SXM4-80GB, GPU-H, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-chat-hf
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_file: $BL/data/eval_data/triviaqa_test.jsonl
+input_sha256: 4119dd342b16a3d7e5d129035366f4217d9a1b24f2c0b8cad3f585413eb78ff2
+expected_rows: 11313
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T20:53:01Z
+end_utc: 2026-12-26T21:50:16Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.6645452134712277
+result_file: slim rows=11313 raw_sha256=f049c44967627be71e085cc4568f3e6367fe55d8f3faf10af52e5df38f5c275b raw_bytes=250949147 rebuilt_equals_raw=True mean_metric=0.6645452135 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 443455d9154e383af95a6a2eef2ef37bcb3207d56a7f9689f599a6d94da9bfd2
+
+===== llama2-13b-chat_ret_tqa7313_config3
+name: llama2-13b-chat_ret_tqa7313_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/triviaqa_test_w_gs.jsonl --result_fp $BL/out/llama2-13b-chat_ret_tqa7313_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name llama_chat_prompt_retrieval --mode retrieval --top_n 10 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=2 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b-chat_ret_tqa7313_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 2, NVIDIA A100-SXM4-80GB, GPU-G, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-chat-hf
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_file: $BL/data/eval_data/triviaqa_test_w_gs.jsonl
+input_sha256: 00c5c91013f8897915e1ee674081e218d9a2664d818c9a9dd984ce71bd4a7800
+expected_rows: 7313
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T20:54:43Z
+end_utc: 2026-12-26T21:40:06Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.6242308218241488
+result_file: slim rows=7313 raw_sha256=e752fb5831415d914f7daa4c1e4b609361c29cda79c5c04da8fc7b84b49bc348 raw_bytes=207068825 rebuilt_equals_raw=True mean_metric=0.6242308218 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: f238650c9843f0e5a5eea8acf49c28ec7500a65d69a693c7e06589dd3edc4998
+
+===== llama2-13b_noret_arc_config3
+name: llama2-13b_noret_arc_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b_noret_arc_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task arc_c --prompt_name prompt_no_input --batch_size 100 --choices A\ B\ C\ D 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b_noret_arc_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 1, NVIDIA A100-SXM4-80GB, GPU-E, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-hf
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_file: $BL/data/eval_data/arc_challenge_processed.jsonl
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+expected_rows: 1172
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:21:18Z
+end_utc: 2026-12-26T22:22:27Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.4274744027303754
+result_file: slim rows=1172 raw_sha256=d4799eb55d3987df145e41ad22f58170043ba7c72e7a02148f0a3d330469efea raw_bytes=18085449 rebuilt_equals_raw=True mean_metric=0.4274744027 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 321f519b75536ce70149da8df5acc67912c24ed9457ea14c381f5529fa03e405
+
+===== llama2-13b_noret_popqa_config3
+name: llama2-13b_noret_popqa_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/popqa_longtail_w_gs.jsonl --result_fp $BL/out/llama2-13b_noret_popqa_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name prompt_no_input --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b_noret_popqa_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 0, NVIDIA A100-SXM4-80GB, GPU-F, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-hf
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_file: $BL/data/eval_data/popqa_longtail_w_gs.jsonl
+input_sha256: 3b9ae00ff8ad42995bf5b0f7c5b920e369c8be2c2f2772d3a8cf728d4795efc3
+expected_rows: 1399
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:25:45Z
+end_utc: 2026-12-26T22:27:02Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.226590421729807
+result_file: slim rows=1399 raw_sha256=944312b65125ac30c71bf63df56f9323a60cf765bc453b3db627bcd49f6bef0d raw_bytes=21277197 rebuilt_equals_raw=True mean_metric=0.2265904217 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: e64523f1dfa949e0bfc96d6016626993259029747f7552e0911e29205fe4d6d3
+
+===== llama2-13b_noret_pubhealth_config3
+name: llama2-13b_noret_pubhealth_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/health_claims_processed.jsonl --result_fp $BL/out/llama2-13b_noret_pubhealth_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task fever --prompt_name prompt_no_input --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=2 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b_noret_pubhealth_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 2, NVIDIA A100-SXM4-80GB, GPU-G, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-hf
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_file: $BL/data/eval_data/health_claims_processed.jsonl
+input_sha256: 64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0
+expected_rows: 987
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:24:30Z
+end_utc: 2026-12-26T22:25:26Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.403242147922999
+result_file: slim rows=987 raw_sha256=975405f692ef5e40d3115a28f67b44125775f3267b7850e5275f18c5bddf2ab7 raw_bytes=15181728 rebuilt_equals_raw=True mean_metric=0.4032421479 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: e4e0807bf593e6ef0c08e23549f976cbc7c5818c554e4966d8a69559f530702f
+
+===== llama2-13b_noret_tqa11313_config3
+name: llama2-13b_noret_tqa11313_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/triviaqa_test.jsonl --result_fp $BL/out/llama2-13b_noret_tqa11313_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name prompt_no_input --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b_noret_tqa11313_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 0, NVIDIA A100-SXM4-80GB, GPU-F, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-hf
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_file: $BL/data/eval_data/triviaqa_test.jsonl
+input_sha256: 4119dd342b16a3d7e5d129035366f4217d9a1b24f2c0b8cad3f585413eb78ff2
+expected_rows: 11313
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:12:39Z
+end_utc: 2026-12-26T22:20:22Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.567400335896756
+result_file: slim rows=11313 raw_sha256=cdea031ae220403a29d5edaeb4c120bd28a4dbd85f9dd982bc7ae4fe37ba64a2 raw_bytes=177247226 rebuilt_equals_raw=True mean_metric=0.5674003359 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 73175def124db6652b9eb99913d14e4b370b861ca8c7f27f335f67618c3692cf
+
+===== llama2-13b_ret_arc_config3
+name: llama2-13b_ret_arc_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b_ret_arc_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task arc_c --prompt_name prompt_no_input_retrieval --mode retrieval --top_n 5 --batch_size 100 --choices A\ B\ C\ D 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b_ret_arc_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 0, NVIDIA A100-SXM4-80GB, GPU-F, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-hf
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_file: $BL/data/eval_data/arc_challenge_processed.jsonl
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+expected_rows: 1172
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:21:14Z
+end_utc: 2026-12-26T22:24:55Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.318259385665529
+result_file: slim rows=1172 raw_sha256=ab9f37429215f677d516f6324a48d5eba3ad46eb2edc4e6643fce2cd116a73e8 raw_bytes=21932460 rebuilt_equals_raw=True mean_metric=0.3182593857 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 98b84d343eef924eea03694458d56c2c44efe30ca108ac9548dad719387e8a60
+
+===== llama2-13b_ret_popqa_config3
+name: llama2-13b_ret_popqa_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/popqa_longtail_w_gs.jsonl --result_fp $BL/out/llama2-13b_ret_popqa_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name prompt_no_input_retrieval --mode retrieval --top_n 10 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b_ret_popqa_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 1, NVIDIA A100-SXM4-80GB, GPU-E, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-hf
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_file: $BL/data/eval_data/popqa_longtail_w_gs.jsonl
+input_sha256: 3b9ae00ff8ad42995bf5b0f7c5b920e369c8be2c2f2772d3a8cf728d4795efc3
+expected_rows: 1399
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T21:58:26Z
+end_utc: 2026-12-26T22:07:14Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.3902787705503931
+result_file: slim rows=1399 raw_sha256=acdbf4bb0a4b27f7c1f7cd74a1777abbeef47b838c752c332f471cfa37fb0dbb raw_bytes=29014601 rebuilt_equals_raw=True mean_metric=0.3902787706 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 4abdd2049b2ae4a338aa387ac635934ed805e878b25cec4a36a9210d4e26fbc2
+
+===== llama2-13b_ret_pubhealth_config3
+name: llama2-13b_ret_pubhealth_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/health_claims_processed.jsonl --result_fp $BL/out/llama2-13b_ret_pubhealth_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task fever --prompt_name prompt_no_input_retrieval --mode retrieval --top_n 5 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=3 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b_ret_pubhealth_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 3, NVIDIA A100-SXM4-80GB, GPU-H, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-hf
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_file: $BL/data/eval_data/health_claims_processed.jsonl
+input_sha256: 64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0
+expected_rows: 987
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:24:11Z
+end_utc: 2026-12-26T22:27:27Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.2553191489361702
+result_file: slim rows=987 raw_sha256=eeebe0c32340bbf360a8353757387c0d3d2fd369f386cf755528621d1657ff53 raw_bytes=18454718 rebuilt_equals_raw=True mean_metric=0.2553191489 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 09339de137e79aa93e5ee6602ee178b7cc73a935fd05aada63d497c0603d3c41
+
+===== llama2-13b_ret_tqa11313_config3
+name: llama2-13b_ret_tqa11313_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/triviaqa_test.jsonl --result_fp $BL/out/llama2-13b_ret_tqa11313_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name prompt_no_input_retrieval --mode retrieval --top_n 10 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b_ret_tqa11313_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 0, NVIDIA A100-SXM4-80GB, GPU-F, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-hf
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_file: $BL/data/eval_data/triviaqa_test.jsonl
+input_sha256: 4119dd342b16a3d7e5d129035366f4217d9a1b24f2c0b8cad3f585413eb78ff2
+expected_rows: 11313
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T20:52:32Z
+end_utc: 2026-12-26T22:07:12Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.5144523998939273
+result_file: slim rows=11313 raw_sha256=dacaff08ed4c1bd8e33b9bf26ac7aaf2673e3cda31c97e9799eafebc46f907ee raw_bytes=250525473 rebuilt_equals_raw=True mean_metric=0.5144523999 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: d1d5c97e010f4e9fdc01b04a38fea55b870395c811a91b7dfcc6d26b2cebd6ce
+
+===== llama2-13b_ret_tqa7313_config3
+name: llama2-13b_ret_tqa7313_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/triviaqa_test_w_gs.jsonl --result_fp $BL/out/llama2-13b_ret_tqa7313_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name prompt_no_input_retrieval --mode retrieval --top_n 10 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-13b_ret_tqa7313_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 1, NVIDIA A100-SXM4-80GB, GPU-E, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-13b-hf
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_file: $BL/data/eval_data/triviaqa_test_w_gs.jsonl
+input_sha256: 00c5c91013f8897915e1ee674081e218d9a2664d818c9a9dd984ce71bd4a7800
+expected_rows: 7313
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T20:54:10Z
+end_utc: 2026-12-26T21:53:09Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.3407630247504444
+result_file: slim rows=7313 raw_sha256=573525f3c03a8daa3b033c2ee1b3c458331cbacf41fce66f3b6bf71fdb0de441 raw_bytes=206665054 rebuilt_equals_raw=True mean_metric=0.3407630248 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 087a38660d7051916d1897fda37f95c9d28d726b8463be4dd4da4dfa90d7cf21
+
+===== llama2-7b_noret_arc_config3
+name: llama2-7b_noret_arc_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-7b_noret_arc_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task arc_c --prompt_name prompt_no_input --batch_size 100 --choices A\ B\ C\ D 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-7b_noret_arc_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 0, NVIDIA A100-SXM4-80GB, GPU-F, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-7b-hf
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_file: $BL/data/eval_data/arc_challenge_processed.jsonl
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+expected_rows: 1172
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:20:29Z
+end_utc: 2026-12-26T22:21:14Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.26706484641638223
+result_file: slim rows=1172 raw_sha256=2569125c646b7589efa676de82839c26463f7fab224efd413a74c6b3ecbefb59 raw_bytes=18103750 rebuilt_equals_raw=True mean_metric=0.2670648464 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 7c66bb58d482e2a387bdfed371fdbc1aaadbec9991e8b064dec1d52433c99df0
+
+===== llama2-7b_noret_popqa_config3
+name: llama2-7b_noret_popqa_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/popqa_longtail_w_gs.jsonl --result_fp $BL/out/llama2-7b_noret_popqa_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name prompt_no_input --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=2 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-7b_noret_popqa_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 2, NVIDIA A100-SXM4-80GB, GPU-G, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-7b-hf
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_file: $BL/data/eval_data/popqa_longtail_w_gs.jsonl
+input_sha256: 3b9ae00ff8ad42995bf5b0f7c5b920e369c8be2c2f2772d3a8cf728d4795efc3
+expected_rows: 1399
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:25:27Z
+end_utc: 2026-12-26T22:26:19Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.18155825589706934
+result_file: slim rows=1399 raw_sha256=e9d1428d20de47d0c54d8a2edeee0468b41af3c075b19c8e29ee962c7150daa9 raw_bytes=21291393 rebuilt_equals_raw=True mean_metric=0.1815582559 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 8be406d7b000a26f6733f9668d9c7ecbde959d062a36af421e47610a00c13e0f
+
+===== llama2-7b_noret_pubhealth_config3
+name: llama2-7b_noret_pubhealth_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/health_claims_processed.jsonl --result_fp $BL/out/llama2-7b_noret_pubhealth_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task fever --prompt_name prompt_no_input --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-7b_noret_pubhealth_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 0, NVIDIA A100-SXM4-80GB, GPU-F, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-7b-hf
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_file: $BL/data/eval_data/health_claims_processed.jsonl
+input_sha256: 64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0
+expected_rows: 987
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T20:51:55Z
+end_utc: 2026-12-26T20:52:31Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.630192502532928
+result_file: slim rows=987 raw_sha256=dc8f970315e592a409b19fda774cd7bf08cdc1d0e0fa20726ba846d40b1729f9 raw_bytes=15195228 rebuilt_equals_raw=True mean_metric=0.6301925025 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 081a9fd6897707aba6acbc1e40c235aabc57a815eb0d0851bf4a3a6d18f732b3
+
+===== llama2-7b_noret_tqa11313_config3
+name: llama2-7b_noret_tqa11313_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/triviaqa_test.jsonl --result_fp $BL/out/llama2-7b_noret_tqa11313_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name prompt_no_input --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=0 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-7b_noret_tqa11313_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 0, NVIDIA A100-SXM4-80GB, GPU-F, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-7b-hf
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_file: $BL/data/eval_data/triviaqa_test.jsonl
+input_sha256: 4119dd342b16a3d7e5d129035366f4217d9a1b24f2c0b8cad3f585413eb78ff2
+expected_rows: 11313
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:07:27Z
+end_utc: 2026-12-26T22:12:32Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.3617077698223283
+result_file: slim rows=11313 raw_sha256=f336abbe40e04cebd0e75f0f56fab5e67d70194dd76723fa17918f38cd71c1c9 raw_bytes=178028074 rebuilt_equals_raw=True mean_metric=0.3617077698 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: d4ee0660579217682f408ed5a3022ad16b6eaae1b004d7eab0c0a9b34dc36eb7
+
+===== llama2-7b_ret_arc_config3
+name: llama2-7b_ret_arc_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-7b_ret_arc_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task arc_c --prompt_name prompt_no_input_retrieval --mode retrieval --top_n 5 --batch_size 100 --choices A\ B\ C\ D 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-7b_ret_arc_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 1, NVIDIA A100-SXM4-80GB, GPU-E, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-7b-hf
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_file: $BL/data/eval_data/arc_challenge_processed.jsonl
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+expected_rows: 1172
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T20:51:57Z
+end_utc: 2026-12-26T20:54:09Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.21075085324232082
+result_file: slim rows=1172 raw_sha256=b51057bf5902048194b44c0e7eb6224f7fa5416f53c447d0975abdeedd072fd5 raw_bytes=21974257 rebuilt_equals_raw=True mean_metric=0.2107508532 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 670bf07cd09b2f9a0a844711c0ca425c58c6147813c2496e792c2c260a7d5038
+
+===== llama2-7b_ret_popqa_config3
+name: llama2-7b_ret_popqa_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/popqa_longtail_w_gs.jsonl --result_fp $BL/out/llama2-7b_ret_popqa_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name prompt_no_input_retrieval --mode retrieval --top_n 10 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-7b_ret_popqa_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 1, NVIDIA A100-SXM4-80GB, GPU-E, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-7b-hf
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_file: $BL/data/eval_data/popqa_longtail_w_gs.jsonl
+input_sha256: 3b9ae00ff8ad42995bf5b0f7c5b920e369c8be2c2f2772d3a8cf728d4795efc3
+expected_rows: 1399
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T21:53:21Z
+end_utc: 2026-12-26T21:58:24Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.34810578984989277
+result_file: slim rows=1399 raw_sha256=a7d766bcb7ca2925131c7329457bf769b136422ce3a12d1e39bf9a4594f51e57 raw_bytes=29041640 rebuilt_equals_raw=True mean_metric=0.3481057898 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: f68e9343df555250aebfe8e78ea2a41a06084d8681e453de68e46783860b6381
+
+===== llama2-7b_ret_pubhealth_config3
+name: llama2-7b_ret_pubhealth_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/health_claims_processed.jsonl --result_fp $BL/out/llama2-7b_ret_pubhealth_config3.raw.jsonl --max_new_tokens 50 --metric accuracy --task fever --prompt_name prompt_no_input_retrieval --mode retrieval --top_n 5 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=2 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-7b_ret_pubhealth_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 2, NVIDIA A100-SXM4-80GB, GPU-G, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-7b-hf
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_file: $BL/data/eval_data/health_claims_processed.jsonl
+input_sha256: 64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0
+expected_rows: 987
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T22:22:37Z
+end_utc: 2026-12-26T22:24:29Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.28368794326241137
+result_file: slim rows=987 raw_sha256=9c21fad34488832a29717c4bd5083b21f740967e2e0774ce4aa0df0d9e56941b raw_bytes=18490997 rebuilt_equals_raw=True mean_metric=0.2836879433 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: 6488c5714ade56f363e825a5f28dd080fc1e13546efedb8e8144f59465b39093
+
+===== llama2-7b_ret_tqa11313_config3
+name: llama2-7b_ret_tqa11313_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/triviaqa_test.jsonl --result_fp $BL/out/llama2-7b_ret_tqa11313_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name prompt_no_input_retrieval --mode retrieval --top_n 10 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=2 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-7b_ret_tqa11313_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 2, NVIDIA A100-SXM4-80GB, GPU-G, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-7b-hf
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_file: $BL/data/eval_data/triviaqa_test.jsonl
+input_sha256: 4119dd342b16a3d7e5d129035366f4217d9a1b24f2c0b8cad3f585413eb78ff2
+expected_rows: 11313
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T21:40:18Z
+end_utc: 2026-12-26T22:22:23Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.48528241845664283
+result_file: slim rows=11313 raw_sha256=738f30f764225470bc827624c04fe7ea5bdeb7f31d797174fe75efa8a97cc314 raw_bytes=250852806 rebuilt_equals_raw=True mean_metric=0.4852824185 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: df09121943bdec0ccd6a6dbc74246325ea939fd414a97d457bca91b6e991b594
+
+===== llama2-7b_ret_tqa7313_config3
+name: llama2-7b_ret_tqa7313_config3
+command: python $TOOLS/bl_launcher_c3.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/triviaqa_test_w_gs.jsonl --result_fp $BL/out/llama2-7b_ret_tqa7313_config3.raw.jsonl --max_new_tokens 100 --metric match --task qa --prompt_name prompt_no_input_retrieval --mode retrieval --top_n 10 --batch_size 100 
+cwd: $BL/self-rag/retrieval_lm
+decoding: greedy (temperature 0, top_p 1, set in run_baseline_lm_config3.py); no engine seed passed
+env: CUDA_VISIBLE_DEVICES=3 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_DATASETS_OFFLINE=1 TOKENIZERS_PARALLELISM=false BL_GEN_LOG=$BL/out/llama2-7b_ret_tqa7313_config3.gen.jsonl
+gpu (index, name, uuid, memory.total, driver, memory.used before): 3, NVIDIA A100-SXM4-80GB, GPU-H, 81920 MiB, 595.112.07, 0 MiB;
+model: meta-llama/Llama-2-7b-hf
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_file: $BL/data/eval_data/triviaqa_test_w_gs.jsonl
+input_sha256: 00c5c91013f8897915e1ee674081e218d9a2664d818c9a9dd984ce71bd4a7800
+expected_rows: 7313
+script_sha256: c6f3330536510129cd42402d8f19b1c222ba58fd412dbd3c1f50bbb6edb752d3
+original_script_sha256: d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: 5f2f0365cb923fd79ea36f41a120c915462ef6f8b17a36c97fbbb25b0390c636
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-26T21:50:30Z
+end_utc: 2026-12-26T22:23:59Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.3910843702994667
+result_file: slim rows=7313 raw_sha256=62e531e08c95cf86cc0ddf96c9c91ca6a7a48c8575343eb40d00a79de25277a2 raw_bytes=206977260 rebuilt_equals_raw=True mean_metric=0.3910843703 SLIM-OK
+tracebacks_in_log: 0
+output_jsonl_gz_sha256: e5b247e09a1fde758902eb0932c35c91c32fad36c816c500589ce41d2c043a64

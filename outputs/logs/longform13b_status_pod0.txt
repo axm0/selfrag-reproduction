@@ -1,0 +1,2 @@
+asqa13b_base_0_473 start 08:01:16 util=0.42 fix_ut=0 keep_special=0 input=$WORK/lf_inputs/asqa_0_473.json
+asqa13b_base_0_473 exit=0 08:14:37 # GPU blocks: 619

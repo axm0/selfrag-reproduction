@@ -1,0 +1,6 @@
+pubhealth_13b_new_first40_ids start 09:38:12 used_before=0MiB util=0.42 logprobs_mode=ids script=run_short_form_logged_new.py args=--input_file $WORK/data/health_first40.jsonl --max_new_tokens 50 --ndocs 5 --task fever
+pubhealth_13b_new_first40_ids exit=0 09:39:40 Final result: 0.675
+pubhealth_13b_new start 09:39:40 used_before=0MiB util=0.42 logprobs_mode=ids script=run_short_form_logged_new.py args=--input_file $WORK/data/health_claims_processed.jsonl --max_new_tokens 50 --ndocs 5 --task fever
+pubhealth_13b_new exit=0 09:43:09 Final result: 0.7598784194528876
+pubhealth_13b_new_first40_full start 09:43:09 used_before=0MiB util=0.42 logprobs_mode=full script=run_short_form_logged_new.py args=--input_file $WORK/data/health_first40.jsonl --max_new_tokens 50 --ndocs 5 --task fever
+pubhealth_13b_new_first40_full exit=0 09:45:13 Final result: 0.675

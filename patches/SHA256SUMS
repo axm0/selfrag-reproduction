@@ -1,0 +1,18 @@
+# SHA-256 of the official scripts before and after the patches, at commit 1fcdc420e48f50a7d7ab1ece5494221b93252e99.
+# Short form: the first line is the official file (git blob 034e2981b423cb413abdf69c4804480c2c4e0c83, the
+# "index 034e298" of patch_local.diff).
+39bc137ec99c736b513e8da7eb16653a815088a6c89feb463ebd32adcefb51da  retrieval_lm/run_short_form.py (official, unpatched)
+46d1dbfba4bb72cef3e70c1fb1db3fd9b89cf0712d202cfc386e5456d1dd7ad6  retrieval_lm/run_short_form.py (after patch_local.diff)
+42e6d5ece8b53de2a079d7141eb5ad04fe30e64cc306f5f5d55a63da4114d9ac  retrieval_lm/run_short_form_logged.py (official + run_short_form_logged.diff)
+# Long form: the first line is the copy of the official file kept beside the run scripts (git blob
+# 4388ddc6793dbc2bc514c12a86a294d9df662281, computed from that copy). The file fetched from the official repository at
+# that commit on 2026-12-25 has the same SHA-256 and the same blob, and the four long-form diffs applied to it give
+# the four values below.
+3bdaecd4dfc92b40b8541ade08ed1c053e22e965738e14ac5069ced851cc3acc  retrieval_lm/run_long_form_static.py (official, unpatched)
+048950428e5ddc19ee048034ab5f59caa7451b6ef85ea4d84107fe98f0012cf9  retrieval_lm/run_long_form_logged.py (official + run_long_form_logged.diff)
+ae826c643f8ae4d7795551e78458f33c51b7ef7801436ffa5ac84e7462d1b2c8  retrieval_lm/run_long_form_static.py (after effective_needed_to_run.diff alone)
+0b90a5f7aa27c186981ed451f67ad5dc6bda98b59c42aac019153a47ccb7da35  retrieval_lm/run_long_form_static.py (after effective_fix_a.diff alone)
+c833c2b80f8a7c90b995cdd370a6645e5c0874295d81dba6d9dd25041708e2f6  retrieval_lm/run_long_form_static.py (after effective_fix_b.diff alone)
+# Current stack (Appendix I): the two logging copies after the current-stack diffs, the scripts that ran on vLLM 0.35.0.
+3698eb581e9486afb3cd3864b13f44a8667c4d493e840dd48fb4a42a8195a026  retrieval_lm/run_short_form_logged_new.py (run_short_form_logged.py + current_stack_short_form.diff)
+b9ace91ab08e3d4a5f99117f4959074ef0f652ed787d6c9a1c8bf2e17c3f597e  retrieval_lm/run_long_form_logged_new.py (run_long_form_logged.py + current_stack_long_form.diff)

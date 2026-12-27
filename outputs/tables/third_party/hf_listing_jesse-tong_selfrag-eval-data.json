@@ -1,0 +1,65 @@
+{
+"repository": "jesse-tong/selfrag-eval-data",
+"source": "https://huggingface.co/api/datasets/jesse-tong/selfrag-eval-data?blobs=true",
+"fetched": "2026-12-25",
+"revision": "6b790b9ccc37d4d406169ad049399f3682fd87b0",
+"created": "2025-03-08T13:27:16.000Z",
+"last_modified": "2025-03-08T13:28:33.000Z",
+"files_in_repository": 9,
+"files": [
+{
+"path": ".gitattributes",
+"size": 2961,
+"blob_id": "417527f2b9001d052b3dfdb190c9bcf44a9af125",
+"lfs_sha256": null
+},
+{
+"path": "eval_data/arc_challenge_processed.jsonl",
+"size": 17117423,
+"blob_id": "981b16ec46691a3e12f293737a3610f54f3ad937",
+"lfs_sha256": "6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a"
+},
+{
+"path": "eval_data/asqa_eval_gtr_top100.json",
+"size": 84762794,
+"blob_id": "d28d32341647185d7916b7a6dff6f9240e00f61a",
+"lfs_sha256": "d72737ce7d46629d3504fc508f29ec0c270e0ddd5cff3fad69625d2c0e4be35b"
+},
+{
+"path": "eval_data/factscore_unlabeled_alpaca_13b_retrieval.jsonl",
+"size": 9027459,
+"blob_id": "bd45ec504bee4e34b3d6e7e5fa52064774d9adbc",
+"lfs_sha256": null
+},
+{
+"path": "eval_data/health_claims_processed.jsonl",
+"size": 14559643,
+"blob_id": "a8cae7977145ada5bacc75aa30520357094150f6",
+"lfs_sha256": "64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0"
+},
+{
+"path": "eval_data/popqa_longtail.jsonl",
+"size": 15642806,
+"blob_id": "8c0c02c497d44ca5f2ab38d7428833a2e544e92d",
+"lfs_sha256": "99d63339d28dd3186263cb2298613efee0a4b6b4a9f74b730166190f6a353dae"
+},
+{
+"path": "eval_data/popqa_longtail_w_gs.jsonl",
+"size": 20332067,
+"blob_id": "70bec48b3d66ff98d8c3ab99715cb463f4f1ad0b",
+"lfs_sha256": "3b9ae00ff8ad42995bf5b0f7c5b920e369c8be2c2f2772d3a8cf728d4795efc3"
+},
+{
+"path": "eval_data/triviaqa_test.jsonl",
+"size": 164754846,
+"blob_id": "5b34e35569b6b9547d08a6b39503a7c1860bc2a8",
+"lfs_sha256": "4119dd342b16a3d7e5d129035366f4217d9a1b24f2c0b8cad3f585413eb78ff2"
+},
+{
+"path": "eval_data/triviaqa_test_w_gs.jsonl",
+"size": 139263292,
+"blob_id": "b9d7641431db81e26886895e6b8db6922b56427f",
+"lfs_sha256": "00c5c91013f8897915e1ee674081e218d9a2664d818c9a9dd984ce71bd4a7800"
+}
+]
+}

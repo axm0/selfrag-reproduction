@@ -1,0 +1,4913 @@
+{
+ "files": {
+  "triviaqa_test.jsonl": {
+   "empty_by_answer_type": {
+    "Numerical": 402,
+    "Range": 34,
+    "WikipediaEntity": 1
+   },
+   "empty_by_source_field": {
+    "Multiplier": 33,
+    "Multiplier+Unit": 399,
+    "NormalizedValue": 1,
+    "Unit": 4
+   },
+   "identifiers_found_in_original": 11313,
+   "reference_list_equals_all_strings_of_answer_object_except_Type": 11313,
+   "rows": 11313,
+   "rows_by_answer_type": {
+    "FreeForm": 1109,
+    "Numerical": 402,
+    "Range": 34,
+    "WikipediaEntity": 9768
+   },
+   "rows_with_a_reference_that_is_only_a_side_field": {
+    "From": 34,
+    "Multiplier": 4,
+    "Number": 29,
+    "To": 34,
+    "Unit": 33,
+    "any of Unit, Multiplier": 37,
+    "any of the five fields": 69
+   },
+   "rows_with_empty_reference": 437,
+   "rows_with_empty_reference_detail": {
+    "bb_1412": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_1567": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_190": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_2025": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_2094": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_2552": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_285": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_319": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_3546": {
+     "empty_fields": [
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_3854": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_3981": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_403": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_409": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_418": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_419": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_4341": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_4415": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_4629": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_476": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_478": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_4796": {
+     "empty_fields": [
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_486": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_487": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_488": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_5491": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_5740": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_5754": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_5981": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_6193": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_6266": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "bb_6314": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_6347": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_6378": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_6429": {
+     "empty_fields": [
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_6461": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_6583": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_6701": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_6842": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_6957": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_7194": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_7737": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_7756": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_777": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_7837": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_7851": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_8055": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_8725": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_9345": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "bb_9363": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bb_9448": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_116": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_1223": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_1243": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_1412": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_2504": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_259": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_2869": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_3594": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_371": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_4318": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_891": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_994": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "dpql_2986": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "dpql_345": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "dpql_3842": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "dpql_5157": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "jp_2283": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "jp_2410": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "jp_2518": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_11051": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "odql_11414": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_11948": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_11994": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_12198": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_13261": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14017": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14247": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14594": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14658": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14853": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14979": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_1689": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_1897": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_2653": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_3058": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_3279": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_3784": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_3814": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "odql_4299": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_4497": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_4794": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_519": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_557": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_5935": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_594": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_599": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_6232": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_7849": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_8256": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_827": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_8640": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_8649": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_8774": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_9086": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_9793": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_9796": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_10186": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_1036": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_1175": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_1379": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_1431": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_1495": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_1515": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_1522": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_163": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_1757": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_1768": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_1912": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_2037": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_2498": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_2545": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_2546": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_2577": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_2833": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_3056": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_3092": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_3580": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_3624": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_4053": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_4106": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_4127": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "qb_4673": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_4716": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_4717": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_4726": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_4786": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_483": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_4934": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qb_5009": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qb_5098": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_5286": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_532": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_5427": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_5431": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_5824": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_5881": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_5952": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_6105": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_6127": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_6189": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_6291": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_6356": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_6515": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_6535": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_6581": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_6653": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_6706": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_698": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7094": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_711": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7207": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7246": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7330": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7354": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7360": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7372": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7411": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7419": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7482": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7496": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7817": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7894": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_7961": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_8228": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_8254": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_8798": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_9001": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_9036": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_9573": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qb_9646": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qb_9662": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1022": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1044": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1063": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1082": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1226": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1235": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1414": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1431": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1440": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1632": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1637": {
+     "empty_fields": [
+      "NormalizedValue"
+     ],
+     "type": "WikipediaEntity"
+    },
+    "qf_1735": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_2298": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_2326": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_2386": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_2443": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_3026": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_316": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_321": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_3257": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_475": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_957": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_1241": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qg_1460": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_151": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "qg_1986": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_2172": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_2206": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_2312": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_2514": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_271": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_2992": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_4031": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_4051": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_4147": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qg_4310": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_517": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_848": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_10046": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_10270": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_10354": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_10812": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_11": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Range"
+    },
+    "qw_11513": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_11892": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_11908": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_1197": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12046": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12057": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12149": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12369": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12586": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12732": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13019": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13271": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13333": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13383": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13734": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13833": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_14000": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_1505": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_15057": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_15255": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_15796": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_1581": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_16494": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_16693": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_16785": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_2164": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_2194": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_351": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_4875": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_4882": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_5401": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_5487": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_5510": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_5712": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_5723": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_593": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6087": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6147": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6361": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6536": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6572": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6834": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_7018": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_7349": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_7648": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Range"
+    },
+    "qw_7653": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_7773": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_808": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_8126": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_8397": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_8436": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_8577": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_8893": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_9414": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_1032": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_122": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_1291": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_1380": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_1429": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qz_147": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_1513": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_196": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_2291": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_2379": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_256": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_2601": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_267": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_2999": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_3775": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_3895": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_3898": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_3927": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_4093": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_4208": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_5083": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_5217": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_5792": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_6253": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qz_6255": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qz_6713": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_6834": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_74": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qz_78": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_86": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qz_881": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_10109": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_10257": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_10454": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_10525": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_10536": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_10664": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_11334": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_11368": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_11835": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_11844": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12025": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12262": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12704": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_12851": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12863": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12907": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12933": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_13184": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_13320": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_13367": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_13540": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_14052": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_14081": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_1529": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_15448": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_15660": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_15763": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_15787": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_15880": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_16199": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_16206": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_16624": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_17169": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_1735": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_1740": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_17806": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_17841": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_18451": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_18636": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_1864": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_19213": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_19244": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_19285": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_19768": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_19855": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_19880": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_20266": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_20306": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_20357": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_20632": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_20727": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_20820": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_21166": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_21420": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_21776": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_22152": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_22270": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_22477": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_22792": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_23069": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_2312": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_23518": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_2355": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_23587": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_24067": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_24119": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_24237": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_2520": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_26227": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_3134": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_3509": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_3731": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_3837": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_4206": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_4388": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_4400": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_441": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_4423": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_4730": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_4752": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_5015": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_5264": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_5888": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_6147": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_6943": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_6988": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_7345": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_7366": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_7781": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_8023": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_8887": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_9163": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_9248": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_9273": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_9481": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_9692": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_9926": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_1008": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_1085": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_1308": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_1324": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_1468": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_1561": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_1685": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "tc_1700": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "tc_173": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "tc_1735": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_1798": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_2020": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "tc_2253": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "tc_2270": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_2287": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_2380": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_288": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_2914": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_3059": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "tc_518": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "tc_653": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "tc_76": {
+     "empty_fields": [
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "wh_122": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "wh_1957": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "wh_2526": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "wh_2615": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "wh_2826": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "wh_4170": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "wh_4325": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "wh_645": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "wh_683": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    }
+   },
+   "rows_with_empty_reference_not_Numerical_or_Range": [
+    "qf_1637"
+   ],
+   "share_of_type_with_empty_reference": {
+    "FreeForm": "0 of 1109",
+    "Numerical": "402 of 402",
+    "Range": "34 of 34",
+    "WikipediaEntity": "1 of 9768"
+   }
+  },
+  "triviaqa_test_w_gs.jsonl": {
+   "empty_by_answer_type": {
+    "Numerical": 213,
+    "Range": 29,
+    "WikipediaEntity": 1
+   },
+   "empty_by_source_field": {
+    "Multiplier": 15,
+    "Multiplier+Unit": 227,
+    "NormalizedValue": 1
+   },
+   "identifiers_found_in_original": 7313,
+   "reference_list_equals_all_strings_of_answer_object_except_Type": 7313,
+   "rows": 7313,
+   "rows_by_answer_type": {
+    "FreeForm": 786,
+    "Numerical": 213,
+    "Range": 29,
+    "WikipediaEntity": 6285
+   },
+   "rows_with_a_reference_that_is_only_a_side_field": {
+    "From": 29,
+    "Number": 11,
+    "To": 29,
+    "Unit": 15,
+    "any of Unit, Multiplier": 15,
+    "any of the five fields": 43
+   },
+   "rows_with_empty_reference": 243,
+   "rows_with_empty_reference_detail": {
+    "bt_116": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_1223": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_1243": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_1412": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_2504": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_259": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_2869": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_3594": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_371": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_4318": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_891": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "bt_994": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "jp_2283": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "jp_2410": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "jp_2518": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_11051": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "odql_11414": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_11948": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_11994": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_12198": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_13261": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14017": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14247": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14594": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14658": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14853": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_14979": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_1689": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_1897": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_2653": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_3058": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_3279": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_3784": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_3814": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "odql_4299": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_4497": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_4794": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_519": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_557": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_5935": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_594": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_599": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_6232": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_7849": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_8256": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_827": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "odql_8640": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_8649": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_8774": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_9086": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_9793": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "odql_9796": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1022": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1044": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1063": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1082": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1226": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1235": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1414": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1431": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1440": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1632": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_1637": {
+     "empty_fields": [
+      "NormalizedValue"
+     ],
+     "type": "WikipediaEntity"
+    },
+    "qf_1735": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_2298": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_2326": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_2386": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_2443": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_3026": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_316": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_321": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_3257": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_475": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qf_957": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_1241": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qg_1460": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_151": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "qg_1986": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_2172": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_2206": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_2312": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_2514": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_271": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_2992": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_4031": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_4051": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_4147": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qg_4310": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_517": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qg_848": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_10046": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_10270": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_10354": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_10812": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_11513": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_11892": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_11908": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_1197": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12046": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12057": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12149": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12369": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12586": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_12732": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13019": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13271": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13333": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13383": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13734": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_13833": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_14000": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_1505": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_15057": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_15255": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_15796": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_1581": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_16494": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_16693": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_16785": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_2164": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_2194": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_4875": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_4882": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_5401": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_5487": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_5510": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_5712": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_5723": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6087": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6147": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6361": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6536": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6572": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_6834": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_7018": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_7349": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_7648": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Range"
+    },
+    "qw_7653": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "qw_7773": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_808": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_8126": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_8397": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_8436": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_8577": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_8893": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "qw_9414": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_10109": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_10257": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_10454": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_10525": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_10536": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_10664": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_11334": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_11368": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_11835": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_11844": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12025": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12262": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12704": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_12851": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12863": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12907": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_12933": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_13184": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_13320": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_13367": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_13540": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_14052": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_14081": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_1529": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_15448": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_15660": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_15763": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_15787": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_15880": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_16199": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_16206": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_16624": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_17169": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_1735": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_1740": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_17806": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_17841": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_18451": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_18636": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_1864": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_19213": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_19244": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_19285": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_19768": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_19855": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_19880": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_20266": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_20306": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_20357": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_20632": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_20727": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_20820": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_21166": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_21420": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_21776": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_22152": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_22270": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_22477": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_22792": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_23069": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_2312": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_23518": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_2355": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_23587": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_24067": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_24119": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_24237": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_2520": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_26227": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_3134": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_3509": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_3731": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_3837": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_4206": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_4388": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_4400": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_441": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_4423": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_4730": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_4752": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_5015": {
+     "empty_fields": [
+      "Multiplier"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_5264": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_5888": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_6147": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_6943": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_6988": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_7345": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_7366": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_7781": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_8023": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_8887": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_9163": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Range"
+    },
+    "sfq_9248": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_9273": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_9481": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_9692": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    },
+    "sfq_9926": {
+     "empty_fields": [
+      "Multiplier",
+      "Unit"
+     ],
+     "type": "Numerical"
+    }
+   },
+   "rows_with_empty_reference_not_Numerical_or_Range": [
+    "qf_1637"
+   ],
+   "share_of_type_with_empty_reference": {
+    "FreeForm": "0 of 786",
+    "Numerical": "213 of 213",
+    "Range": "29 of 29",
+    "WikipediaEntity": "1 of 6285"
+   }
+  }
+ },
+ "inputs": {
+  "triviaqa-unfiltered.tar.gz": {
+   "bytes": 632549060,
+   "sha256": "7f0c94207fd0a1eb7bba3d52cdfe0735c98de850b9e5aa4e75f2776ef9a531d0"
+  },
+  "triviaqa-unfiltered/unfiltered-web-dev.json": {
+   "bytes": 311475524,
+   "sha256": "720e25ee87c04444f73ab1cadad9d8d9fd3449c38e739a1a4f4ae2484f2b2009"
+  }
+ },
+ "original": {
+  "answer_fields": {
+   "Aliases": 11313,
+   "From": 34,
+   "MatchedWikiEntityName": 9768,
+   "Multiplier": 436,
+   "NormalizedAliases": 11313,
+   "NormalizedMatchedWikiEntityName": 9768,
+   "NormalizedValue": 11313,
+   "Number": 402,
+   "To": 34,
+   "Type": 11313,
+   "Unit": 436,
+   "Value": 11313
+  },
+  "answer_types": {
+   "FreeForm": 1109,
+   "Numerical": 402,
+   "Range": 34,
+   "WikipediaEntity": 9768
+  },
+  "questions": 11313
+ },
+ "other_copies": {
+  "DPR": {
+   "file": "trivia-test.qa.csv.gz",
+   "rows": 11313,
+   "rows_with_an_empty_reference": 0,
+   "sha256": "e8adaadb1e5b4f010b17b34a47e2ccac5dc6e4a863588642d5d292c682f1bc1f"
+  },
+  "FlashRAG": {
+   "file": "test.jsonl",
+   "rows": 11313,
+   "rows_with_an_empty_reference": 0,
+   "sha256": "8f0891dece17a6a6472c87bf0e8c555c80673853d8dc7780be4d47158ec85290"
+  },
+  "KILT": {
+   "file": "triviaqa-dev_id-kilt.jsonl",
+   "rows": 5359,
+   "rows_with_an_empty_reference": 0,
+   "sha256": "bb505d8437100589de72256bf0d106a4a72da01df5a977fbc778688b8621d5a6"
+  }
+ },
+ "rescoring": {
+  "TriviaQA (11,313), 13B": {
+   "accuracy_empty_and_unit_multiplier_removed": 66.711,
+   "accuracy_empty_removed": 66.773,
+   "accuracy_only_aliases_and_values": 66.508,
+   "accuracy_released": 67.94,
+   "further_questions_changed_by_keeping_only_aliases_and_values": 30,
+   "further_questions_changed_by_removing_unit_and_multiplier": 7,
+   "numeric_questions": 436,
+   "numeric_questions_correct": {
+    "empty_removed": 305,
+    "only_aliases_and_values": 275,
+    "released": 436
+   },
+   "questions": 11313,
+   "questions_changed_by_removing_empty": 132
+  },
+  "TriviaQA (11,313), 7B": {
+   "accuracy_empty_and_unit_multiplier_removed": 64.254,
+   "accuracy_empty_removed": 64.298,
+   "accuracy_only_aliases_and_values": 63.988,
+   "accuracy_released": 65.562,
+   "further_questions_changed_by_keeping_only_aliases_and_values": 35,
+   "further_questions_changed_by_removing_unit_and_multiplier": 5,
+   "numeric_questions": 436,
+   "numeric_questions_correct": {
+    "empty_removed": 294,
+    "only_aliases_and_values": 259,
+    "released": 436
+   },
+   "questions": 11313,
+   "questions_changed_by_removing_empty": 143
+  },
+  "TriviaQA (7,313), 13B": {
+   "accuracy_empty_and_unit_multiplier_removed": 66.539,
+   "accuracy_empty_removed": 66.566,
+   "accuracy_only_aliases_and_values": 66.293,
+   "accuracy_released": 67.537,
+   "further_questions_changed_by_keeping_only_aliases_and_values": 20,
+   "further_questions_changed_by_removing_unit_and_multiplier": 2,
+   "numeric_questions": 242,
+   "numeric_questions_correct": {
+    "empty_removed": 172,
+    "only_aliases_and_values": 152,
+    "released": 242
+   },
+   "questions": 7313,
+   "questions_changed_by_removing_empty": 71
+  },
+  "TriviaQA (7,313), 7B": {
+   "accuracy_empty_and_unit_multiplier_removed": 65.117,
+   "accuracy_empty_removed": 65.144,
+   "accuracy_only_aliases_and_values": 64.871,
+   "accuracy_released": 66.17,
+   "further_questions_changed_by_keeping_only_aliases_and_values": 20,
+   "further_questions_changed_by_removing_unit_and_multiplier": 2,
+   "numeric_questions": 242,
+   "numeric_questions_correct": {
+    "empty_removed": 168,
+    "only_aliases_and_values": 148,
+    "released": 242
+   },
+   "questions": 7313,
+   "questions_changed_by_removing_empty": 75
+  }
+ }
+}

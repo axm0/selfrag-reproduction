@@ -1,0 +1,11 @@
+member | local time stored | universal time stored | implied UTC offset (hours) | system that wrote the entry (3 = Unix)
+eval_data/ | 2023-10-18 13:41:08 | 2023-10-18 20:41:08 | -7.0 | 3
+eval_data/asqa_eval_gtr_top100.json | 2023-10-18 13:37:34 | 2023-10-18 20:37:34 | -7.0 | 3
+eval_data/factscore_unlabeled_alpaca_13b_retrieval.jsonl | 2023-10-18 13:39:14 | 2023-10-18 20:39:14 | -7.0 | 3
+eval_data/popqa_longtail_w_gs.jsonl | 2023-10-18 13:40:04 | 2023-10-18 20:40:03 | -7.0 | 3
+eval_data/triviaqa_test_w_gs.jsonl | 2023-10-18 13:41:02 | 2023-10-18 20:41:01 | -7.0 | 3
+eval_data/arc_challenge_processed.jsonl | 2023-10-18 13:38:14 | 2023-10-18 20:38:13 | -7.0 | 3
+eval_data/health_claims_processed.jsonl | 2023-10-18 13:38:02 | 2023-10-18 20:38:02 | -7.0 | 3
+eval_data/popqa_longtail.jsonl | 2023-10-18 13:39:52 | 2023-10-18 20:39:52 | -7.0 | 3
+eval_data/triviaqa_test.jsonl | 2023-10-18 13:36:56 | 2023-10-18 20:36:55 | -7.0 | 3
+latest data file: 2023-10-18 20:41:01 UT; commit that added the link to the README: 2023-10-18 23:50:09 UT (typed in); difference 3:09:08

@@ -1,0 +1,36 @@
+# Inference side (the official Self-RAG scripts under vLLM), Python 3.10, CUDA 12.1.
+#
+# The full package list of the rented GPU machine is env/pip_freeze_rented_gpu.txt (`pip freeze`, 132 lines). Its
+# setup log (outputs/logs/rented_gpu_setup.log) records that this list was identical to the 16 GB machine's; the
+# 16 GB machine's own pip_freeze.txt was not copied off that machine. This file is the short form: what the setup
+# scripts ask for.
+#
+# 1. the pins passed to the installer by run/pc_selfrag_setup.sh
+vllm==0.2.6
+transformers==4.36.2
+tokenizers==0.15.0
+accelerate==0.25.0
+datasets==2.15.0
+peft==0.7.1
+einops==0.7.0
+sacrebleu==2.4.0
+rouge_score==0.1.2
+evaluate==0.4.1
+# 2. the pin added by run/pc_selfrag_model.sh (the unpinned install resolved to numpy 2.x, which torch 2.1.2 cannot load)
+numpy==1.26.4
+# 3. versions resolved by the installer or installed by hand (see the freeze)
+torch==2.1.2          # 2.1.2+cu121 on the run machines
+openai==0.28.1
+tiktoken==0.5.2
+# 4. installed without a pin by run/pc_selfrag_setup.sh (resolved versions are in the freeze)
+tqdm
+spacy
+scikit-learn
+jsonlines
+filelock
+nltk
+sentencepiece
+huggingface_hub
+#
+# ASQA scoring ran in a separate environment: env/pip_freeze_asqa_scoring.txt (Python 3.11, torch 2.4.1+cu124,
+# transformers 4.44.2, accelerate 0.34.2), with ALCE at commit 246c476 and google/t5_xxl_true_nli_mixture.

@@ -1,0 +1,20 @@
+--- a/retrieval_lm/run_long_form_static.py
++++ b/retrieval_lm/run_long_form_static.py
+@@ -4,6 +4,7 @@
+ import numpy as np
+ import json
+ import argparse
++import os
+ from vllm import LLM, SamplingParams
+ from utils import TASK_INST, PROMPT_DICT, load_special_tokens, load_jsonlines, postprocess, fix_spacing
+ 
+@@ -348,7 +349,8 @@
+ 
+     if args.world_size is not None:
+         model = LLM(model=args.model_name, download_dir=args.download_dir,
+-                    dtype=args.dtype, tensor_parallel_size=args.world_size,)
++                    dtype=args.dtype, tensor_parallel_size=args.world_size,
++                    gpu_memory_utilization=float(os.environ.get("VLLM_GPU_UTIL", "0.9")),)
+ 
+     else:
+         model = LLM(model=args.model_name,

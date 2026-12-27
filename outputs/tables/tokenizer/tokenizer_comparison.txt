@@ -1,0 +1,11 @@
+Tokenizer comparison (written by selfrag_tokenizer_records.py)
+
+transformers: pinned 4.36.2 (LlamaTokenizerFast), current 5.25.1 (LlamaTokenizer)
+special tokens listed by the tokenizer as loaded: pinned 19, current 4
+   pinned:  <s>, </s>, <unk>, <pad>, [No Retrieval], [Retrieval], [Continue to Use Evidence], [Irrelevant], [Relevant], <paragraph>, </paragraph>, [Utility:1], [Utility:2], [Utility:3], [Utility:4], [Utility:5], [Fully supported], [Partially supported], [No support / Contradictory]
+   current: <s>, </s>, <unk>, <pad>
+ids of the fifteen added tokens equal on both stacks: True
+a short id sequence decoded with skip_special_tokens=True: pinned ' world', current '[Irrelevant]  world</paragraph>[No Retrieval][Retrieval]'
+prompts of the first 200 PopQA questions:
+   without a passage: 200, same token ids on both stacks: 200
+   with a passage:    2000, different token ids: 2000

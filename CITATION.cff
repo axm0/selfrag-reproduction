@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+title: "Code and outputs for: A Reproducibility Study of Self-RAG"
+type: software
+authors:
+  - family-names: "Mohammed"
+    given-names: "Abdul Aziz"
+    affiliation: "The University of Texas at Dallas"
+    orcid: "https://orcid.org/0009-0003-7340-1948"
+version: "1.0.0"
+repository-code: "https://github.com/axm0/selfrag-reproduction"
+license: MIT
+preferred-citation:
+  type: article
+  title: "A Reproducibility Study of Self-RAG"
+  authors:
+    - family-names: "Mohammed"
+      given-names: "Abdul Aziz"
+  year: 2026
+  journal: "arXiv preprint"

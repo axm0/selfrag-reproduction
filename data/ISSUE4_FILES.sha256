@@ -1,0 +1,14 @@
+# Public files linked in issue 4 of AkariAsai/self-rag ("Reproducing the ASQA numbers"), read by
+# analysis/selfrag_issue4_diff.py and by the DATA_DIR checks of verify/verify_paper.py. They are other people's
+# uploads and are not redistributed here. Fetched 2026-12-25; put them in $DATA_DIR/issue4_diff/ under these names.
+#
+# author_side.json and reproduction_side.json are the strings "left" and "right" of the state embedded in the page
+#   https://www.diffchecker.com/HLAGTddk/   (title "author_vs_reproduction", linked in the comment of 2024-04-23,
+#   https://github.com/AkariAsai/self-rag/issues/4#issuecomment-2072151620); `DATA_DIR=... python -I analysis/selfrag_issue4_diff.py
+#   --extract` writes them from a saved copy of the page named diffchecker_HLAGTddk.html in that folder and stops;
+#   the same command without --extract then writes the table (it does not record the page itself).
+# first_reporter_output_20231025.json is the attachment of the issue's opening post:
+#   https://drive.google.com/uc?export=download&id=1b2CEEq90LZIBj5NOyMrFZrD8smvzmzt2
+ac1dab91fabf9009e839b9a68311610332aa27faeb01ac26f2dd22f033f6c133  issue4_diff/author_side.json
+4994b9522bf98a5e5ca9ded4d75efedf3ab49172ebee8d4a55e6dd926d7a203f  issue4_diff/reproduction_side.json
+2655d16fff3521e5940b1205021bb050c0ce4bfca491579ea075e2332acda301  issue4_diff/first_reporter_output_20231025.json

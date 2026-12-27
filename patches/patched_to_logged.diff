@@ -1,0 +1,45 @@
+--- a/retrieval_lm/run_short_form.py
++++ b/retrieval_lm/run_short_form_logged.py
+@@ -48,6 +48,9 @@
+     return answer
+ 
+ 
++_DECISION_LOG = []  # logging only: [Retrieval] / [No Retrieval] log-probabilities per question
++
++
+ def call_model_rerank_w_scores_batch(prompt, evidences, model, max_new_tokens=15,
+                                      ret_tokens=None, rel_tokens=None, grd_tokens=None, ut_tokens=None,
+                                      use_seqscore=False, threshold=0.5,
+@@ -79,6 +82,7 @@
+                 score_dict[tok] = float(prob)
+             do_retrieve = score_dict["[Retrieval]"] / (
+                 score_dict["[Retrieval]"] + score_dict["[No Retrieval]"]) > threshold
++            _DECISION_LOG.append({"logp": {k: float(v) for k, v in score_dict.items()}, "do_retrieve": bool(do_retrieve)})
+         else:
+             do_retrieve = "[Retrieval]" in pred
+ 
+@@ -164,7 +168,14 @@
+                                      "grd_score_dict": grd_score_dict,
+                                      "ut_score_dict": utility_score}
+             results["retrieval_{}".format(p_idx)] = {
+-                "pred": pred_text, "score": final_score, "ctx": evidences[p_idx]}
++                "pred": pred_text, "score": final_score, "ctx": evidences[p_idx],
++                # logging only (added for the reproduction study; nothing below reads these fields)
++                "rel": float(relevance_score), "sup": float(ground_score), "use": float(utility_score),
++                "seq": float(seq_score), "n_tokens": len(pred_token_ids),
++                "has_sup": len(grd_score_dict[p_idx]) == 3, "has_use": len(ut_score_dict[p_idx]) == 5,
++                "rel_probs": {k: float(v) for k, v in relevance_score_dict[p_idx].items()},
++                "sup_probs": {k: float(v) for k, v in grd_score_dict[p_idx].items()},
++                "use_probs": {k: float(v) for k, v in ut_score_dict[p_idx].items()}}
+ 
+     else:
+         sampling_params = SamplingParams(
+@@ -363,6 +374,8 @@
+     with open(args.output_file, "w") as outfile:
+         json.dump(final_results, outfile)
+ 
++    with open(args.output_file + "_decisions.json", "w") as outfile:  # logging only
++        json.dump(_DECISION_LOG, outfile)
+     print("Final result: {0}".format(np.mean(metric_results)))
+     print("Retrieval Frequencies: {0}".format(count / len(final_results)))
+ 

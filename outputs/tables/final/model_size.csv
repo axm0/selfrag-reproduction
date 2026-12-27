@@ -1,0 +1,26 @@
+n,a,a_lo,a_hi,b,b_lo,b_hi,diff,dlo,dhi,se,mdd,p,test,gained,lost,dataset,comparison,file_13b,file_7b,same_final_answer
+1399,55.8971,53.2523,58.4703,55.0393,52.466,57.6841,0.857756,-0.929235,2.71623,0.923234,2.58506,0.393301,McNemar exact,89,77,popqa,"13B minus 7B, released rule",outputs/per_question/pod_run/out/popqa_13b.json,outputs/per_question/pc_run/out2/popqa_adaptive.json,490
+1399,51.2509,48.6758,53.8956,50.8935,48.2487,53.5382,0.357398,-1.00071,1.78699,0.701595,1.96447,0.684859,McNemar exact,51,46,popqa,"13B minus 7B, First passage",,,
+1399,70.7648,68.3345,73.1237,70.1215,67.6912,72.5518,0.643317,-0.714796,2.00143,0.691473,1.93613,0.406924,McNemar exact,51,42,popqa,"13B minus 7B, Oracle passage",,,
+1399,25.1608,22.8735,27.3767,27.8056,25.3753,30.0929,-2.64475,-4.50322,-0.786276,0.940117,2.63233,0.00603784,McNemar exact,68,105,popqa,"13B minus 7B, Pre-retrieval answer",,,
+1399,32.6019,30.7791,34.4031,33.7312,31.787,35.6397,-1.12938,-1.85132,-0.407434,0.36797,1.03032,0.00262481,sign-flip z,214,317,popqa,"13B minus 7B, Random passage (expected)",,,
+987,76.3931,73.6575,78.926,71.9352,69.1996,74.6707,4.45795,2.12766,6.78825,1.17036,3.27702,0.000201797,McNemar exact,90,46,pubhealth,"13B minus 7B, released rule",outputs/per_question/pod_run/out/pubhealth_13b.json,outputs/per_question/pc_run/out2/pubhealth.json,851
+987,75.4813,72.7457,78.1155,71.0233,68.1864,73.7614,4.45795,2.02634,6.88956,1.23105,3.44694,0.000409773,McNemar exact,97,53,pubhealth,"13B minus 7B, First passage",,,
+987,80.8511,78.4195,83.1814,77.1023,74.4681,79.6353,3.74873,1.51976,5.97771,1.1179,3.13013,0.00108443,McNemar exact,80,43,pubhealth,"13B minus 7B, Oracle passage",,,
+987,72.3404,69.6049,75.076,70.0101,67.0719,72.847,2.33029,0.506586,4.154,0.937778,2.62578,0.0178276,McNemar exact,55,32,pubhealth,"13B minus 7B, Pre-retrieval answer",,,
+987,76.1297,73.5765,78.5613,71.773,69.1185,74.3465,4.35664,2.35056,6.34296,1.02285,2.86399,2.45463e-05,sign-flip z,152,87,pubhealth,"13B minus 7B, Random passage (expected)",,,
+1172,73.2082,70.6485,75.7679,67.1502,64.5051,69.7952,6.05802,3.41297,8.7884,1.36836,3.8314,1.11915e-05,McNemar exact,164,93,arc,"13B minus 7B, released rule",outputs/per_question/pod_run/out/arc_c_13b.json,outputs/per_question/pc_run/out2/arc_c.json,849
+1172,72.6962,70.1365,75.256,67.5768,64.9317,70.2218,5.11945,2.4744,7.76451,1.35085,3.78237,0.000201022,McNemar exact,157,97,arc,"13B minus 7B, First passage",,,
+1172,77.2184,74.8294,79.6075,70.6485,68.0034,73.2082,6.56997,4.01024,9.12969,1.31758,3.68922,8.8833e-07,McNemar exact,160,83,arc,"13B minus 7B, Oracle passage",,,
+1172,73.9761,71.5017,76.5358,66.2969,63.5666,69.0273,7.67918,5.03413,10.4096,1.38978,3.89139,5.18596e-08,McNemar exact,181,91,arc,"13B minus 7B, Pre-retrieval answer",,,
+1172,72.7133,70.2901,75.2048,67.099,64.5051,69.6928,5.61433,3.17406,8.13993,1.27837,3.57944,1.19286e-05,sign-flip z,214,138,arc,"13B minus 7B, Random passage (expected)",,,
+7313,67.5373,66.4707,68.6175,66.1698,65.0622,67.2501,1.36743,0.546971,2.18788,0.414826,1.16151,0.00123042,McNemar exact,520,420,tqa_wgs,"13B minus 7B, released rule",outputs/per_question/pod_run/out/triviaqa_13b.json,outputs/per_question/pod_run/out/triviaqa_adaptive.json,1840
+7313,63.4487,62.3137,64.5699,60.8779,59.7566,62.0129,2.57076,1.805,3.30918,0.383734,1.07446,1.19259e-11,McNemar exact,478,290,tqa_wgs,"13B minus 7B, First passage",,,
+7313,79.8715,78.9553,80.774,79.8304,78.9143,80.7329,0.0410228,-0.423903,0.505948,0.236276,0.661574,0.90885,McNemar exact,154,151,tqa_wgs,"13B minus 7B, Oracle passage",,,
+7313,55.5723,54.4236,56.7072,47.6002,46.4515,48.7488,7.9721,6.91919,9.02502,0.541212,1.51539,1.94545e-49,McNemar exact,1085,502,tqa_wgs,"13B minus 7B, Pre-retrieval answer",,,
+7313,53.7317,52.8579,54.6096,52.5448,51.6778,53.435,1.18693,0.747949,1.6204,0.221793,0.621019,9.10229e-08,sign-flip z,1924,1891,tqa_wgs,"13B minus 7B, Random passage (expected)",,,
+11313,67.9395,67.0644,68.8146,65.5617,64.669,66.4545,2.3778,1.75904,3.00539,0.314971,0.881919,5.43083e-14,McNemar exact,774,505,tqa_full,"13B minus 7B, released rule",outputs/per_question/pod_run/out/triviaqa_full_13b.json,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,2961
+11313,64.3154,63.4138,65.1993,61.3896,60.4791,62.3,2.92584,2.31592,3.53576,0.307067,0.859787,1.28886e-21,McNemar exact,770,439,tqa_full,"13B minus 7B, First passage",,,
+11313,78.644,77.8662,79.4042,77.9192,77.1411,78.6882,0.72483,0.309379,1.14028,0.212141,0.593995,0.000772313,McNemar exact,332,250,tqa_full,"13B minus 7B, Oracle passage",,,
+11313,56.466,55.529,57.3853,47.9183,46.9725,48.8376,8.54769,7.70795,9.39627,0.428581,1.20003,3.7854e-87,McNemar exact,1708,741,tqa_full,"13B minus 7B, Pre-retrieval answer",,,
+11313,57.6408,56.8647,58.3842,52.6156,51.8669,53.3599,5.02519,4.63272,5.40794,0.197256,0.552317,4.05104e-136,sign-flip z,3437,1521,tqa_full,"13B minus 7B, Random passage (expected)",,,

@@ -1,0 +1,1226 @@
+{
+ "baseline_cells": [
+  {
+   "answers": 4197,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 0,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/batch_size_check/llama2-13b-chat_noret_popqa_bs100.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 4197,
+   "answers_with_passage_span": 221,
+   "answers_with_question": 1,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/batch_size_check/llama2-13b-chat_ret_popqa_bs100.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 4175,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 52,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/batch_size_check/llama2-13b_noret_popqa_bs100.json.gz",
+   "withheld": 22
+  },
+  {
+   "answers": 4195,
+   "answers_with_passage_span": 162,
+   "answers_with_question": 92,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/batch_size_check/llama2-13b_ret_popqa_bs100.json.gz",
+   "withheld": 2
+  },
+  {
+   "answers": 4094,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 71,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/batch_size_check/llama2-7b_noret_popqa_bs100.json.gz",
+   "withheld": 103
+  },
+  {
+   "answers": 7226,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 84,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/batch_size_check/llama2-7b_noret_tqa7313.json.gz",
+   "withheld": 87
+  },
+  {
+   "answers": 4187,
+   "answers_with_passage_span": 264,
+   "answers_with_question": 55,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/batch_size_check/llama2-7b_ret_popqa_bs100.json.gz",
+   "withheld": 10
+  },
+  {
+   "answers": 7295,
+   "answers_with_passage_span": 630,
+   "answers_with_question": 161,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/batch_size_check/llama2-7b_ret_tqa7313.json.gz",
+   "withheld": 18
+  },
+  {
+   "answers": 3516,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 70,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b-chat_noret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 4197,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 0,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b-chat_noret_popqa.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 2961,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 3,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b-chat_noret_pubhealth.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 33939,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 69,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b-chat_noret_tqa11313.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 21938,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 49,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b-chat_noret_tqa7313.json.gz",
+   "withheld": 1
+  },
+  {
+   "answers": 3516,
+   "answers_with_passage_span": 52,
+   "answers_with_question": 50,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b-chat_ret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 4197,
+   "answers_with_passage_span": 221,
+   "answers_with_question": 1,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b-chat_ret_popqa.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 2961,
+   "answers_with_passage_span": 23,
+   "answers_with_question": 15,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b-chat_ret_pubhealth.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 33939,
+   "answers_with_passage_span": 2929,
+   "answers_with_question": 32,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b-chat_ret_tqa11313.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 21939,
+   "answers_with_passage_span": 1944,
+   "answers_with_question": 18,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b-chat_ret_tqa7313.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 3516,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 14,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b_noret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 4170,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 53,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b_noret_popqa.json.gz",
+   "withheld": 27
+  },
+  {
+   "answers": 2958,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 21,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b_noret_pubhealth.json.gz",
+   "withheld": 3
+  },
+  {
+   "answers": 33893,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 253,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b_noret_tqa11313.json.gz",
+   "withheld": 46
+  },
+  {
+   "answers": 21907,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 180,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b_noret_tqa7313.json.gz",
+   "withheld": 32
+  },
+  {
+   "answers": 3515,
+   "answers_with_passage_span": 51,
+   "answers_with_question": 30,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b_ret_arc.json.gz",
+   "withheld": 1
+  },
+  {
+   "answers": 4197,
+   "answers_with_passage_span": 162,
+   "answers_with_question": 101,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b_ret_popqa.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 2961,
+   "answers_with_passage_span": 10,
+   "answers_with_question": 36,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b_ret_pubhealth.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 33932,
+   "answers_with_passage_span": 1799,
+   "answers_with_question": 1101,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b_ret_tqa11313.json.gz",
+   "withheld": 7
+  },
+  {
+   "answers": 21938,
+   "answers_with_passage_span": 1187,
+   "answers_with_question": 684,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-13b_ret_tqa7313.json.gz",
+   "withheld": 1
+  },
+  {
+   "answers": 3515,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 11,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-7b_noret_arc.json.gz",
+   "withheld": 1
+  },
+  {
+   "answers": 4123,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 61,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-7b_noret_popqa.json.gz",
+   "withheld": 74
+  },
+  {
+   "answers": 4935,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 13,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-7b_noret_pubhealth.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 33509,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 453,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/readme_configuration/llama2-7b_noret_tqa11313.json.gz",
+   "withheld": 430
+  },
+  {
+   "answers": 21640,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 286,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-7b_noret_tqa7313.json.gz",
+   "withheld": 299
+  },
+  {
+   "answers": 3508,
+   "answers_with_passage_span": 151,
+   "answers_with_question": 51,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-7b_ret_arc.json.gz",
+   "withheld": 8
+  },
+  {
+   "answers": 6982,
+   "answers_with_passage_span": 541,
+   "answers_with_question": 110,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-7b_ret_popqa.json.gz",
+   "withheld": 13
+  },
+  {
+   "answers": 2959,
+   "answers_with_passage_span": 28,
+   "answers_with_question": 82,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/readme_configuration/llama2-7b_ret_pubhealth.json.gz",
+   "withheld": 2
+  },
+  {
+   "answers": 33872,
+   "answers_with_passage_span": 2879,
+   "answers_with_question": 771,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/readme_configuration/llama2-7b_ret_tqa11313.json.gz",
+   "withheld": 67
+  },
+  {
+   "answers": 21889,
+   "answers_with_passage_span": 1981,
+   "answers_with_question": 482,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/readme_configuration/llama2-7b_ret_tqa7313.json.gz",
+   "withheld": 50
+  },
+  {
+   "answers": 3516,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 33,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-13b-chat_noret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 4197,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 3,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/second_configuration/llama2-13b-chat_noret_popqa.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 2960,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 94,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-13b-chat_noret_pubhealth.json.gz",
+   "withheld": 1
+  },
+  {
+   "answers": 22626,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 15,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/second_configuration/llama2-13b-chat_noret_tqa11313.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 14626,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 14,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/second_configuration/llama2-13b-chat_noret_tqa7313.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 3516,
+   "answers_with_passage_span": 44,
+   "answers_with_question": 7,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-13b-chat_ret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 4197,
+   "answers_with_passage_span": 171,
+   "answers_with_question": 10,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/second_configuration/llama2-13b-chat_ret_popqa.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 2961,
+   "answers_with_passage_span": 67,
+   "answers_with_question": 75,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-13b-chat_ret_pubhealth.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 22626,
+   "answers_with_passage_span": 1378,
+   "answers_with_question": 172,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/second_configuration/llama2-13b-chat_ret_tqa11313.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 14626,
+   "answers_with_passage_span": 782,
+   "answers_with_question": 236,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/second_configuration/llama2-13b-chat_ret_tqa7313.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 3512,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 27,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-13b_noret_arc.json.gz",
+   "withheld": 4
+  },
+  {
+   "answers": 2954,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 21,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-13b_noret_pubhealth.json.gz",
+   "withheld": 7
+  },
+  {
+   "answers": 3516,
+   "answers_with_passage_span": 118,
+   "answers_with_question": 40,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-13b_ret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 4197,
+   "answers_with_passage_span": 338,
+   "answers_with_question": 62,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/second_configuration/llama2-13b_ret_popqa.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 2961,
+   "answers_with_passage_span": 32,
+   "answers_with_question": 61,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-13b_ret_pubhealth.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 22622,
+   "answers_with_passage_span": 1476,
+   "answers_with_question": 618,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/second_configuration/llama2-13b_ret_tqa11313.json.gz",
+   "withheld": 4
+  },
+  {
+   "answers": 14625,
+   "answers_with_passage_span": 822,
+   "answers_with_question": 269,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/second_configuration/llama2-13b_ret_tqa7313.json.gz",
+   "withheld": 1
+  },
+  {
+   "answers": 3513,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 27,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-7b_noret_arc.json.gz",
+   "withheld": 3
+  },
+  {
+   "answers": 2959,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 10,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-7b_noret_pubhealth.json.gz",
+   "withheld": 2
+  },
+  {
+   "answers": 3511,
+   "answers_with_passage_span": 214,
+   "answers_with_question": 81,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-7b_ret_arc.json.gz",
+   "withheld": 5
+  },
+  {
+   "answers": 4196,
+   "answers_with_passage_span": 415,
+   "answers_with_question": 39,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/second_configuration/llama2-7b_ret_popqa.json.gz",
+   "withheld": 1
+  },
+  {
+   "answers": 2959,
+   "answers_with_passage_span": 76,
+   "answers_with_question": 126,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/second_configuration/llama2-7b_ret_pubhealth.json.gz",
+   "withheld": 2
+  },
+  {
+   "answers": 22614,
+   "answers_with_passage_span": 1585,
+   "answers_with_question": 303,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/second_configuration/llama2-7b_ret_tqa11313.json.gz",
+   "withheld": 12
+  },
+  {
+   "answers": 14621,
+   "answers_with_passage_span": 1157,
+   "answers_with_question": 218,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/second_configuration/llama2-7b_ret_tqa7313.json.gz",
+   "withheld": 5
+  },
+  {
+   "answers": 1172,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 0,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-13b-chat_noret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 2798,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 0,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/third_configuration/llama2-13b-chat_noret_popqa.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 987,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 4,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-13b-chat_noret_pubhealth.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 11313,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 10,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/third_configuration/llama2-13b-chat_noret_tqa11313.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 1172,
+   "answers_with_passage_span": 19,
+   "answers_with_question": 7,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-13b-chat_ret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 1399,
+   "answers_with_passage_span": 83,
+   "answers_with_question": 5,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/third_configuration/llama2-13b-chat_ret_popqa.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 987,
+   "answers_with_passage_span": 19,
+   "answers_with_question": 21,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-13b-chat_ret_pubhealth.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 11313,
+   "answers_with_passage_span": 805,
+   "answers_with_question": 92,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/third_configuration/llama2-13b-chat_ret_tqa11313.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 7313,
+   "answers_with_passage_span": 548,
+   "answers_with_question": 142,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/third_configuration/llama2-13b-chat_ret_tqa7313.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 1172,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 71,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-13b_noret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 1367,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 443,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/third_configuration/llama2-13b_noret_popqa.json.gz",
+   "withheld": 32
+  },
+  {
+   "answers": 980,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 43,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-13b_noret_pubhealth.json.gz",
+   "withheld": 7
+  },
+  {
+   "answers": 11141,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 2051,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/third_configuration/llama2-13b_noret_tqa11313.json.gz",
+   "withheld": 172
+  },
+  {
+   "answers": 1172,
+   "answers_with_passage_span": 45,
+   "answers_with_question": 286,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-13b_ret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 1393,
+   "answers_with_passage_span": 402,
+   "answers_with_question": 135,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/third_configuration/llama2-13b_ret_popqa.json.gz",
+   "withheld": 6
+  },
+  {
+   "answers": 986,
+   "answers_with_passage_span": 50,
+   "answers_with_question": 330,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-13b_ret_pubhealth.json.gz",
+   "withheld": 1
+  },
+  {
+   "answers": 11257,
+   "answers_with_passage_span": 2696,
+   "answers_with_question": 2581,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/third_configuration/llama2-13b_ret_tqa11313.json.gz",
+   "withheld": 56
+  },
+  {
+   "answers": 7288,
+   "answers_with_passage_span": 1962,
+   "answers_with_question": 1131,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/third_configuration/llama2-13b_ret_tqa7313.json.gz",
+   "withheld": 25
+  },
+  {
+   "answers": 1172,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 342,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-7b_noret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 1388,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 462,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/third_configuration/llama2-7b_noret_popqa.json.gz",
+   "withheld": 11
+  },
+  {
+   "answers": 987,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 45,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-7b_noret_pubhealth.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 11184,
+   "answers_with_passage_span": 0,
+   "answers_with_question": 3994,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/third_configuration/llama2-7b_noret_tqa11313.json.gz",
+   "withheld": 129
+  },
+  {
+   "answers": 1172,
+   "answers_with_passage_span": 64,
+   "answers_with_question": 216,
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-7b_ret_arc.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 1399,
+   "answers_with_passage_span": 309,
+   "answers_with_question": 203,
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "baselines/third_configuration/llama2-7b_ret_popqa.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 987,
+   "answers_with_passage_span": 38,
+   "answers_with_question": 115,
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "baselines/third_configuration/llama2-7b_ret_pubhealth.json.gz",
+   "withheld": 0
+  },
+  {
+   "answers": 11309,
+   "answers_with_passage_span": 1968,
+   "answers_with_question": 2746,
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "baselines/third_configuration/llama2-7b_ret_tqa11313.json.gz",
+   "withheld": 4
+  },
+  {
+   "answers": 7312,
+   "answers_with_passage_span": 1704,
+   "answers_with_question": 1936,
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "baselines/third_configuration/llama2-7b_ret_tqa7313.json.gz",
+   "withheld": 1
+  }
+ ],
+ "rules": {
+  "question": "the whole question or claim, 20 or more characters, verbatim in the text",
+  "span": "60 or more consecutive characters of the passage the answer was written from"
+ },
+ "selfrag_runs": [
+  {
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "pc_run/out/arc_c.json",
+   "passage_answers": 5860,
+   "questions": 1172,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 7032,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pc_run/out/popqa_adaptive.json",
+   "passage_answers": 13990,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 144,
+   "span_from_passage_without_identifier": 179,
+   "texts": 15389,
+   "texts_with_question": 1,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pc_run/out/pubhealth.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "pc_run/out2/arc_c.json",
+   "passage_answers": 5860,
+   "questions": 1172,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 7032,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pc_run/out2/popqa_adaptive.json",
+   "passage_answers": 13990,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 144,
+   "span_from_passage_without_identifier": 179,
+   "texts": 15389,
+   "texts_with_question": 1,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pc_run/out2/popqa_noret.json",
+   "passage_answers": 0,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 1399,
+   "texts_with_question": 1,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pc_run/out2/pubhealth.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "pod_run/extra_controls/run1_tqa_7b_noret/triviaqa_full_7b_noret.json",
+   "passage_answers": 0,
+   "questions": 11313,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 11313,
+   "texts_with_question": 62,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pod_run/extra_controls/run2_popqa_13b_noret/popqa_13b_noret.json",
+   "passage_answers": 0,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 1399,
+   "texts_with_question": 1,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "pod_run/extra_controls/run3_tqa_13b_noret/triviaqa_full_13b_noret.json",
+   "passage_answers": 0,
+   "questions": 11313,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 11313,
+   "texts_with_question": 42,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "pod_run/extra_controls/run4_arc_13b_noret/arc_13b_noret.json",
+   "passage_answers": 0,
+   "questions": 1172,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 1172,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/extra_controls/run5c_pubhealth_13b_ws2_envyml/pubhealth_13b_1gpu_envyml.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/extra_controls/run5c_pubhealth_13b_ws2_envyml/pubhealth_13b_ws2_envyml.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/extra_controls/run6_pubhealth_13b_defaultmem/pubhealth_13b_defaultmem.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "pod_run/out/arc_c_13b.json",
+   "passage_answers": 5860,
+   "questions": 1172,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 7032,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "arc_challenge_processed.jsonl",
+   "file": "pod_run/out/arc_c_noret.json",
+   "passage_answers": 0,
+   "questions": 1172,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 1172,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pod_run/out/popqa_13b.json",
+   "passage_answers": 13990,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 150,
+   "span_from_passage_without_identifier": 175,
+   "texts": 15389,
+   "texts_with_question": 1,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/out/pubhealth_13b.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/out/pubhealth_noret.json",
+   "passage_answers": 0,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 987,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pod_run/out/smoke_popqa40.json",
+   "passage_answers": 400,
+   "questions": 40,
+   "span_from_passage_with_identifier": 11,
+   "span_from_passage_without_identifier": 5,
+   "texts": 440,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "pod_run/out/triviaqa_13b.json.gz",
+   "passage_answers": 73130,
+   "questions": 7313,
+   "span_from_passage_with_identifier": 642,
+   "span_from_passage_without_identifier": 1521,
+   "texts": 80443,
+   "texts_with_question": 275,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "pod_run/out/triviaqa_adaptive.json.gz",
+   "passage_answers": 73130,
+   "questions": 7313,
+   "span_from_passage_with_identifier": 495,
+   "span_from_passage_without_identifier": 1050,
+   "texts": 80443,
+   "texts_with_question": 89,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "pod_run/out/triviaqa_full_13b.json.gz",
+   "passage_answers": 113130,
+   "questions": 11313,
+   "span_from_passage_with_identifier": 1269,
+   "span_from_passage_without_identifier": 0,
+   "texts": 124443,
+   "texts_with_question": 247,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "triviaqa_test.jsonl",
+   "file": "pod_run/out/triviaqa_full_adaptive.json.gz",
+   "passage_answers": 113130,
+   "questions": 11313,
+   "span_from_passage_with_identifier": 1151,
+   "span_from_passage_without_identifier": 0,
+   "texts": 124443,
+   "texts_with_question": 120,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "triviaqa_test_w_gs.jsonl",
+   "file": "pod_run/pod13b_records/smoke/smoke13b_wgs40.json",
+   "passage_answers": 400,
+   "questions": 40,
+   "span_from_passage_with_identifier": 2,
+   "span_from_passage_without_identifier": 14,
+   "texts": 440,
+   "texts_with_question": 7,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail.jsonl",
+   "file": "pod_run/replication/arm1/out/popqa_longtail_7b.json",
+   "passage_answers": 13990,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 215,
+   "span_from_passage_without_identifier": 0,
+   "texts": 15389,
+   "texts_with_question": 1,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pod_run/replication/arm2/out/popqa_wgs_7b_new.json",
+   "passage_answers": 13990,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 152,
+   "span_from_passage_without_identifier": 189,
+   "texts": 15389,
+   "texts_with_question": 2,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pod_run/replication/arm2/out/popqa_wgs_7b_new_paraspace.json",
+   "passage_answers": 13990,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 145,
+   "span_from_passage_without_identifier": 183,
+   "texts": 15389,
+   "texts_with_question": 2,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pod_run/replication/arm2/out/popqa_wgs_7b_new_rep2.json",
+   "passage_answers": 13990,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 152,
+   "span_from_passage_without_identifier": 190,
+   "texts": 15389,
+   "texts_with_question": 2,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/replication/arm2/out/pubhealth_7b_new.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/replication/arm2/out/pubhealth_7b_new_rep2.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pod_run/replication/arm2/out/smoke_popqa40_new.json",
+   "passage_answers": 400,
+   "questions": 40,
+   "span_from_passage_with_identifier": 13,
+   "span_from_passage_without_identifier": 4,
+   "texts": 440,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pod_run/replication/arm2/out/smoke_popqa40_new_ids.json",
+   "passage_answers": 400,
+   "questions": 40,
+   "span_from_passage_with_identifier": 13,
+   "span_from_passage_without_identifier": 4,
+   "texts": 440,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pod_run/replication/arm3/out/popqa_wgs_llama3.json",
+   "passage_answers": 8840,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 216,
+   "span_from_passage_without_identifier": 182,
+   "texts": 10239,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pod_run/replication/arm3/out/popqa_wgs_llama3_always.json",
+   "passage_answers": 13990,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 300,
+   "span_from_passage_without_identifier": 277,
+   "texts": 13990,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/replication/arm3/out/pubhealth_llama3.json",
+   "passage_answers": 1000,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 1987,
+   "texts_with_question": 6,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/replication/arm3/out/pubhealth_llama3_always.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 4935,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "popqa_longtail_w_gs.jsonl",
+   "file": "pod_run/replication/control_pinned/out/popqa_wgs_7b_pinned.json",
+   "passage_answers": 13990,
+   "questions": 1399,
+   "span_from_passage_with_identifier": 143,
+   "span_from_passage_without_identifier": 181,
+   "texts": 15389,
+   "texts_with_question": 1,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/replication/control_pinned/out/pubhealth_7b_pinned.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/replication13b/arm2/out/pubhealth_13b_new.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/replication13b/control_pinned_a100/out/pubhealth_13b_pinned.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/replication13b/control_pinned_h100/out/pubhealth_13b_pinned.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/replication13b/control_pinned_l40s/out/pubhealth_13b_pinned.json",
+   "passage_answers": 4935,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 5922,
+   "texts_with_question": 0,
+   "withheld": 0
+  },
+  {
+   "evaluation_file": "health_claims_processed.jsonl",
+   "file": "pod_run/replication13b/noret/out/pubhealth_13b_noret.json",
+   "passage_answers": 0,
+   "questions": 987,
+   "span_from_passage_with_identifier": 0,
+   "span_from_passage_without_identifier": 0,
+   "texts": 987,
+   "texts_with_question": 0,
+   "withheld": 0
+  }
+ ],
+ "totals": {
+  "baseline_answers": 759319,
+  "baseline_answers_with_question": 25588,
+  "baseline_answers_with_question_by_file": {
+   "arc_challenge_processed.jsonl": 1363,
+   "health_claims_processed.jsonl": 1115,
+   "popqa_longtail_w_gs.jsonl": 1959,
+   "triviaqa_test.jsonl": 15261,
+   "triviaqa_test_w_gs.jsonl": 5890
+  },
+  "main_runs": 10,
+  "main_runs_passage_answers": 422090,
+  "main_runs_span_with_identifier": 3851,
+  "main_runs_span_without_identifier": 2925,
+  "main_runs_texts": 466458,
+  "main_runs_texts_with_question": 733,
+  "selfrag_runs": 44,
+  "selfrag_texts": 693619,
+  "selfrag_texts_with_question": 861
+ }
+}

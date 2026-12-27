@@ -1,0 +1,38 @@
+--- a/retrieval_lm/run_long_form_static.py
++++ b/retrieval_lm/run_long_form_static.py
+@@ -18,7 +18,7 @@
+         aug_prompts = [prompt]
+ 
+     sampling_params = SamplingParams(
+-        temperature=0.0, top_p=1.0, max_tokens=max_new_tokens, logprobs=32000, )
++        temperature=0.0, top_p=1.0, max_tokens=max_new_tokens, logprobs=32000, skip_special_tokens=False, )
+     preds = model.generate(aug_prompts, sampling_params)
+ 
+     # compute the scores for each generation
+@@ -158,7 +158,7 @@
+ 
+     if mode == "no_retrieval":
+         sampling_params = SamplingParams(
+-            temperature=0.0, top_p=1, max_tokens=max_new_tokens)
++            temperature=0.0, top_p=1, max_tokens=max_new_tokens, skip_special_tokens=False)
+         prompt += "[No Retrieval]"
+         preds = model.generate([prompt], sampling_params)
+         preds = [pred.outputs[0].text.split("\n\n")[0] for pred in preds]
+@@ -170,7 +170,7 @@
+ 
+     else:
+         sampling_params = SamplingParams(
+-            temperature=0.0, top_p=1, max_tokens=25, logprobs=32000)
++            temperature=0.0, top_p=1, max_tokens=25, logprobs=32000, skip_special_tokens=False)
+         preds = model.generate([prompt], sampling_params)
+         pred_log_probs = preds[0].outputs[0].logprobs
+         preds = [pred.outputs[0].text.split("\n\n")[0] for pred in preds]
+@@ -190,7 +190,7 @@
+ 
+     if do_retrieve is False:
+         sampling_params = SamplingParams(
+-            temperature=0.0, top_p=1, max_tokens=max_new_tokens)
++            temperature=0.0, top_p=1, max_tokens=max_new_tokens, skip_special_tokens=False)
+         prompt += "[No Retrieval]"
+         preds = model.generate([prompt], sampling_params)
+         preds = [pred.outputs[0].text.split("\n\n")[0] for pred in preds]

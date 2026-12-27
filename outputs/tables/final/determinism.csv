@@ -1,0 +1,4 @@
+dataset,unlogged,logged,n_unlogged,n_logged,compared,prompts_identical,final_answers_identical,metric_identical,passages,passage_answers_identical,passage_scores_identical,max_abs_score_difference,pre_retrieval_answers_identical
+PopQA,outputs/per_question/pc_run/out/popqa_adaptive.json,outputs/per_question/pc_run/out2/popqa_adaptive.json,1399,1399,1399,,1399,1399,13990,13990,13990,0,1399
+ARC-Challenge,outputs/per_question/pc_run/out/arc_c.json,outputs/per_question/pc_run/out2/arc_c.json,1172,1172,1172,,1172,1172,5860,5860,5860,0,1172
+PubHealth,outputs/per_question/pc_run/out/pubhealth.json,outputs/per_question/pc_run/out2/pubhealth.json,987,987,987,,987,987,4935,4935,4935,0,987

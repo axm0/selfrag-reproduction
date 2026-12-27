@@ -1,0 +1,149 @@
+rule,n,acc,lo,hi,acc_se,diff,dlo,dhi,se,mdd,p,test,gained,lost,dataset,model,file,selects_empty_answer,holm_p,survives_holm
+Released rule,1399,55.0393,52.466,57.6841,1.33735,0,0,0,0,0,1,McNemar exact,0,0,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,0,,
+Relevance only,1399,53.9671,51.3224,56.6119,1.33921,-1.07219,-2.50179,0.357398,0.729626,2.04295,0.171565,McNemar exact,45,60,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,0,0.923477,False
+Support only,1399,53.4668,50.822,56.1115,1.3432,-1.57255,-2.85919,-0.285919,0.650946,1.82265,0.0198269,McNemar exact,30,52,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,0,0.138788,False
+Utility only,1399,41.7441,39.0994,44.3174,1.32024,-13.2952,-15.654,-11.0079,1.18998,3.33195,1.03029e-28,McNemar exact,56,242,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,0,1.03029e-27,True
+Sequence score only,1399,52.1801,49.5354,54.8249,1.33959,-2.85919,-4.2173,-1.50107,0.691164,1.93526,4.49643e-05,McNemar exact,27,67,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,0,0.000404679,True
+Drop relevance,1399,54.9678,52.3231,57.6126,1.33727,-0.0714796,-0.571837,0.357398,0.238346,0.667368,1,McNemar exact,5,6,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,0,1,False
+Drop support,1399,54.8249,52.2516,57.4696,1.33623,-0.214439,-1.28663,0.857756,0.547327,1.53252,0.794844,McNemar exact,28,31,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,0,1,False
+Drop utility,1399,55.0393,52.466,57.6841,1.33268,0,-0.500357,0.500357,0.247363,0.692617,1,McNemar exact,6,6,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,0,1,False
+Critique signals only (drop sequence score),1399,54.1101,51.4635,56.6851,1.34315,-0.929235,-2.14439,0.285919,0.608987,1.70516,0.153913,McNemar exact,29,42,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,0,0.923477,False
+Utility weight 0.5,1399,55.1108,52.5375,57.7555,1.33307,0.0714796,-0.214439,0.428878,0.161922,0.453382,1,McNemar exact,3,2,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,0,1,False
+First passage,1399,50.8935,48.2487,53.5382,1.34004,-4.14582,-6.14725,-2.1426,1.02226,2.86234,7.00721e-05,McNemar exact,75,133,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,,0.000560577,True
+Random passage (expected),1399,33.7312,31.787,35.6397,0.975887,-21.3081,-23.3024,-19.3708,1.00611,2.81711,7.79087e-76,sign-flip z,211,591,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,,9.34904e-75,True
+Oracle passage,1399,70.1215,67.6912,72.5518,1.2204,15.0822,13.2237,17.0122,0.965093,2.70226,6.07716e-64,McNemar exact,211,0,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,,6.68488e-63,True
+Pre-retrieval answer,1399,27.8056,25.3753,30.0929,1.20454,-27.2337,-29.8785,-24.6605,1.33306,3.73255,8.91005e-82,McNemar exact,39,420,popqa,7B,outputs/per_question/pc_run/out2/popqa_adaptive.json,,1.15831e-80,True
+Released rule,1399,55.8971,53.2523,58.4703,1.3354,0,0,0,0,0,1,McNemar exact,0,0,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,0,,
+Relevance only,1399,53.1094,50.4646,55.6844,1.33398,-2.78771,-4.43174,-1.14367,0.821208,2.29938,0.000832042,McNemar exact,46,85,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,16,0.00582429,True
+Support only,1399,55.2538,52.609,57.8985,1.33939,-0.643317,-1.78699,0.500357,0.586256,1.64152,0.328432,McNemar exact,29,38,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,0,1,False
+Utility only,1399,40.243,37.6698,42.8163,1.31547,-15.654,-18.0129,-13.3667,1.17824,3.29906,8.76334e-40,McNemar exact,42,261,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,0,8.76334e-39,True
+Sequence score only,1399,45.0322,42.4589,47.6054,1.32311,-10.8649,-12.8663,-8.93495,1.00099,2.80276,4.75222e-28,McNemar exact,29,181,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,130,4.277e-27,True
+Drop relevance,1399,56.04,53.4668,58.6133,1.32937,0.142959,-0.500357,0.857756,0.35031,0.980867,0.83882,McNemar exact,13,11,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,0,1,False
+Drop support,1399,55.4682,52.8234,58.0432,1.33281,-0.428878,-1.57255,0.714796,0.587621,1.64534,0.544612,McNemar exact,31,37,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,1,1,False
+Drop utility,1399,55.6826,53.0379,58.3274,1.33825,-0.214439,-0.714796,0.214439,0.235802,0.660246,0.548828,McNemar exact,4,7,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,2,1,False
+Critique signals only (drop sequence score),1399,55.1823,52.5375,57.827,1.34164,-0.714796,-1.71551,0.214439,0.493109,1.3807,0.193413,McNemar exact,19,29,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,0,1,False
+Utility weight 0.5,1399,56.1115,53.4668,58.7563,1.3338,0.214439,0,0.500357,0.124994,0.349983,0.25,McNemar exact,3,0,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,0,1,False
+First passage,1399,51.2509,48.6758,53.8956,1.33843,-4.64618,-6.79056,-2.50179,1.0892,3.04975,3.13082e-05,McNemar exact,87,152,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,,0.000250465,True
+Random passage (expected),1399,32.6019,30.7791,34.4031,0.922798,-23.2952,-25.3254,-21.3438,1.01673,2.84684,4.81303e-86,sign-flip z,208,683,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,,5.77564e-85,True
+Oracle passage,1399,70.7648,68.3345,73.1237,1.21602,14.8678,13.0093,16.7977,0.963286,2.6972,4.86173e-63,McNemar exact,208,0,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,,5.3479e-62,True
+Pre-retrieval answer,1399,25.1608,22.8735,27.3767,1.16712,-30.7362,-33.4525,-28.0915,1.36657,3.82639,1.43227e-97,McNemar exact,34,464,popqa,13B,outputs/per_question/pod_run/out/popqa_13b.json,,1.86196e-96,True
+Released rule,7313,66.1698,65.0622,67.2501,0.551785,0,0,0,0,0,1,McNemar exact,0,0,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,0,,
+Relevance only,7313,67.8381,66.7305,68.9184,0.552198,1.66826,0.943525,2.37932,0.366112,1.02511,5.8338e-06,McNemar exact,419,297,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,0,4.08366e-05,True
+Support only,7313,66.416,65.322,67.4962,0.551494,0.246137,-0.410228,0.916177,0.338748,0.948493,0.497566,McNemar exact,323,305,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,0,1,False
+Utility only,7313,56.5021,55.3672,57.6644,0.577874,-9.66772,-10.6796,-8.66949,0.51063,1.42977,2.29164e-79,McNemar exact,377,1084,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,0,2.29164e-78,True
+Sequence score only,7313,62.5051,61.4112,63.6127,0.563113,-3.66471,-4.34842,-2.99467,0.346353,0.969788,3.83081e-26,McNemar exact,194,462,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,0,3.06465e-25,True
+Drop relevance,7313,65.6229,64.5289,66.7168,0.554027,-0.546971,-0.806782,-0.28716,0.130541,0.365516,3.67005e-05,McNemar exact,26,66,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,0,0.000220203,True
+Drop support,7313,65.4314,64.3101,66.5117,0.555144,-0.738411,-1.18966,-0.273486,0.233512,0.653833,0.00194434,McNemar exact,120,174,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,0,0.00777735,True
+Drop utility,7313,66.2245,65.1306,67.3185,0.552632,0.0546971,-0.300834,0.423903,0.183591,0.514054,0.82314,McNemar exact,92,88,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,0,1,False
+Critique signals only (drop sequence score),7313,67.2501,66.1835,68.3304,0.549053,1.08027,0.505948,1.6686,0.297627,0.833357,0.000325623,McNemar exact,276,197,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,0,0.00162811,True
+Utility weight 0.5,7313,66.0878,64.9938,67.1681,0.55262,-0.0820457,-0.300834,0.136743,0.110242,0.308679,0.538583,McNemar exact,30,36,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,0,1,False
+First passage,7313,60.8779,59.7566,62.0129,0.575967,-5.29195,-6.20812,-4.37543,0.472382,1.32267,2.68177e-29,McNemar exact,407,794,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,,2.41359e-28,True
+Random passage (expected),7313,52.5448,51.6778,53.435,0.449446,-13.6251,-14.4059,-12.8524,0.3949,1.10572,3.89455e-227,sign-flip z,999,3271,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,,4.67346e-226,True
+Oracle passage,7313,79.8304,78.9143,80.7329,0.468555,13.6606,12.8812,14.4674,0.401818,1.12509,3.73305e-301,McNemar exact,999,0,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,,4.85297e-300,True
+Pre-retrieval answer,7313,47.6002,46.4515,48.7488,0.57675,-18.5697,-19.7457,-17.4074,0.596384,1.66987,3.21109e-207,McNemar exact,378,1736,tqa_wgs,7B,outputs/per_question/pod_run/out/triviaqa_adaptive.json,,3.5322e-206,True
+Released rule,7313,67.5373,66.4707,68.6175,0.550417,0,0,0,0,0,1,McNemar exact,0,0,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,0,,
+Relevance only,7313,66.9766,65.91,68.0432,0.552848,-0.560645,-1.27171,0.150417,0.36155,1.01234,0.131335,McNemar exact,331,372,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,39,0.394006,False
+Support only,7313,66.3476,65.2673,67.4415,0.555741,-1.18966,-1.79133,-0.601668,0.301937,0.845423,0.000100041,McNemar exact,202,289,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,0,0.000500203,True
+Utility only,7313,62.1359,61.001,63.2435,0.564876,-5.40134,-6.24915,-4.53986,0.436812,1.22307,1.6097e-34,McNemar exact,332,727,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,8,1.44873e-33,True
+Sequence score only,7313,55.75,54.6014,56.8577,0.580125,-11.7872,-12.6624,-10.9257,0.438592,1.22806,5.5858e-166,McNemar exact,127,989,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,927,6.14438e-165,True
+Drop relevance,7313,66.9766,65.8963,68.0569,0.552434,-0.560645,-0.820457,-0.300834,0.131216,0.367405,2.52582e-05,McNemar exact,26,67,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,1,0.000151549,True
+Drop support,7313,66.2656,65.199,67.3458,0.555571,-1.27171,-1.75031,-0.806782,0.2404,0.67312,9.09088e-08,McNemar exact,104,197,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,56,6.36362e-07,True
+Drop utility,7313,67.2091,66.1425,68.303,0.550843,-0.328183,-0.629017,-0.0273486,0.154622,0.432941,0.0432551,McNemar exact,53,77,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,3,0.173021,False
+Critique signals only (drop sequence score),7313,67.8791,66.7989,68.9594,0.550347,0.341857,-0.164091,0.847805,0.254429,0.712402,0.198831,McNemar exact,187,162,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,0,0.397662,False
+Utility weight 0.5,7313,67.4279,66.3613,68.5218,0.552077,-0.109394,-0.314508,0.09572,0.101412,0.283953,0.349682,McNemar exact,24,32,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,0,0.397662,False
+First passage,7313,63.4487,62.3137,64.5699,0.571403,-4.08861,-4.93641,-3.22713,0.435011,1.21803,1.66209e-20,McNemar exact,373,672,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,,1.32967e-19,True
+Random passage (expected),7313,53.7317,52.8579,54.6096,0.444792,-13.8056,-14.5262,-13.0712,0.371717,1.04081,5.13217e-256,sign-flip z,902,3566,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,,6.1586e-255,True
+Oracle passage,7313,79.8715,78.9553,80.774,0.468206,12.3342,11.5821,13.0863,0.38573,1.08005,5.91526e-272,McNemar exact,902,0,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,,7.68984e-271,True
+Pre-retrieval answer,7313,55.5723,54.4236,56.7072,0.581867,-11.965,-13.0589,-10.8574,0.55577,1.55616,9.14638e-102,McNemar exact,434,1309,tqa_wgs,13B,outputs/per_question/pod_run/out/triviaqa_13b.json,,9.14638e-101,True
+Released rule,11313,65.5617,64.669,66.4545,0.454858,0,0,0,0,0,1,McNemar exact,0,0,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,0,,
+Relevance only,11313,66.428,65.5352,67.3031,0.453001,0.86626,0.353576,1.37033,0.262563,0.735177,0.00105056,McNemar exact,488,390,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,0,0.00630338,True
+Support only,11313,65.5529,64.6601,66.428,0.454136,-0.00883939,-0.503845,0.486166,0.249707,0.69918,1,McNemar exact,396,397,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,0,1,False
+Utility only,11313,57.6505,56.74,58.5521,0.466631,-7.91125,-8.69818,-7.1599,0.393054,1.10055,8.73596e-93,McNemar exact,545,1440,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,0,8.73596e-92,True
+Sequence score only,11313,62.6182,61.7254,63.511,0.462177,-2.94352,-3.48294,-2.42199,0.273118,0.76473,1.26864e-27,McNemar exact,308,641,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,0,1.01491e-26,True
+Drop relevance,11313,65.2435,64.3596,66.1451,0.455544,-0.318218,-0.521524,-0.123751,0.102295,0.286427,0.00237182,McNemar exact,49,85,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,0,0.0118591,True
+Drop support,11313,64.6866,63.7939,65.5883,0.457113,-0.875099,-1.23751,-0.503845,0.187921,0.526179,3.43858e-06,McNemar exact,175,274,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,0,2.407e-05,True
+Drop utility,11313,65.659,64.7662,66.5518,0.454472,0.0972333,-0.167948,0.371254,0.137226,0.384234,0.517817,McNemar exact,125,114,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,0,1,False
+Critique signals only (drop sequence score),11313,66.1982,65.3054,67.0733,0.451523,0.636436,0.229824,1.04305,0.208642,0.584198,0.00248064,McNemar exact,312,240,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,0,0.0118591,True
+Utility weight 0.5,11313,65.6501,64.7485,66.5429,0.454533,0.0883939,-0.0618757,0.238663,0.0756932,0.211941,0.295413,McNemar exact,42,32,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,0,0.88624,False
+First passage,11313,61.3896,60.4791,62.3,0.464575,-4.17219,-4.8705,-3.47388,0.354191,0.991736,9.76632e-33,McNemar exact,557,1029,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,,8.78969e-32,True
+Random passage (expected),11313,52.6156,51.8669,53.3599,0.381443,-12.9462,-13.5605,-12.3292,0.313199,0.876956,0,sign-flip z,1398,4367,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,,0,True
+Oracle passage,11313,77.9192,77.1411,78.6882,0.395176,12.3575,11.7475,12.9674,0.310015,0.868042,0,McNemar exact,1398,0,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,,0,True
+Pre-retrieval answer,11313,47.9183,46.9725,48.8376,0.472204,-17.6434,-18.5627,-16.7241,0.469159,1.31365,3.27971e-298,McNemar exact,580,2576,tqa_full,7B,outputs/per_question/pod_run/out/triviaqa_full_adaptive.json,,3.60769e-297,True
+Released rule,11313,67.9395,67.0644,68.8146,0.444499,0,0,0,0,0,1,McNemar exact,0,0,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,0,,
+Relevance only,11313,68.3462,67.4711,69.1947,0.441972,0.406612,-0.0530363,0.857421,0.234064,0.65538,0.0857026,McNemar exact,366,320,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,0,0.171405,False
+Support only,11313,66.9053,66.0126,67.7804,0.447016,-1.03421,-1.4585,-0.601078,0.218221,0.611018,1.91649e-06,McNemar exact,240,357,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,0,1.34154e-05,True
+Utility only,11313,63.0956,62.2028,63.9795,0.454738,-4.84398,-5.50694,-4.18987,0.33326,0.933127,3.69096e-49,McNemar exact,433,981,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,0,3.69096e-48,True
+Sequence score only,11313,64.8723,63.9972,65.7739,0.453871,-3.06727,-3.56227,-2.5811,0.25321,0.708988,5.12134e-35,McNemar exact,232,579,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,0,4.60921e-34,True
+Drop relevance,11313,67.4445,66.5518,68.3285,0.445311,-0.495006,-0.71599,-0.28286,0.112148,0.314013,1.28743e-05,McNemar exact,53,109,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,0,7.72459e-05,True
+Drop support,11313,67.4799,66.596,68.3373,0.446806,-0.459648,-0.786706,-0.15027,0.163353,0.457387,0.00588466,McNemar exact,146,198,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,0,0.0245818,True
+Drop utility,11313,67.6125,66.7285,68.4787,0.446353,-0.327057,-0.548042,-0.106073,0.113413,0.317556,0.00491635,McNemar exact,64,101,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,0,0.0245818,True
+Critique signals only (drop sequence score),11313,68.2843,67.4092,69.1417,0.441818,0.344736,0,0.689472,0.175203,0.49057,0.0551191,McNemar exact,216,177,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,0,0.165357,False
+Utility weight 0.5,11313,67.8158,66.9407,68.6909,0.444328,-0.123751,-0.274021,0.0176788,0.0729893,0.20437,0.114254,McNemar exact,27,41,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,0,0.171405,False
+First passage,11313,64.3154,63.4138,65.1993,0.45947,-3.62415,-4.29594,-2.9612,0.336763,0.942936,1.79022e-27,McNemar exact,514,924,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,,1.43218e-26,True
+Random passage (expected),11313,57.6408,56.8647,58.3842,0.390211,-10.2988,-10.8778,-9.71449,0.29587,0.828436,1.20171e-243,sign-flip z,1211,3759,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,,1.44205e-242,True
+Oracle passage,11313,78.644,77.8662,79.4042,0.390507,10.7045,10.1299,11.2702,0.290797,0.814232,0,McNemar exact,1211,0,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,,0,True
+Pre-retrieval answer,11313,56.466,55.529,57.3853,0.470346,-11.4735,-12.3486,-10.6249,0.441879,1.23726,2.38529e-149,McNemar exact,650,1948,tqa_full,13B,outputs/per_question/pod_run/out/triviaqa_full_13b.json,,2.62382e-148,True
+Released rule,987,71.9352,69.1996,74.6707,1.4092,0,0,0,0,0,1,McNemar exact,0,0,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,0,,
+Relevance only,987,71.8338,68.997,74.5694,1.41552,-0.101317,-1.01317,0.810537,0.458404,1.28353,1,McNemar exact,10,11,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,0,1,False
+Support only,987,71.4286,68.693,74.1641,1.41641,-0.506586,-1.62107,0.607903,0.544292,1.52402,0.458258,McNemar exact,12,17,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,0,1,False
+Utility only,987,71.9352,69.1996,74.6707,1.41235,0,-0.405268,0.405268,0.203627,0.570154,1,McNemar exact,2,2,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,0,1,False
+Sequence score only,987,72.1378,69.4022,74.8734,1.40839,0.202634,0,0.506586,0.143291,0.401214,0.5,McNemar exact,2,0,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,0,1,False
+Drop relevance,987,72.0365,69.3009,74.772,1.40905,0.101317,0,0.303951,0.101867,0.285229,1,McNemar exact,1,0,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,0,1,False
+Drop support,987,72.1378,69.4022,74.8734,1.40839,0.202634,0,0.506586,0.143291,0.401214,0.5,McNemar exact,2,0,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,0,1,False
+Drop utility,987,71.9352,69.0983,74.6707,1.4075,0,-0.607903,0.506586,0.28594,0.800633,1,McNemar exact,4,4,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,0,1,False
+Critique signals only (drop sequence score),987,71.8338,69.0957,74.5694,1.41056,-0.101317,-0.607903,0.405268,0.267914,0.750159,1,McNemar exact,3,4,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,0,1,False
+Utility weight 0.5,987,72.0365,69.3009,74.772,1.40789,0.101317,-0.202634,0.506586,0.176102,0.493087,1,McNemar exact,2,1,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,0,1,False
+First passage,987,71.0233,68.1864,73.7614,1.42543,-0.911854,-2.12766,0.303951,0.619582,1.73483,0.187742,McNemar exact,14,23,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,,1,False
+Random passage (expected),987,71.773,69.1185,74.3465,1.33287,-0.162107,-0.810537,0.486322,0.332891,0.932094,0.626354,sign-flip z,51,68,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,,1,False
+Oracle passage,987,77.1023,74.4681,79.6353,1.32725,5.16717,3.85005,6.58561,0.70095,1.96266,8.88178e-16,McNemar exact,51,0,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,,1.33227e-14,True
+Pre-retrieval answer,987,70.0101,67.0719,72.847,1.45629,-1.92503,-4.86322,0.810537,1.4639,4.09893,0.213001,McNemar exact,95,114,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,,1,False
+Plain plurality vote,987,72.1378,69.4022,74.8734,1.40839,0.202634,0,0.506586,0.143291,0.401214,0.5,McNemar exact,2,0,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,,1,False
+"Released score, single best passage",987,71.7325,68.9944,74.4681,1.4119,-0.202634,-1.62107,1.21581,0.732297,2.05043,0.889884,McNemar exact,25,27,pubhealth,7B,outputs/per_question/pc_run/out2/pubhealth.json,,1,False
+Released rule,987,76.3931,73.6575,78.926,1.35307,0,0,0,0,0,1,McNemar exact,0,0,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,0,,
+Relevance only,987,76.1905,73.4549,78.8247,1.35805,-0.202634,-0.70922,0.303951,0.24628,0.689583,0.6875,McNemar exact,2,4,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,0,1,False
+Support only,987,75.6839,72.9483,78.3181,1.37095,-0.70922,-1.62107,0.101317,0.443308,1.24126,0.167068,McNemar exact,6,13,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,0,1,False
+Utility only,987,76.4944,73.7589,79.1287,1.35216,0.101317,-0.303951,0.506586,0.227776,0.637772,1,McNemar exact,3,2,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,0,1,False
+Sequence score only,987,76.4944,73.7589,79.1287,1.35216,0.101317,-0.303951,0.506586,0.227776,0.637772,1,McNemar exact,3,2,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,0,1,False
+Drop relevance,987,76.4944,73.7589,79.1287,1.35154,0.101317,0,0.303951,0.0996101,0.278908,1,McNemar exact,1,0,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,0,1,False
+Drop support,987,76.4944,73.7589,79.1287,1.35216,0.101317,-0.303951,0.506586,0.227776,0.637772,1,McNemar exact,3,2,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,0,1,False
+Drop utility,987,76.0892,73.3536,78.7234,1.36044,-0.303951,-0.70922,0,0.175303,0.490848,0.25,McNemar exact,0,3,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,0,1,False
+Critique signals only (drop sequence score),987,76.0892,73.3536,78.7234,1.36044,-0.303951,-0.70922,0,0.175303,0.490848,0.25,McNemar exact,0,3,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,0,1,False
+Utility weight 0.5,987,76.2918,73.5562,78.926,1.35613,-0.101317,-0.303951,0,0.101711,0.284792,1,McNemar exact,0,1,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,0,1,False
+First passage,987,75.4813,72.7457,78.1155,1.36466,-0.911854,-2.12766,0.202634,0.586935,1.64342,0.162756,McNemar exact,12,21,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,,1,False
+Random passage (expected),987,76.1297,73.5765,78.5613,1.28144,-0.263425,-0.891591,0.344478,0.316116,0.885124,0.406234,sign-flip z,44,59,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,,1,False
+Oracle passage,987,80.8511,78.4195,83.1814,1.24769,4.45795,3.24215,5.77508,0.649643,1.819,1.13687e-13,McNemar exact,44,0,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,,1.7053e-12,True
+Pre-retrieval answer,987,72.3404,69.6049,75.076,1.39825,-4.05268,-6.68693,-1.51976,1.32472,3.70923,0.00317197,McNemar exact,68,108,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,,0.0444075,True
+Plain plurality vote,987,76.4944,73.7589,79.1287,1.35216,0.101317,-0.303951,0.506586,0.227776,0.637772,1,McNemar exact,3,2,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,,1,False
+"Released score, single best passage",987,75.6839,72.9483,78.3181,1.36642,-0.70922,-2.02634,0.607903,0.679999,1.904,0.371298,McNemar exact,19,26,pubhealth,13B,outputs/per_question/pod_run/out/pubhealth_13b.json,,1,False
+Released rule,1172,67.1502,64.5051,69.7952,1.38059,0,0,0,0,0,1,McNemar exact,0,0,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,0,,
+Relevance only,1172,67.0648,64.4198,69.7099,1.38132,-0.0853242,-0.426621,0.170648,0.147525,0.41307,1,McNemar exact,1,2,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,0,1,False
+Support only,1172,66.8089,64.0785,69.5392,1.3864,-0.341297,-1.02389,0.255973,0.317004,0.88761,0.42395,McNemar exact,5,9,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,0,1,False
+Utility only,1172,67.2355,64.5904,69.8805,1.37892,0.0853242,0,0.255973,0.0848354,0.237539,1,McNemar exact,1,0,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,0,1,False
+Sequence score only,1172,67.2355,64.5904,69.8805,1.37892,0.0853242,0,0.255973,0.0848354,0.237539,1,McNemar exact,1,0,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,0,1,False
+Drop relevance,1172,67.1502,64.5051,69.7952,1.38059,0,0,0,0,0,1,McNemar exact,0,0,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,0,1,False
+Drop support,1172,67.2355,64.5904,69.8805,1.37892,0.0853242,0,0.255973,0.0848354,0.237539,1,McNemar exact,1,0,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,0,1,False
+Drop utility,1172,66.9795,64.3345,69.6246,1.38162,-0.170648,-0.426621,0,0.121371,0.339837,0.5,McNemar exact,0,2,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,0,1,False
+Critique signals only (drop sequence score),1172,67.0648,64.4198,69.7099,1.38141,-0.0853242,-0.255973,0,0.08473,0.237244,1,McNemar exact,0,1,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,0,1,False
+Utility weight 0.5,1172,67.1502,64.5051,69.7952,1.38059,0,0,0,0,0,1,McNemar exact,0,0,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,0,1,False
+First passage,1172,67.5768,64.9317,70.2218,1.37201,0.426621,-0.341297,1.19454,0.404559,1.13276,0.404873,McNemar exact,14,9,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,,1,False
+Random passage (expected),1172,67.099,64.5051,69.6928,1.33665,-0.0511945,-0.52901,0.426621,0.241829,0.677122,0.833232,sign-flip z,41,43,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,,1,False
+Oracle passage,1172,70.6485,68.0034,73.2082,1.33765,3.49829,2.4744,4.60751,0.536538,1.50231,9.09495e-13,McNemar exact,41,0,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,,1.36424e-11,True
+Pre-retrieval answer,1172,66.2969,63.5666,69.0273,1.39086,-0.853242,-2.21843,0.511945,0.699231,1.95785,0.267812,McNemar exact,28,38,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,,1,False
+Plain plurality vote,1172,67.1502,64.5051,69.7952,1.37933,0,-0.255973,0.255973,0.120444,0.337242,1,McNemar exact,1,1,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,,1,False
+"Released score, single best passage",1172,66.8942,64.2491,69.5392,1.38186,-0.255973,-1.10922,0.59727,0.442075,1.23781,0.701108,McNemar exact,12,15,arc,7B,outputs/per_question/pc_run/out2/arc_c.json,,1,False
+Released rule,1172,73.2082,70.6485,75.7679,1.30902,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,0,,
+Relevance only,1172,73.2935,70.7338,75.8532,1.30641,0.0853242,-0.170648,0.426621,0.147612,0.413315,1,McNemar exact,2,1,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,0,1,False
+Support only,1172,73.2935,70.7338,75.8532,1.30907,0.0853242,-0.426621,0.682594,0.281118,0.78713,1,McNemar exact,6,5,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,0,1,False
+Utility only,1172,73.1229,70.5631,75.6826,1.30935,-0.0853242,-0.255973,0,0.086135,0.241178,1,McNemar exact,0,1,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,0,1,False
+Sequence score only,1172,73.2082,70.6485,75.7679,1.30902,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,0,1,False
+Drop relevance,1172,73.2082,70.6485,75.7679,1.30902,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,0,1,False
+Drop support,1172,73.2082,70.6485,75.7679,1.30902,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,0,1,False
+Drop utility,1172,73.2935,70.7338,75.8532,1.30863,0.0853242,0,0.255973,0.086287,0.241604,1,McNemar exact,1,0,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,0,1,False
+Critique signals only (drop sequence score),1172,73.2082,70.6485,75.7679,1.30902,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,0,1,False
+Utility weight 0.5,1172,73.2082,70.6485,75.7679,1.30902,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,0,1,False
+First passage,1172,72.6962,70.1365,75.256,1.31821,-0.511945,-1.53584,0.426621,0.492843,1.37996,0.391528,McNemar exact,14,20,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,,1,False
+Random passage (expected),1172,72.7133,70.2901,75.2048,1.25273,-0.494881,-1.05802,0.0511945,0.282272,0.790361,0.0814313,sign-flip z,47,64,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,,1,False
+Oracle passage,1172,77.2184,74.8294,79.6075,1.24398,4.01024,2.98635,5.12159,0.563311,1.57727,1.42109e-14,McNemar exact,47,0,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,,2.13163e-13,True
+Pre-retrieval answer,1172,73.9761,71.5017,76.5358,1.29416,0.767918,-0.59727,2.04778,0.687348,1.92457,0.321084,McNemar exact,37,28,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,,1,False
+Plain plurality vote,1172,73.2082,70.6485,75.7679,1.30902,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,,1,False
+"Released score, single best passage",1172,73.0375,70.4778,75.6826,1.3156,-0.170648,-1.19454,0.938567,0.540109,1.51231,0.874629,McNemar exact,19,21,arc,13B,outputs/per_question/pod_run/out/arc_c_13b.json,,1,False

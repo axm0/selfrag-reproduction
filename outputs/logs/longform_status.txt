@@ -1,0 +1,47 @@
+smoke_base start 01:42:10 used_before=31415MiB util=0.587 fix_ut=0 keep_special=0 input=$WORK/lf_inputs/asqa_first6.json
+smoke_base exit=0 01:42:52
+asqa300_fixb start 01:44:05 used_before=31415MiB util=0.623 fix_ut=0 keep_special=1 input=$WORK/lf_inputs/asqa_first300.json
+asqa300_fixab start 01:44:30 used_before=50332MiB util=0.855 fix_ut=1 keep_special=1 input=$WORK/lf_inputs/asqa_first300.json
+asqa_base_300_623 start 01:55:57 used_before=38325MiB util=0.672 fix_ut=0 keep_special=0 input=$WORK/lf_inputs/asqa_300_623.json
+asqa_base_624_947 start 01:56:22 used_before=54292MiB util=0.868 fix_ut=0 keep_special=0 input=$WORK/lf_inputs/asqa_624_947.json
+asqa300_fixb exit=0 01:58:12 # GPU blocks: 613
+asqa300_base start 01:58:12 used_before=51096MiB util=0.829 fix_ut=0 keep_special=0 input=$WORK/lf_inputs/asqa_first300.json
+asqa300_fixab exit=0 01:58:18 # GPU blocks: 569
+asqa300_fixa start 01:58:37 used_before=67040MiB util=1.024 fix_ut=1 keep_special=0 input=$WORK/lf_inputs/asqa_first300.json
+asqa300_fixa exit=1 01:58:44
+asqa300_base exit=143 01:59:19 # GPU blocks: 2595
+queue done 01:59:19
+asqa300_base start 01:59:24 used_before=32261MiB util=0.598 fix_ut=0 keep_special=0 input=$WORK/lf_inputs/asqa_first300.json
+asqa300_fixa start 01:59:52 used_before=48362MiB util=0.795 fix_ut=1 keep_special=0 input=$WORK/lf_inputs/asqa_first300.json
+asqa_base_624_947 exit=0 02:10:55 # GPU blocks: 217
+asqa_base_300_623 exit=0 02:11:28 # GPU blocks: 246
+ext done 02:11:28
+asqa300_base exit=0 02:13:58 # GPU blocks: 254
+asqa300_fixa exit=0 02:14:05 # GPU blocks: 223
+asqa_fixb_300_461 start 02:16:16 used_before=0MiB util=0.202 fix_ut=0 keep_special=1 input=$WORK/lf_inputs/asqa_300_461.json
+asqa_fixb_462_623 start 02:16:42 used_before=16379MiB util=0.403 fix_ut=0 keep_special=1 input=$WORK/lf_inputs/asqa_462_623.json
+asqa_fixb_624_785 start 02:17:07 used_before=32429MiB util=0.6 fix_ut=0 keep_special=1 input=$WORK/lf_inputs/asqa_624_785.json
+asqa_fixb_786_947 start 02:17:32 used_before=48424MiB util=0.796 fix_ut=0 keep_special=1 input=$WORK/lf_inputs/asqa_786_947.json
+asqa_fixb_462_623 exit=0 02:24:31 # GPU blocks: 255
+asqa_fixb_300_461 exit=0 02:24:34 # GPU blocks: 273
+asqa_fixb_624_785 exit=0 02:24:49 # GPU blocks: 235
+asqa_fixb_786_947 exit=0 02:24:59 # GPU blocks: 221
+ext3 fixb done 02:24:59
+asqa_fixab_300_461 start 02:24:59 used_before=0MiB util=0.202 fix_ut=1 keep_special=1 input=$WORK/lf_inputs/asqa_300_461.json
+asqa_fixab_462_623 start 02:25:24 used_before=16383MiB util=0.403 fix_ut=1 keep_special=1 input=$WORK/lf_inputs/asqa_462_623.json
+asqa_fixab_624_785 start 02:25:49 used_before=32429MiB util=0.6 fix_ut=1 keep_special=1 input=$WORK/lf_inputs/asqa_624_785.json
+asqa_fixab_786_947 start 02:26:14 used_before=48420MiB util=0.796 fix_ut=1 keep_special=1 input=$WORK/lf_inputs/asqa_786_947.json
+asqa_fixab_462_623 exit=0 02:33:16 # GPU blocks: 255
+asqa_fixab_300_461 exit=0 02:33:20 # GPU blocks: 273
+asqa_fixab_624_785 exit=0 02:33:31 # GPU blocks: 235
+asqa_fixab_786_947 exit=0 02:33:42 # GPU blocks: 221
+ext3 fixab done 02:33:42
+asqa_fixa_300_461 start 02:33:42 used_before=0MiB util=0.202 fix_ut=1 keep_special=0 input=$WORK/lf_inputs/asqa_300_461.json
+asqa_fixa_462_623 start 02:34:08 used_before=16379MiB util=0.403 fix_ut=1 keep_special=0 input=$WORK/lf_inputs/asqa_462_623.json
+asqa_fixa_624_785 start 02:34:33 used_before=32573MiB util=0.602 fix_ut=1 keep_special=0 input=$WORK/lf_inputs/asqa_624_785.json
+asqa_fixa_786_947 start 02:34:58 used_before=48548MiB util=0.798 fix_ut=1 keep_special=0 input=$WORK/lf_inputs/asqa_786_947.json
+asqa_fixa_300_461 exit=0 02:41:56 # GPU blocks: 273
+asqa_fixa_462_623 exit=0 02:41:59 # GPU blocks: 255
+asqa_fixa_624_785 exit=0 02:42:15 # GPU blocks: 255
+asqa_fixa_786_947 exit=0 02:42:24 # GPU blocks: 225
+ext3 fixa done 02:42:24

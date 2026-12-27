@@ -1,0 +1,14 @@
+# Analysis and verification side. Generated from what the scripts import and from the environment that produced
+# the saved tables: Python 3.12.16, macOS on Apple silicon.
+#   verify/verify_paper.py, analysis/selfrag_fig3c_compare.py, analysis/selfrag_token_position.py,
+#   analysis/selfrag_merge_shards.py, analysis/longform/compare_runs.py     standard library + numpy
+#   analysis/selfrag_final_tables.py, analysis/selfrag_replication_tables.py  + scipy (exact tests, rank correlation)
+#   figures/make_figures.py                                 + matplotlib
+#   every other script under analysis/ and fixes/           standard library only
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+# Optional, only for run/fetch_eval_archive.sh (version present in the same environment):
+# huggingface_hub==2.8.0
+# analysis/longform/alce_items.py and alce_nli_items.py run inside the ASQA scoring environment
+# (env/pip_freeze_asqa_scoring.txt), not this one.

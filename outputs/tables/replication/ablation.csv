@@ -1,0 +1,145 @@
+run,rule,n,acc,lo,hi,diff,dlo,dhi,se,mdd,p,test,gained,lost,holm_p,survives_holm
+"PopQA, 7B, pinned stack on the H100",Released rule,1399,54.9678,52.3231,57.6126,0,0,0,0,0,1,McNemar exact,0,0,,
+"PopQA, 7B, pinned stack on the H100",Relevance only,1399,54.1101,51.4653,56.6833,-0.857756,-2.28735,0.571837,0.727706,2.03758,0.28069,McNemar exact,46,58,1,False
+"PopQA, 7B, pinned stack on the H100",Support only,1399,53.3953,50.7505,56.04,-1.57255,-2.85919,-0.285919,0.650568,1.82159,0.0198269,McNemar exact,30,52,0.138788,False
+"PopQA, 7B, pinned stack on the H100",Utility only,1399,41.7441,39.0994,44.3174,-13.2237,-15.5826,-10.8649,1.18954,3.33071,2.71662e-28,McNemar exact,57,242,2.71662e-27,True
+"PopQA, 7B, pinned stack on the H100",Sequence score only,1399,52.2516,49.6069,54.8964,-2.71623,-4.07434,-1.35811,0.698248,1.95509,0.000132222,McNemar exact,29,67,0.00105778,True
+"PopQA, 7B, pinned stack on the H100",Drop relevance,1399,54.8964,52.3213,57.5411,-0.0714796,-0.571837,0.357398,0.23812,0.666736,1,McNemar exact,5,6,1,False
+"PopQA, 7B, pinned stack on the H100",Drop support,1399,54.8249,52.2516,57.4696,-0.142959,-1.21515,0.929235,0.550696,1.54195,0.897422,McNemar exact,29,31,1,False
+"PopQA, 7B, pinned stack on the H100",Drop utility,1399,54.9678,52.3231,57.6126,0,-0.500357,0.500357,0.24639,0.689893,1,McNemar exact,6,6,1,False
+"PopQA, 7B, pinned stack on the H100",Critique signals only (drop sequence score),1399,54.1101,51.4635,56.6851,-0.857756,-2.07291,0.285919,0.602979,1.68834,0.188216,McNemar exact,29,41,1,False
+"PopQA, 7B, pinned stack on the H100",Utility weight 0.5,1399,55.1108,52.466,57.7555,0.142959,-0.142959,0.428878,0.142567,0.399188,0.625,McNemar exact,3,1,1,False
+"PopQA, 7B, pinned stack on the H100",First passage,1399,50.8935,48.2487,53.5382,-4.07434,-6.07577,-2.07291,1.02547,2.87132,9.78701e-05,McNemar exact,76,133,0.000880831,True
+"PopQA, 7B, pinned stack on the H100",Random passage (expected),1399,33.7455,31.8011,35.6399,-21.2223,-23.2025,-19.2636,1.00689,2.81929,2.72482e-75,sign-flip z,212,590,3.26979e-74,True
+"PopQA, 7B, pinned stack on the H100",Oracle passage,1399,70.1215,67.6912,72.5518,15.1537,13.2934,17.0836,0.966063,2.70498,3.03858e-64,McNemar exact,212,0,3.34244e-63,True
+"PopQA, 7B, pinned stack on the H100",Pre-retrieval answer,1399,27.8056,25.3753,30.0929,-27.1623,-29.807,-24.589,1.33623,3.74143,5.13668e-81,McNemar exact,40,420,6.67768e-80,True
+"PubHealth, 7B, pinned stack on the H100",Released rule,987,71.9352,69.1996,74.6707,0,0,0,0,0,1,McNemar exact,0,0,,
+"PubHealth, 7B, pinned stack on the H100",Relevance only,987,72.0365,69.3009,74.772,0.101317,-0.70922,0.911854,0.436422,1.22198,1,McNemar exact,10,9,1,False
+"PubHealth, 7B, pinned stack on the H100",Support only,987,71.5299,68.7943,74.2655,-0.405268,-1.41844,0.607903,0.535423,1.49919,0.571588,McNemar exact,12,16,1,False
+"PubHealth, 7B, pinned stack on the H100",Utility only,987,71.7325,68.997,74.4681,-0.202634,-0.506586,0,0.144713,0.405197,0.5,McNemar exact,0,2,1,False
+"PubHealth, 7B, pinned stack on the H100",Sequence score only,987,71.9352,69.1996,74.6707,0,0,0,0,0,1,McNemar exact,0,0,1,False
+"PubHealth, 7B, pinned stack on the H100",Drop relevance,987,71.9352,69.1996,74.6707,0,0,0,0,0,1,McNemar exact,0,0,1,False
+"PubHealth, 7B, pinned stack on the H100",Drop support,987,71.9352,69.1996,74.6707,0,0,0,0,0,1,McNemar exact,0,0,1,False
+"PubHealth, 7B, pinned stack on the H100",Drop utility,987,71.9352,69.0983,74.6707,0,-0.607903,0.506586,0.28594,0.800633,1,McNemar exact,4,4,1,False
+"PubHealth, 7B, pinned stack on the H100",Critique signals only (drop sequence score),987,71.8338,69.0957,74.5694,-0.101317,-0.607903,0.405268,0.267914,0.750159,1,McNemar exact,3,4,1,False
+"PubHealth, 7B, pinned stack on the H100",Utility weight 0.5,987,72.0365,69.3009,74.772,0.101317,-0.202634,0.506586,0.176102,0.493087,1,McNemar exact,2,1,1,False
+"PubHealth, 7B, pinned stack on the H100",First passage,987,71.1246,68.2877,73.9615,-0.810537,-2.02634,0.405268,0.610952,1.71066,0.242985,McNemar exact,14,22,1,False
+"PubHealth, 7B, pinned stack on the H100",Random passage (expected),987,71.773,69.1388,74.3465,-0.162107,-0.790274,0.486322,0.32566,0.911847,0.618443,sign-flip z,51,69,1,False
+"PubHealth, 7B, pinned stack on the H100",Oracle passage,987,77.1023,74.4681,79.6353,5.16717,3.85005,6.58561,0.70095,1.96266,8.88178e-16,McNemar exact,51,0,1.33227e-14,True
+"PubHealth, 7B, pinned stack on the H100",Pre-retrieval answer,987,70.0101,67.0719,72.847,-1.92503,-4.86322,0.810537,1.4639,4.09893,0.213001,McNemar exact,95,114,1,False
+"PubHealth, 7B, pinned stack on the H100",Plain plurality vote,987,71.9352,69.1996,74.6707,0,0,0,0,0,1,McNemar exact,0,0,1,False
+"PubHealth, 7B, pinned stack on the H100","Released score, single best passage",987,71.7325,68.997,74.4681,-0.202634,-1.62107,1.21581,0.731554,2.04835,0.889884,McNemar exact,25,27,1,False
+"PopQA, 7B, plain list",Released rule,1399,52.6805,50.1072,55.2538,0,0,0,0,0,1,McNemar exact,0,0,,
+"PopQA, 7B, plain list",Relevance only,1399,51.5368,48.9635,54.1816,-1.14367,-2.64475,0.285919,0.746912,2.09135,0.148576,McNemar exact,46,62,0.891458,False
+"PopQA, 7B, plain list",Support only,1399,52.0372,49.3924,54.6819,-0.643317,-1.85847,0.500357,0.602473,1.68693,0.342471,McNemar exact,31,40,1,False
+"PopQA, 7B, plain list",Utility only,1399,38.9564,36.3117,41.5297,-13.7241,-16.0114,-11.4367,1.15808,3.24263,3.96736e-32,McNemar exact,47,239,3.96736e-31,True
+"PopQA, 7B, plain list",Sequence score only,1399,47.9628,45.3181,50.6076,-4.71766,-6.21873,-3.28806,0.727806,2.03786,6.19338e-11,McNemar exact,20,86,5.57404e-10,True
+"PopQA, 7B, plain list",Drop relevance,1399,52.2516,49.6783,54.8964,-0.428878,-1.00071,0.142959,0.286004,0.800811,0.210114,McNemar exact,5,11,1,False
+"PopQA, 7B, plain list",Drop support,1399,51.2509,48.6061,53.8956,-1.42959,-2.50179,-0.427091,0.532483,1.49095,0.0104548,McNemar exact,18,38,0.0836385,False
+"PopQA, 7B, plain list",Drop utility,1399,52.752,50.1787,55.3252,0.0714796,-0.214439,0.357398,0.160218,0.448612,1,McNemar exact,3,2,1,False
+"PopQA, 7B, plain list",Critique signals only (drop sequence score),1399,52.0372,49.3924,54.6819,-0.643317,-1.71551,0.428878,0.545638,1.52779,0.297595,McNemar exact,25,34,1,False
+"PopQA, 7B, plain list",Utility weight 0.5,1399,52.6805,50.1072,55.2538,0,-0.214439,0.214439,0.102524,0.287068,1,McNemar exact,1,1,1,False
+"PopQA, 7B, plain list",First passage,1399,50.8935,48.2487,53.5382,-1.78699,-3.5025,-0.0714796,0.899416,2.51837,0.056656,McNemar exact,67,92,0.396592,False
+"PopQA, 7B, plain list",Random passage (expected),1399,29.8213,27.8842,31.7155,-22.8592,-24.8964,-20.8363,1.0352,2.89857,3.34418e-80,sign-flip z,192,549,4.34744e-79,True
+"PopQA, 7B, plain list",Oracle passage,1399,66.4046,63.9028,68.9064,13.7241,11.9371,15.5826,0.926694,2.59474,3.18618e-58,McNemar exact,192,0,3.5048e-57,True
+"PopQA, 7B, plain list",Pre-retrieval answer,1399,27.8056,25.3753,30.0929,-24.8749,-27.5197,-22.3016,1.33008,3.72423,1.32172e-69,McNemar exact,47,395,1.58607e-68,True
+"TriviaQA, 7B, plain list, shared questions",Released rule,7313,64.8434,63.7495,65.9374,0,0,0,0,0,1,McNemar exact,0,0,,
+"TriviaQA, 7B, plain list, shared questions",Relevance only,7313,65.7049,64.6246,66.7989,0.86148,0.245795,1.4905,0.320152,0.896425,0.00891617,McNemar exact,313,250,0.0624132,False
+"TriviaQA, 7B, plain list, shared questions",Support only,7313,64.652,63.558,65.7733,-0.19144,-0.793108,0.410228,0.311858,0.873202,0.567915,McNemar exact,252,266,1,False
+"TriviaQA, 7B, plain list, shared questions",Utility only,7313,56.967,55.8184,58.1157,-7.87638,-8.83358,-6.91919,0.484846,1.35757,5.03379e-59,McNemar exact,364,940,5.03379e-58,True
+"TriviaQA, 7B, plain list, shared questions",Sequence score only,7313,62.0949,60.9736,63.2025,-2.74853,-3.4049,-2.09216,0.334026,0.935272,1.58734e-16,McNemar exact,199,400,1.26987e-15,True
+"TriviaQA, 7B, plain list, shared questions",Drop relevance,7313,64.6246,63.5307,65.7186,-0.218788,-0.464925,0.0136743,0.124373,0.348246,0.105225,McNemar exact,35,51,0.420901,False
+"TriviaQA, 7B, plain list, shared questions",Drop support,7313,64.3101,63.2025,65.4041,-0.533297,-0.970874,-0.09572,0.227622,0.637341,0.0227352,McNemar exact,120,159,0.135204,False
+"TriviaQA, 7B, plain list, shared questions",Drop utility,7313,64.8981,63.7905,65.9921,0.0546971,-0.259811,0.38288,0.166975,0.467529,0.807846,McNemar exact,78,74,1,False
+"TriviaQA, 7B, plain list, shared questions",Critique signals only (drop sequence score),7313,65.4451,64.3375,66.539,0.601668,0.09572,1.10762,0.259587,0.726845,0.0225341,McNemar exact,200,156,0.135204,False
+"TriviaQA, 7B, plain list, shared questions",Utility weight 0.5,7313,64.8571,63.7632,65.9647,0.0136743,-0.164091,0.19144,0.0911219,0.255141,1,McNemar exact,23,22,1,False
+"TriviaQA, 7B, plain list, shared questions",First passage,7313,60.8779,59.7566,62.0129,-3.96554,-4.82702,-3.11774,0.438433,1.22761,2.20943e-19,McNemar exact,377,667,1.98849e-18,True
+"TriviaQA, 7B, plain list, shared questions",Random passage (expected),7313,52.1975,51.3004,53.1478,-12.646,-13.3871,-11.9035,0.382843,1.07196,1.85142e-208,sign-flip z,895,2817,2.22171e-207,True
+"TriviaQA, 7B, plain list, shared questions",Oracle passage,7313,77.0819,76.111,78.0528,12.2385,11.4864,12.9906,0.381645,1.06861,7.57153e-270,McNemar exact,895,0,9.84299e-269,True
+"TriviaQA, 7B, plain list, shared questions",Pre-retrieval answer,7313,47.6002,46.4515,48.7488,-17.2433,-18.4056,-16.1216,0.582841,1.63195,3.01848e-185,McNemar exact,384,1645,3.32033e-184,True
+"PopQA, 7B, current stack",Released rule,1399,55.0393,52.3946,57.6144,0,0,0,0,0,1,McNemar exact,0,0,,
+"PopQA, 7B, current stack",Relevance only,1399,55.1108,52.5375,57.6841,0.0714796,-1.21515,1.42959,0.67632,1.8937,1,McNemar exact,45,44,1,False
+"PopQA, 7B, current stack",Support only,1399,53.6812,51.0365,56.3259,-1.35811,-2.64475,-0.0714796,0.654303,1.83205,0.0475249,McNemar exact,32,51,0.332674,False
+"PopQA, 7B, current stack",Utility only,1399,41.8871,39.2423,44.5318,-13.1523,-15.4396,-10.7934,1.18496,3.31788,2.72234e-28,McNemar exact,56,240,2.72234e-27,True
+"PopQA, 7B, current stack",Sequence score only,1399,51.7513,49.1065,54.396,-3.28806,-4.64618,-1.85847,0.713403,1.99753,4.69241e-06,McNemar exact,27,73,4.22317e-05,True
+"PopQA, 7B, current stack",Drop relevance,1399,54.6104,51.9657,57.2552,-0.428878,-0.929235,0.0714796,0.268069,0.750592,0.179565,McNemar exact,4,10,1,False
+"PopQA, 7B, current stack",Drop support,1399,54.8249,52.2516,57.4696,-0.214439,-1.28663,0.857756,0.54942,1.53838,0.794844,McNemar exact,28,31,1,False
+"PopQA, 7B, current stack",Drop utility,1399,54.9678,52.3946,57.5411,-0.0714796,-0.571837,0.428878,0.255193,0.714541,1,McNemar exact,6,7,1,False
+"PopQA, 7B, current stack",Critique signals only (drop sequence score),1399,54.7534,52.1086,57.3267,-0.285919,-1.42959,0.857756,0.59532,1.6669,0.716301,McNemar exact,32,36,1,False
+"PopQA, 7B, current stack",Utility weight 0.5,1399,54.8964,52.3231,57.4696,-0.142959,-0.571837,0.214439,0.202173,0.566083,0.726562,McNemar exact,3,5,1,False
+"PopQA, 7B, current stack",First passage,1399,51.1794,48.5347,53.8242,-3.8599,-5.78985,-1.85847,1.00145,2.80406,0.000164185,McNemar exact,73,127,0.00131348,True
+"PopQA, 7B, current stack",Random passage (expected),1399,33.6812,31.7513,35.5826,-21.3581,-23.331,-19.3996,1.0004,2.80111,7.72349e-77,sign-flip z,210,590,9.26819e-76,True
+"PopQA, 7B, current stack",Oracle passage,1399,70.05,67.6197,72.4803,15.0107,13.1523,16.9407,0.962088,2.69385,1.21543e-63,McNemar exact,210,0,1.33698e-62,True
+"PopQA, 7B, current stack",Pre-retrieval answer,1399,27.8056,25.3753,30.0929,-27.2337,-29.8785,-24.6605,1.32584,3.71235,8.44678e-83,McNemar exact,37,418,1.09808e-81,True
+"PubHealth, 7B, current stack",Released rule,987,72.2391,69.4022,74.9747,0,0,0,0,0,1,McNemar exact,0,0,,
+"PubHealth, 7B, current stack",Relevance only,987,72.1378,69.3009,74.8734,-0.101317,-0.911854,0.70922,0.413802,1.15865,1,McNemar exact,8,9,1,False
+"PubHealth, 7B, current stack",Support only,987,71.3273,68.4904,74.1641,-0.911854,-2.02634,0.202634,0.542525,1.51907,0.136046,McNemar exact,10,19,1,False
+"PubHealth, 7B, current stack",Utility only,987,72.1378,69.3009,74.8734,-0.101317,-0.506586,0.202634,0.176958,0.495483,1,McNemar exact,1,2,1,False
+"PubHealth, 7B, current stack",Sequence score only,987,72.3404,69.5035,75.076,0.101317,0,0.303951,0.100934,0.282616,1,McNemar exact,1,0,1,False
+"PubHealth, 7B, current stack",Drop relevance,987,72.2391,69.4022,74.9747,0,0,0,0,0,1,McNemar exact,0,0,1,False
+"PubHealth, 7B, current stack",Drop support,987,72.3404,69.5035,75.076,0.101317,0,0.303951,0.100934,0.282616,1,McNemar exact,1,0,1,False
+"PubHealth, 7B, current stack",Drop utility,987,72.2391,69.5035,74.9747,0,-0.506586,0.506586,0.248429,0.695603,1,McNemar exact,3,3,1,False
+"PubHealth, 7B, current stack",Critique signals only (drop sequence score),987,72.1378,69.3009,74.8734,-0.101317,-0.506586,0.303951,0.226326,0.633712,1,McNemar exact,2,3,1,False
+"PubHealth, 7B, current stack",Utility weight 0.5,987,72.4417,69.6049,75.1773,0.202634,0,0.506586,0.144102,0.403486,0.5,McNemar exact,2,0,1,False
+"PubHealth, 7B, current stack",First passage,987,71.2259,68.3891,74.0628,-1.01317,-2.22898,0.202634,0.611529,1.71228,0.132498,McNemar exact,13,23,1,False
+"PubHealth, 7B, current stack",Random passage (expected),987,71.7528,69.1185,74.3262,-0.486322,-1.13475,0.182371,0.334616,0.936925,0.141147,sign-flip z,49,71,1,False
+"PubHealth, 7B, current stack",Oracle passage,987,77.2036,74.5694,79.7366,4.96454,3.64742,6.38298,0.694444,1.94444,3.55271e-15,McNemar exact,49,0,5.32907e-14,True
+"PubHealth, 7B, current stack",Pre-retrieval answer,987,70.1114,67.2746,72.9483,-2.12766,-5.06586,0.70922,1.46128,4.09157,0.164342,McNemar exact,93,114,1,False
+"PubHealth, 7B, current stack",Plain plurality vote,987,72.3404,69.5035,75.076,0.101317,0,0.303951,0.100934,0.282616,1,McNemar exact,1,0,1,False
+"PubHealth, 7B, current stack","Released score, single best passage",987,71.2259,68.3891,73.9615,-1.01317,-2.43161,0.405268,0.733783,2.05459,0.211609,McNemar exact,21,31,1,False
+"PopQA, 7B, current stack, one space after the passage marker",Released rule,1399,55.1108,52.5375,57.7555,0,0,0,0,0,1,McNemar exact,0,0,,
+"PopQA, 7B, current stack, one space after the passage marker",Relevance only,1399,54.1101,51.4653,56.6833,-1.00071,-2.43031,0.428878,0.718484,2.01175,0.19779,McNemar exact,44,58,0.988949,False
+"PopQA, 7B, current stack, one space after the passage marker",Support only,1399,53.5382,50.9632,56.183,-1.57255,-2.85919,-0.357398,0.633445,1.77365,0.0168531,McNemar exact,28,50,0.117972,False
+"PopQA, 7B, current stack, one space after the passage marker",Utility only,1399,41.8156,39.1708,44.3888,-13.2952,-15.654,-10.9364,1.19364,3.3422,1.67486e-28,McNemar exact,57,243,1.67486e-27,True
+"PopQA, 7B, current stack, one space after the passage marker",Sequence score only,1399,52.1801,49.5354,54.8249,-2.93066,-4.28878,-1.57255,0.701091,1.96306,3.80379e-05,McNemar exact,28,69,0.000342342,True
+"PopQA, 7B, current stack, one space after the passage marker",Drop relevance,1399,54.8964,52.2516,57.5411,-0.214439,-0.714796,0.285919,0.258222,0.723021,0.581055,McNemar exact,5,8,1,False
+"PopQA, 7B, current stack, one space after the passage marker",Drop support,1399,54.9678,52.3231,57.6126,-0.142959,-1.21515,0.929235,0.551858,1.5452,0.897422,McNemar exact,29,31,1,False
+"PopQA, 7B, current stack, one space after the passage marker",Drop utility,1399,55.1108,52.5375,57.7555,0,-0.500357,0.500357,0.24639,0.689893,1,McNemar exact,6,6,1,False
+"PopQA, 7B, current stack, one space after the passage marker",Critique signals only (drop sequence score),1399,54.1816,51.5368,56.7548,-0.929235,-2.14439,0.214439,0.589563,1.65078,0.142071,McNemar exact,27,40,0.852428,False
+"PopQA, 7B, current stack, one space after the passage marker",Utility weight 0.5,1399,55.3252,52.6805,57.97,0.214439,-0.0714796,0.571837,0.159858,0.447602,0.375,McNemar exact,4,1,1,False
+"PopQA, 7B, current stack, one space after the passage marker",First passage,1399,51.0365,48.3917,53.6812,-4.07434,-6.07577,-2.07291,1.01454,2.84072,8.33432e-05,McNemar exact,74,131,0.000666745,True
+"PopQA, 7B, current stack, one space after the passage marker",Random passage (expected),1399,33.7813,31.8368,35.6826,-21.3295,-23.3167,-19.3779,1.00514,2.8144,6.01795e-76,sign-flip z,210,591,7.22154e-75,True
+"PopQA, 7B, current stack, one space after the passage marker",Oracle passage,1399,70.1215,67.6912,72.5518,15.0107,13.1523,16.9407,0.961769,2.69295,1.21543e-63,McNemar exact,210,0,1.33698e-62,True
+"PopQA, 7B, current stack, one space after the passage marker",Pre-retrieval answer,1399,27.8056,25.3753,30.0929,-27.3052,-29.95,-24.732,1.33361,3.73411,4.86655e-82,McNemar exact,39,421,6.32652e-81,True
+"PopQA, other checkpoint, README command, where it retrieved",Released rule,884,58.371,55.0905,61.5385,0,0,0,0,0,1,McNemar exact,0,0,,
+"PopQA, other checkpoint, README command, where it retrieved",Relevance only,884,55.8824,52.6018,59.1629,-2.48869,-4.52489,-0.452489,1.04375,2.9225,0.0229826,McNemar exact,32,54,0.114913,False
+"PopQA, other checkpoint, README command, where it retrieved",Support only,884,55.2036,51.81,58.4842,-3.16742,-5.0905,-1.35747,0.954457,2.67248,0.00129358,McNemar exact,22,50,0.0103487,True
+"PopQA, other checkpoint, README command, where it retrieved",Utility only,884,43.4389,40.1584,46.8326,-14.9321,-17.9864,-11.8778,1.54941,4.33836,3.96047e-21,McNemar exact,38,170,3.96047e-20,True
+"PopQA, other checkpoint, README command, where it retrieved",Sequence score only,884,51.6968,48.3032,54.9774,-6.67421,-8.82353,-4.52489,1.09752,3.07307,7.25232e-10,McNemar exact,18,77,6.52709e-09,True
+"PopQA, other checkpoint, README command, where it retrieved",Drop relevance,884,56.7873,53.3937,60.0679,-1.58371,-3.16742,0,0.81208,2.27382,0.0703942,McNemar exact,19,33,0.281577,False
+"PopQA, other checkpoint, README command, where it retrieved",Drop support,884,58.2579,54.9774,61.5385,-0.113122,-0.678733,0.452489,0.300918,0.842572,1,McNemar exact,3,4,1,False
+"PopQA, other checkpoint, README command, where it retrieved",Drop utility,884,58.7104,55.3167,61.991,0.339367,-0.791855,1.47059,0.566662,1.58665,0.690038,McNemar exact,14,11,1,False
+"PopQA, other checkpoint, README command, where it retrieved",Critique signals only (drop sequence score),884,56.2217,52.9412,59.3891,-2.14932,-3.61991,-0.791855,0.746276,2.08957,0.00660882,McNemar exact,13,32,0.0396529,True
+"PopQA, other checkpoint, README command, where it retrieved",Utility weight 0.5,884,58.4842,55.0905,61.6544,0.113122,-0.565611,0.791855,0.371718,1.04081,1,McNemar exact,6,5,1,False
+"PopQA, other checkpoint, README command, where it retrieved",First passage,884,54.1855,50.905,57.4661,-4.18552,-6.67421,-1.69683,1.2819,3.58931,0.00142923,McNemar exact,46,83,0.0103487,True
+"PopQA, other checkpoint, README command, where it retrieved",Random passage (expected),884,36.4819,34.1176,38.8462,-21.8891,-24.4457,-19.2984,1.32374,3.70648,7.02387e-48,sign-flip z,141,392,8.42864e-47,True
+"PopQA, other checkpoint, README command, where it retrieved",Oracle passage,884,74.3213,71.3801,77.1493,15.9502,13.5747,18.4389,1.24068,3.4739,7.17465e-43,McNemar exact,141,0,7.89211e-42,True
+"PopQA, other checkpoint, README command, where it retrieved",Pre-retrieval answer,884,28.0543,25.1131,30.9955,-30.3167,-33.8235,-26.81,1.76464,4.94099,1.25777e-57,McNemar exact,28,296,1.6351e-56,True
+"PopQA, other checkpoint, retrieval forced",Released rule,1399,52.6805,50.0357,55.3252,0,0,0,0,0,1,McNemar exact,0,0,,
+"PopQA, other checkpoint, retrieval forced",Relevance only,1399,49.8928,47.248,52.5375,-2.78771,-4.50322,-1.14367,0.856163,2.39726,0.00151191,McNemar exact,53,92,0.0105834,True
+"PopQA, other checkpoint, retrieval forced",Support only,1399,48.6776,46.0329,51.3224,-4.00286,-5.64689,-2.35883,0.844509,2.36462,2.9579e-06,McNemar exact,43,99,2.36632e-05,True
+"PopQA, other checkpoint, retrieval forced",Utility only,1399,37.4553,34.8821,39.9571,-15.2252,-17.6555,-12.8663,1.22094,3.41863,7.9931e-34,McNemar exact,59,272,7.9931e-33,True
+"PopQA, other checkpoint, retrieval forced",Sequence score only,1399,47.1766,44.5318,49.8213,-5.50393,-7.14796,-3.93138,0.815183,2.28251,2.4346e-11,McNemar exact,30,107,2.19114e-10,True
+"PopQA, other checkpoint, retrieval forced",Drop relevance,1399,50.8935,48.2487,53.5382,-1.78699,-3.00214,-0.571837,0.618063,1.73058,0.00587071,McNemar exact,26,51,0.0293535,True
+"PopQA, other checkpoint, retrieval forced",Drop support,1399,52.6805,50.0357,55.3252,0,-0.500357,0.500357,0.247456,0.692878,1,McNemar exact,6,6,1,False
+"PopQA, other checkpoint, retrieval forced",Drop utility,1399,53.2523,50.6076,55.8971,0.571837,-0.214439,1.35811,0.401443,1.12404,0.215327,McNemar exact,20,12,0.645981,False
+"PopQA, other checkpoint, retrieval forced",Critique signals only (drop sequence score),1399,50.6791,48.1058,53.2541,-2.00143,-3.28806,-0.714796,0.670867,1.87843,0.00416511,McNemar exact,31,59,0.0249907,True
+"PopQA, other checkpoint, retrieval forced",Utility weight 0.5,1399,52.9664,50.3217,55.6112,0.285919,-0.214439,0.857756,0.269176,0.753692,0.42395,McNemar exact,9,5,0.8479,False
+"PopQA, other checkpoint, retrieval forced",First passage,1399,50.0357,47.391,52.609,-2.64475,-4.71766,-0.571837,1.04489,2.9257,0.0143433,McNemar exact,90,127,0.0573731,False
+"PopQA, other checkpoint, retrieval forced",Random passage (expected),1399,30.9793,29.0994,32.8377,-21.7012,-23.7455,-19.6853,1.03872,2.9084,9.77219e-74,sign-flip z,243,574,1.17266e-72,True
+"PopQA, other checkpoint, retrieval forced",Oracle passage,1399,70.05,67.6197,72.4803,17.3695,15.4396,19.4425,1.01256,2.83515,1.41495e-73,McNemar exact,243,0,1.55644e-72,True
+"PubHealth, other checkpoint, retrieval forced",Released rule,987,65.0456,62.0061,67.9838,0,0,0,0,0,1,McNemar exact,0,0,,
+"PubHealth, other checkpoint, retrieval forced",Relevance only,987,65.0456,62.0061,67.9838,0,-0.607903,0.607903,0.288277,0.807174,1,McNemar exact,4,4,1,False
+"PubHealth, other checkpoint, retrieval forced",Support only,987,64.3364,61.2969,67.2746,-0.70922,-1.62107,0.202634,0.481237,1.34746,0.21004,McNemar exact,8,15,1,False
+"PubHealth, other checkpoint, retrieval forced",Utility only,987,64.9443,61.9048,67.8825,-0.101317,-0.405268,0.202634,0.173917,0.486967,1,McNemar exact,1,2,1,False
+"PubHealth, other checkpoint, retrieval forced",Sequence score only,987,64.9443,61.9048,67.8825,-0.101317,-0.405268,0.202634,0.173917,0.486967,1,McNemar exact,1,2,1,False
+"PubHealth, other checkpoint, retrieval forced",Drop relevance,987,65.0456,62.0061,67.9838,0,0,0,0,0,1,McNemar exact,0,0,1,False
+"PubHealth, other checkpoint, retrieval forced",Drop support,987,64.9443,61.9048,67.8825,-0.101317,-0.405268,0.202634,0.173917,0.486967,1,McNemar exact,1,2,1,False
+"PubHealth, other checkpoint, retrieval forced",Drop utility,987,65.2482,62.2087,68.1864,0.202634,0,0.506586,0.141887,0.397284,0.5,McNemar exact,2,0,1,False
+"PubHealth, other checkpoint, retrieval forced",Critique signals only (drop sequence score),987,65.2482,62.2087,68.1864,0.202634,0,0.506586,0.141887,0.397284,0.5,McNemar exact,2,0,1,False
+"PubHealth, other checkpoint, retrieval forced",Utility weight 0.5,987,65.2482,62.2087,68.1864,0.202634,0,0.506586,0.141887,0.397284,0.5,McNemar exact,2,0,1,False
+"PubHealth, other checkpoint, retrieval forced",First passage,987,63.9311,60.8916,66.8693,-1.11449,-2.22898,-0.101317,0.52765,1.47742,0.052239,McNemar exact,8,19,0.679107,False
+"PubHealth, other checkpoint, retrieval forced",Random passage (expected),987,65.1874,62.2898,68.0041,0.141844,-0.425532,0.729483,0.290018,0.812049,0.628244,sign-flip z,48,44,1,False
+"PubHealth, other checkpoint, retrieval forced",Oracle passage,987,69.9088,67.0719,72.7457,4.86322,3.5461,6.28166,0.681003,1.90681,7.10543e-15,McNemar exact,48,0,9.9476e-14,True
+"PubHealth, other checkpoint, retrieval forced",Plain plurality vote,987,64.9443,61.9048,67.8825,-0.101317,-0.405268,0.202634,0.173917,0.486967,1,McNemar exact,1,2,1,False
+"PubHealth, other checkpoint, retrieval forced","Released score, single best passage",987,64.6403,61.6008,67.6798,-0.405268,-1.51976,0.70922,0.548126,1.53475,0.584665,McNemar exact,13,17,1,False

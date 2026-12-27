@@ -1,0 +1,41 @@
+setup start 2026-12-26T00:49:57Z
+0, NVIDIA A100-SXM4-80GB, GPU-(serial identifier removed), 81920 MiB, 595.112.07
+1, NVIDIA A100-SXM4-80GB, GPU-(serial identifier removed), 81920 MiB, 595.112.07
+2, NVIDIA A100-SXM4-80GB, GPU-(serial identifier removed), 81920 MiB, 595.112.07
+3, NVIDIA A100-SXM4-80GB, GPU-(serial identifier removed), 81920 MiB, 595.112.07
+[notice] To update, run: python -m pip install --upgrade pip
+uv 0.14.0 (x86_64-unknown-linux-gnu)
+package list identical to the pinned list of the earlier runs
+import of backoff before installing it:
+ModuleNotFoundError: No module named 'backoff'
+packages added to the pinned list:
+> backoff==2.2.1
+WARNING 12-26 00:50:21 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+python 3.10.12 torch 2.1.2+cu121 cuda True 4 ['NVIDIA A100-SXM4-80GB', 'NVIDIA A100-SXM4-80GB', 'NVIDIA A100-SXM4-80GB', 'NVIDIA A100-SXM4-80GB'] vllm 0.2.6 transformers 4.36.2 numpy 1.26.4 openai 0.28.1
+aab7fdc51446380672b00193f88320b0ae9d63b42dade0494b56f72f9040bf25  $TOOLS/selfrag_1fcdc42.bundle
+1fcdc420e48f50a7d7ab1ece5494221b93252e99
+d2a911ca7666186ef8cdf6838791cc3a81a56b9587ffcaa781ba453939db0e9d  self-rag/retrieval_lm/run_baseline_lm.py
+1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c  self-rag/retrieval_lm/utils.py
+787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b  self-rag/retrieval_lm/metrics.py
+git status of the checkout (expected: empty):
+path $HOME/.cache/huggingface/hub/datasets--JIM-Zhangxw--eval_self_rag/snapshots/6c6824acd43dadd76f8d63f5d087960a3d6534fe/eval_data.zip
+sha256 66c5e031ba8a53503b7b0af638c9fcbf26d648f0f6ad3c4ffe526b3b0e2ff226
+dataset_revision 6c6824acd43dadd76f8d63f5d087960a3d6534fe
+lastModified 2024-01-23T11:30:56.000Z
+
+archive SHA-256 OK
+6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a  eval_data/arc_challenge_processed.jsonl
+a1e796c1c9a7a354b89c3f3d865ae49b04a6d97c3c41fcc6d4209f80f4e64bec  eval_data/factscore_unlabeled_alpaca_13b_retrieval.jsonl
+64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0  eval_data/health_claims_processed.jsonl
+99d63339d28dd3186263cb2298613efee0a4b6b4a9f74b730166190f6a353dae  eval_data/popqa_longtail.jsonl
+3b9ae00ff8ad42995bf5b0f7c5b920e369c8be2c2f2772d3a8cf728d4795efc3  eval_data/popqa_longtail_w_gs.jsonl
+4119dd342b16a3d7e5d129035366f4217d9a1b24f2c0b8cad3f585413eb78ff2  eval_data/triviaqa_test.jsonl
+00c5c91013f8897915e1ee674081e218d9a2664d818c9a9dd984ce71bd4a7800  eval_data/triviaqa_test_w_gs.jsonl
+     1399 data/eval_data/popqa_longtail_w_gs.jsonl
+     7313 data/eval_data/triviaqa_test_w_gs.jsonl
+    11313 data/eval_data/triviaqa_test.jsonl
+      987 data/eval_data/health_claims_processed.jsonl
+     1172 data/eval_data/arc_challenge_processed.jsonl
+    22184 total
+setup end 2026-12-26T00:50:30Z
+SETUP-DONE

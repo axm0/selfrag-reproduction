@@ -1,0 +1,109 @@
+{
+ "source": "arXiv:2310.11511v1, page 9, Figure 3c; vector paths as converted by pdftocairo -svg",
+ "thresholds": [
+  0.0,
+  0.1,
+  0.5,
+  0.7
+ ],
+ "panels": {
+  "PubHealth": {
+   "x_ticks": [
+    72.49026,
+    127.21412,
+    181.927767,
+    236.641413
+   ],
+   "left_ticks": [
+    204.991862,
+    239.99348,
+    274.995098,
+    309.986502
+   ],
+   "right_ticks": [
+    205.51275,
+    257.754733,
+    309.986502
+   ],
+   "frequency_vertices_y": [
+    309.986502,
+    309.986502,
+    222.232227,
+    205.51275
+   ],
+   "accuracy_vertices_y": [
+    309.986502,
+    309.986502,
+    205.51275,
+    243.506919
+   ],
+   "frequency": [
+    1.0,
+    1.0,
+    0.16,
+    0.0
+   ],
+   "normalised_accuracy": {
+    "step_0.005": [
+     1.0,
+     1.0,
+     0.9851,
+     0.9905
+    ],
+    "step_0.00667": [
+     1.0,
+     1.0,
+     0.9801,
+     0.9873
+    ]
+   }
+  },
+  "PopQA": {
+   "x_ticks": [
+    72.49026,
+    127.21412,
+    181.927767,
+    236.641413
+   ],
+   "left_ticks": [
+    79.86644,
+    117.431643,
+    154.986633
+   ],
+   "right_ticks": [
+    57.049512,
+    89.691814,
+    122.34433,
+    154.986633
+   ],
+   "frequency_vertices_y": [
+    154.986633,
+    154.986633,
+    102.754863,
+    50.51288
+   ],
+   "accuracy_vertices_y": [
+    154.986633,
+    134.263469,
+    108.464202,
+    50.51288
+   ],
+   "frequency": [
+    1.0,
+    1.0,
+    0.6,
+    0.1999
+   ],
+   "normalised_accuracy": {
+    "as_printed": [
+     1.0,
+     0.8897,
+     0.7523,
+     0.4437
+    ]
+   }
+  }
+ },
+ "reading_error": "below 0.001 in frequency (coordinates to six decimals, linear axes, evenly spaced ticks)",
+ "accuracy_scale": "PubHealth left axis: four ticks printed 0.98, 0.99, 0.99, 1.00; the two tick-value readings that print that way are both given. PopQA left axis: ticks 0.6, 0.8, 1.0 as printed."
+}

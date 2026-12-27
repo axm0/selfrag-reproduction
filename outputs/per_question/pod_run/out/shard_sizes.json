@@ -1,0 +1,44 @@
+{
+ "triviaqa_13b.json": [
+  1463,
+  1463,
+  1463,
+  1463,
+  1461
+ ],
+ "triviaqa_adaptive.json": [
+  1463,
+  1463,
+  1463,
+  1463,
+  1461
+ ],
+ "triviaqa_full_13b.json": [
+  2263,
+  2263,
+  2263,
+  2263,
+  2261
+ ],
+ "triviaqa_full_13b_noret.json": [
+  2263,
+  2263,
+  2263,
+  2263,
+  2261
+ ],
+ "triviaqa_full_7b_noret.json": [
+  2263,
+  2263,
+  2263,
+  2263,
+  2261
+ ],
+ "triviaqa_full_adaptive.json": [
+  2263,
+  2263,
+  2263,
+  2263,
+  2261
+ ]
+}

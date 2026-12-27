@@ -1,0 +1,70 @@
+--- a/retrieval_lm/run_long_form_logged.py
++++ b/retrieval_lm/run_long_form_logged_new.py
+@@ -16,6 +16,26 @@
+ _SKIP_SPECIAL = os.environ.get("LF_KEEP_SPECIAL", "0") != "1"
+ _LAST_STEP = []   # logging only: per-passage records of the latest run_step_generation_batch call
+ _ID2TOK = {}      # logging only: reflection-token id -> name
++
++
++# --- changes needed to run on the current stack (vLLM 0.35.0); nothing else differs from run_long_form_logged.py ---
++def _floats(lps):
++    # vLLM 0.35.0 returns Logprob objects (the float is in .logprob) where 0.2.6 returned floats
++    return [{k: (v.logprob if hasattr(v, "logprob") else v) for k, v in d.items()} for d in lps]
++
++
++# NEW_LOGPROBS_MODE=full : the released request, logprobs=32000 per generated token
++# NEW_LOGPROBS_MODE=ids  : ask only for the reflection tokens the script reads (SamplingParams.logprob_token_ids)
++_LOGPROBS_MODE = os.environ.get("NEW_LOGPROBS_MODE", "full")
++
++
++def _sp(max_tokens, token_dicts, top_p=1.0):
++    if _LOGPROBS_MODE == "ids":
++        ids = sorted({i for d in token_dicts if d is not None for i in d.values()})
++        return SamplingParams(temperature=0.0, top_p=top_p, max_tokens=max_tokens, logprob_token_ids=ids,
++                              skip_special_tokens=_SKIP_SPECIAL)
++    return SamplingParams(temperature=0.0, top_p=top_p, max_tokens=max_tokens, logprobs=32000,
++                          skip_special_tokens=_SKIP_SPECIAL)
+ 
+ 
+ def run_step_generation_batch(model, prompt, paragraphs,  max_new_tokens,
+@@ -27,8 +47,7 @@
+     else:
+         aug_prompts = [prompt]
+ 
+-    sampling_params = SamplingParams(
+-        temperature=0.0, top_p=1.0, max_tokens=max_new_tokens, logprobs=32000, skip_special_tokens=_SKIP_SPECIAL, )
++    sampling_params = _sp(max_new_tokens, (ret_tokens, rel_tokens, grd_tokens, ut_tokens))
+     preds = model.generate(aug_prompts, sampling_params)
+ 
+     # compute the scores for each generation
+@@ -41,7 +60,7 @@
+     for p_idx, pred in enumerate(preds):
+         pred_token_ids = pred.outputs[0].token_ids
+         pred_text = pred.outputs[0].text
+-        pred_log_probs = pred.outputs[0].logprobs
++        pred_log_probs = _floats(pred.outputs[0].logprobs)
+         seq_score = pred.outputs[0].cumulative_logprob / \
+             max(len(pred.outputs[0].token_ids), 1)
+         assert len(pred_log_probs) == len(pred_token_ids)
+@@ -194,10 +213,9 @@
+         do_retrieve = True
+ 
+     else:
+-        sampling_params = SamplingParams(
+-            temperature=0.0, top_p=1, max_tokens=25, logprobs=32000, skip_special_tokens=_SKIP_SPECIAL)
++        sampling_params = _sp(25, (ret_tokens, rel_tokens, grd_tokens, ut_tokens), top_p=1)
+         preds = model.generate([prompt], sampling_params)
+-        pred_log_probs = preds[0].outputs[0].logprobs
++        pred_log_probs = _floats(preds[0].outputs[0].logprobs)
+         preds = [pred.outputs[0].text.split("\n\n")[0] for pred in preds]
+         if "[Retrieval]" not in preds[0]:
+             do_retrieve = False
+@@ -409,7 +427,7 @@
+     if args.world_size is not None:
+         model = LLM(model=args.model_name, download_dir=args.download_dir,
+                     dtype=args.dtype, tensor_parallel_size=args.world_size,
+-                    gpu_memory_utilization=float(os.environ.get("VLLM_GPU_UTIL", "0.9")),)
++                    gpu_memory_utilization=float(os.environ.get("VLLM_GPU_UTIL", "0.9")), max_logprobs=32016,)
+ 
+     else:
+         model = LLM(model=args.model_name,

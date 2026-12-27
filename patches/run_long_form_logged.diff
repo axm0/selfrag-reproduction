@@ -1,0 +1,165 @@
+--- scripts/run_long_form_static.orig.py	2026-12-24 19:41:24
++++ scripts/run_long_form_logged.py	2026-12-24 19:41:24
+@@ -6,8 +6,18 @@
+ import argparse
+ from vllm import LLM, SamplingParams
+ from utils import TASK_INST, PROMPT_DICT, load_special_tokens, load_jsonlines, postprocess, fix_spacing
++import os
+ 
++# --- reproduction-study switches (defaults reproduce the released behaviour exactly) ---
++# LF_FIX_UT=1        : defect (a) fixed, the utility loop reads ut_tokens (released code reads grd_tokens)
++# LF_KEEP_SPECIAL=1  : defect (b) fixed, SamplingParams(skip_special_tokens=False) (vLLM 0.2.6 default is True)
++# VLLM_GPU_UTIL      : gpu_memory_utilization for vLLM (needed on a shared GPU; vLLM default 0.9)
++_FIX_UT = os.environ.get("LF_FIX_UT", "0") == "1"
++_SKIP_SPECIAL = os.environ.get("LF_KEEP_SPECIAL", "0") != "1"
++_LAST_STEP = []   # logging only: per-passage records of the latest run_step_generation_batch call
++_ID2TOK = {}      # logging only: reflection-token id -> name
+ 
++
+ def run_step_generation_batch(model, prompt, paragraphs,  max_new_tokens,
+                               rel_tokens=None, grd_tokens=None, ret_tokens=None, ut_tokens=None,
+                               threshold=None, w_rel=1.0, w_sup=1.0, w_use=0.5, use_seqscore=False):
+@@ -18,7 +28,7 @@
+         aug_prompts = [prompt]
+ 
+     sampling_params = SamplingParams(
+-        temperature=0.0, top_p=1.0, max_tokens=max_new_tokens, logprobs=32000, )
++        temperature=0.0, top_p=1.0, max_tokens=max_new_tokens, logprobs=32000, skip_special_tokens=_SKIP_SPECIAL, )
+     preds = model.generate(aug_prompts, sampling_params)
+ 
+     # compute the scores for each generation
+@@ -27,6 +37,7 @@
+     ut_score_dict = {}
+     overall_scores = {}
+     final_preds = []
++    del _LAST_STEP[:]  # logging only
+     for p_idx, pred in enumerate(preds):
+         pred_token_ids = pred.outputs[0].token_ids
+         pred_text = pred.outputs[0].text
+@@ -65,7 +76,7 @@
+                     utility_token_appear_indices.append(tok_idx)
+             if len(utility_token_appear_indices) > 0:
+                 idx = utility_token_appear_indices[0]
+-                for token, token_id in grd_tokens.items():
++                for token, token_id in (ut_tokens if _FIX_UT else grd_tokens).items():
+                     prob = pred_log_probs[idx][token_id] if token_id in pred_log_probs[idx] else -100
+                     ut_score_dict[p_idx][token] = np.exp(prob)
+ 
+@@ -102,6 +113,18 @@
+                                  "grd_score_dict": grd_score_dict,
+                                  "ut_score_dict": utility_score}
+ 
++        # logging only (nothing below reads _LAST_STEP)
++        _LAST_STEP.append({
++            "raw_text": pred_text, "n_tokens": len(pred_token_ids),
++            "finish_reason": getattr(pred.outputs[0], "finish_reason", None),
++            "reflection_token_ids": [[int(ti), _ID2TOK[t]] for ti, t in enumerate(pred_token_ids) if t in _ID2TOK],
++            "seq_score": float(seq_score), "final_score": float(final_score),
++            "relevance_score": float(relevance_score), "ground_score": float(ground_score),
++            "utility_score": float(utility_score),
++            "rel_probs": {k: float(v) for k, v in relevance_score_dict[p_idx].items()},
++            "grd_probs": {k: float(v) for k, v in grd_score_dict[p_idx].items()},
++            "ut_dict": {k: float(v) for k, v in ut_score_dict[p_idx].items()},
++            "noret_text_branch": "[No Retrieval]" in pred_text, "noret_remap": None})
+         # modify and add do retrieve tokens
+         if "[No Retrieval]" in pred_text:
+             ret_token_appear_indices = []
+@@ -136,6 +159,8 @@
+                 else:
+                     processed_pred += substring + "[No Retrieval]"
+             pred_text = processed_pred
++            _LAST_STEP[-1]["noret_remap"] = {str(k): bool(v) for k, v in retrieval_remap.items()}  # logging only
++            _LAST_STEP[-1]["text_after_remap"] = pred_text  # logging only
+             final_preds.append(pred_text)
+         else:
+             final_preds.append(pred_text)
+@@ -158,7 +183,7 @@
+ 
+     if mode == "no_retrieval":
+         sampling_params = SamplingParams(
+-            temperature=0.0, top_p=1, max_tokens=max_new_tokens)
++            temperature=0.0, top_p=1, max_tokens=max_new_tokens, skip_special_tokens=_SKIP_SPECIAL)
+         prompt += "[No Retrieval]"
+         preds = model.generate([prompt], sampling_params)
+         preds = [pred.outputs[0].text.split("\n\n")[0] for pred in preds]
+@@ -170,7 +195,7 @@
+ 
+     else:
+         sampling_params = SamplingParams(
+-            temperature=0.0, top_p=1, max_tokens=25, logprobs=32000)
++            temperature=0.0, top_p=1, max_tokens=25, logprobs=32000, skip_special_tokens=_SKIP_SPECIAL)
+         preds = model.generate([prompt], sampling_params)
+         pred_log_probs = preds[0].outputs[0].logprobs
+         preds = [pred.outputs[0].text.split("\n\n")[0] for pred in preds]
+@@ -190,7 +215,7 @@
+ 
+     if do_retrieve is False:
+         sampling_params = SamplingParams(
+-            temperature=0.0, top_p=1, max_tokens=max_new_tokens)
++            temperature=0.0, top_p=1, max_tokens=max_new_tokens, skip_special_tokens=_SKIP_SPECIAL)
+         prompt += "[No Retrieval]"
+         preds = model.generate([prompt], sampling_params)
+         preds = [pred.outputs[0].text.split("\n\n")[0] for pred in preds]
+@@ -234,6 +259,9 @@
+                             prediction_tree[node_id] = {"prompt": prompt + prev_generation, "pred": pred,
+                                                         "score": node_score, "ctx": ctxs[i], "parent": node,
+                                                         "overall_score_dict": overall_score_dict}
++                            # logging only: nothing reads these two fields
++                            prediction_tree[node_id]["log"] = dict(_LAST_STEP[i], ctx_rank=i, depth=curr_depth)
++                            prediction_tree[node]["expanded"] = True
+ 
+                             if "[Retrieval]" in pred:
+                                 gen_result_index = pred.index("[Retrieval]")
+@@ -345,10 +373,43 @@
+     # Get token ids for reflection tokens.
+     ret_tokens, rel_tokens, grd_tokens, ut_tokens = load_special_tokens(
+         tokenizer, use_grounding=args.use_grounding, use_utility=args.use_utility)
++    # logging only
++    from utils import control_tokens
++    for _t in control_tokens + ["[Continue to Use Evidence]", "</s>"]:
++        _ID2TOK[tokenizer.convert_tokens_to_ids(_t)] = _t
++    print("SWITCHES fix_ut={} skip_special_tokens={} gpu_util={}".format(
++        _FIX_UT, _SKIP_SPECIAL, os.environ.get("VLLM_GPU_UTIL", "0.9")), flush=True)
++    _log_f = open(args.output_file + "_log.jsonl", "w")
++    _resp = "### Response:\n"
+ 
++    def _dump_log(instance_idx, item, final_pred, intermediate):
++        rec = {"idx": instance_idx, "question": item["question"], "sample_id": item.get("sample_id", item.get("id")),
++               "retrieval_triggered": "splitted_sentences" in intermediate,
++               "output": item["output"], "cited_docs": [d.get("id") for d in item["docs"]],
++               "final_pred": final_pred}
++        if "prediction_tree" in intermediate:
++            nodes = []
++            for nid, n in intermediate["prediction_tree"].items():
++                lg = n.get("log", {})
++                nodes.append(dict(lg, node=nid, parent=n["parent"], pred=n["pred"],
++                                  processed_pred=n["processed_pred"],
++                                  score=None if n["score"] is None else float(n["score"]),
++                                  ctx_id=None if n["ctx"] is None else n["ctx"].get("id"),
++                                  ctx_title=None if n["ctx"] is None else n["ctx"].get("title"),
++                                  prompt_after_response=n["prompt"].split(_resp, 1)[1],
++                                  expanded=bool(n.get("expanded", False))))
++            rec["nodes"] = nodes
++            rec["best_selections"] = {str(k): v for k, v in intermediate["best_selections"].items()}
++            rec["splitted_sentences"] = {str(k): v for k, v in intermediate["splitted_sentences"].items()}
++            rec["path_ctx_ids"] = {str(k): [None if c is None else c.get("id") for c in v]
++                                   for k, v in intermediate["ctxs"].items()}
++        _log_f.write(json.dumps(rec) + "\n")
++        _log_f.flush()
++
+     if args.world_size is not None:
+         model = LLM(model=args.model_name, download_dir=args.download_dir,
+-                    dtype=args.dtype, tensor_parallel_size=args.world_size,)
++                    dtype=args.dtype, tensor_parallel_size=args.world_size,
++                    gpu_memory_utilization=float(os.environ.get("VLLM_GPU_UTIL", "0.9")),)
+ 
+     else:
+         model = LLM(model=args.model_name,
+@@ -426,6 +487,7 @@
+             item["docs"] = docs
+             if "original_splitted_sentences" in intermediate:
+                 item["intermediate"] = intermediate["original_splitted_sentences"][0]
++            _dump_log(instance_idx, item, final_pred, intermediate)  # logging only
+             new_results["data"].append(item)
+ 
+             if instance_idx % 10 == 0:

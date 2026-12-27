@@ -1,0 +1,149 @@
+rule,n,acc,lo,hi,acc_se,diff,dlo,dhi,se,mdd,p,test,gained,lost,dataset,model,metric
+Released rule,1399,51.9657,49.3209,54.6104,1.34941,0,0,0,0,0,1,McNemar exact,0,0,popqa,7B,normalised word-boundary
+Relevance only,1399,50.3931,47.8199,53.0379,1.3486,-1.57255,-2.93066,-0.214439,0.698757,1.95652,0.0315481,McNemar exact,37,59,popqa,7B,normalised word-boundary
+Support only,1399,50.3931,47.8199,53.1094,1.35109,-1.57255,-2.85919,-0.285919,0.64418,1.8037,0.0183161,McNemar exact,29,51,popqa,7B,normalised word-boundary
+Utility only,1399,35.4539,32.9521,37.9557,1.27562,-16.5118,-18.8706,-14.0815,1.22435,3.42817,1.85605e-40,McNemar exact,49,280,popqa,7B,normalised word-boundary
+Sequence score only,1399,49.3209,46.7477,51.9657,1.34208,-2.64475,-3.93138,-1.28663,0.671772,1.88096,0.000109926,McNemar exact,26,63,popqa,7B,normalised word-boundary
+Drop relevance,1399,51.9657,49.3209,54.6104,1.35056,0,-0.500357,0.500357,0.248229,0.695042,1,McNemar exact,6,6,popqa,7B,normalised word-boundary
+Drop support,1399,52.0372,49.3924,54.6819,1.34364,0.0714796,-0.929235,1.14367,0.527049,1.47574,1,McNemar exact,28,27,popqa,7B,normalised word-boundary
+Drop utility,1399,52.0372,49.3924,54.6819,1.3448,0.0714796,-0.428878,0.571837,0.257734,0.721656,1,McNemar exact,7,6,popqa,7B,normalised word-boundary
+Critique signals only (drop sequence score),1399,50.5361,47.8914,53.1808,1.35176,-1.42959,-2.64475,-0.285919,0.601414,1.68396,0.0224629,McNemar exact,25,45,popqa,7B,normalised word-boundary
+Utility weight 0.5,1399,52.0372,49.3924,54.6819,1.34483,0.0714796,-0.214439,0.428878,0.161922,0.453382,1,McNemar exact,3,2,popqa,7B,normalised word-boundary
+First passage,1399,47.4625,44.8892,50.1072,1.33374,-4.50322,-6.50465,-2.50179,1.00879,2.82462,1.0472e-05,McNemar exact,69,132,popqa,7B,normalised word-boundary
+Random passage (expected),1399,29.8999,28.0701,31.7298,0.933776,-22.0658,-24.06,-20.0713,1.01936,2.85421,1.96982e-78,sign-flip z,223,561,popqa,7B,normalised word-boundary
+Oracle passage,1399,67.9056,65.4753,70.336,1.24153,15.94,14.01,17.8699,0.982418,2.75077,1.48368e-67,McNemar exact,223,0,popqa,7B,normalised word-boundary
+Pre-retrieval answer,1399,19.7284,17.584,21.8013,1.07076,-32.2373,-34.8821,-29.664,1.3294,3.72233,2.17095e-111,McNemar exact,22,473,popqa,7B,normalised word-boundary
+Released rule,1399,54.6819,52.0372,57.2552,1.33866,0,0,0,0,0,1,McNemar exact,0,0,popqa,13B,normalised word-boundary
+Relevance only,1399,51.5368,48.8921,54.1101,1.33734,-3.1451,-4.78914,-1.50107,0.82771,2.31759,0.000180138,McNemar exact,45,89,popqa,13B,normalised word-boundary
+Support only,1399,53.9671,51.2509,56.6119,1.34353,-0.714796,-1.85847,0.428878,0.580443,1.62524,0.267812,McNemar exact,28,38,popqa,13B,normalised word-boundary
+Utility only,1399,39.5997,37.0264,42.1015,1.31668,-15.0822,-17.441,-12.7949,1.18833,3.32731,1.98928e-36,McNemar exact,47,258,popqa,13B,normalised word-boundary
+Sequence score only,1399,43.7455,41.1723,46.3188,1.32296,-10.9364,-12.8663,-9.00643,0.995373,2.78704,6.04817e-29,McNemar exact,27,180,popqa,13B,normalised word-boundary
+Drop relevance,1399,54.8249,52.1801,57.3981,1.33265,0.142959,-0.500357,0.857756,0.35031,0.980867,0.83882,McNemar exact,13,11,popqa,13B,normalised word-boundary
+Drop support,1399,54.0386,51.3939,56.6119,1.33584,-0.643317,-1.78699,0.500357,0.589913,1.65176,0.335558,McNemar exact,30,39,popqa,13B,normalised word-boundary
+Drop utility,1399,54.396,51.7513,56.9693,1.343,-0.285919,-0.786276,0.214439,0.24494,0.685833,0.387695,McNemar exact,4,8,popqa,13B,normalised word-boundary
+Critique signals only (drop sequence score),1399,53.8242,51.1794,56.4689,1.34606,-0.857756,-1.85847,0.0714796,0.490028,1.37208,0.111403,McNemar exact,18,30,popqa,13B,normalised word-boundary
+Utility weight 0.5,1399,54.8964,52.2516,57.4696,1.3371,0.214439,0,0.500357,0.124994,0.349983,0.25,McNemar exact,3,0,popqa,13B,normalised word-boundary
+First passage,1399,50.3217,47.6769,52.9664,1.3436,-4.36026,-6.50465,-2.14439,1.09745,3.07285,0.000109889,McNemar exact,91,152,popqa,13B,normalised word-boundary
+Random passage (expected),1399,31.5654,29.757,33.3595,0.91382,-23.1165,-25.1537,-21.1365,1.02089,2.85851,3.19602e-84,sign-flip z,221,671,popqa,13B,normalised word-boundary
+Oracle passage,1399,70.4789,68.0486,72.8377,1.21822,15.797,13.9385,17.7269,0.983587,2.75404,5.93473e-67,McNemar exact,221,0,popqa,13B,normalised word-boundary
+Pre-retrieval answer,1399,25.5182,23.1594,27.8056,1.17816,-29.1637,-31.8799,-26.5189,1.36967,3.83507,1.98992e-89,McNemar exact,38,446,popqa,13B,normalised word-boundary
+Released rule,7313,66.0741,64.9938,67.1681,0.554902,0,0,0,0,0,1,McNemar exact,0,0,tqa_wgs,7B,normalised word-boundary
+Relevance only,7313,67.5373,66.4433,68.6312,0.555989,1.46315,0.697388,2.20156,0.380986,1.06676,0.000142761,McNemar exact,443,336,tqa_wgs,7B,normalised word-boundary
+Support only,7313,66.1015,65.0212,67.1954,0.556477,0.0273486,-0.67004,0.711062,0.351498,0.984194,0.969187,McNemar exact,336,334,tqa_wgs,7B,normalised word-boundary
+Utility only,7313,55.5039,54.3823,56.6389,0.578924,-10.5702,-11.6098,-9.53097,0.528987,1.48116,6.14303e-88,McNemar exact,401,1174,tqa_wgs,7B,normalised word-boundary
+Sequence score only,7313,62.0949,60.9873,63.2435,0.570403,-3.97922,-4.69028,-3.28183,0.359916,1.00776,3.10511e-28,McNemar exact,211,502,tqa_wgs,7B,normalised word-boundary
+Drop relevance,7313,65.4861,64.4059,66.5801,0.557068,-0.587994,-0.847805,-0.328183,0.135457,0.37928,1.82576e-05,McNemar exact,28,71,tqa_wgs,7B,normalised word-boundary
+Drop support,7313,65.3631,64.2554,66.4707,0.560187,-0.711062,-1.20334,-0.232463,0.249609,0.698906,0.00545853,McNemar exact,143,195,tqa_wgs,7B,normalised word-boundary
+Drop utility,7313,65.9784,64.8845,67.086,0.557202,-0.09572,-0.464925,0.273486,0.190256,0.532717,0.664296,McNemar exact,92,99,tqa_wgs,7B,normalised word-boundary
+Critique signals only (drop sequence score),7313,66.9766,65.91,68.0569,0.553693,0.902502,0.300834,1.50417,0.306326,0.857712,0.00367623,McNemar exact,284,218,tqa_wgs,7B,normalised word-boundary
+Utility weight 0.5,7313,65.9921,64.9118,67.086,0.556229,-0.0820457,-0.300834,0.136743,0.109439,0.306429,0.532309,McNemar exact,29,35,tqa_wgs,7B,normalised word-boundary
+First passage,7313,59.8933,58.772,61.0283,0.580872,-6.18077,-7.13797,-5.2099,0.49079,1.37421,1.66646e-36,McNemar exact,426,878,tqa_wgs,7B,normalised word-boundary
+Random passage (expected),7313,51.5438,50.6919,52.419,0.436962,-14.5303,-15.333,-13.7371,0.407665,1.14146,3.99297e-240,sign-flip z,1108,3492,tqa_wgs,7B,normalised word-boundary
+Oracle passage,7313,81.2252,80.3227,82.0867,0.455487,15.1511,14.358,15.9852,0.416968,1.16751,0,McNemar exact,1108,0,tqa_wgs,7B,normalised word-boundary
+Pre-retrieval answer,7313,41.8296,40.7083,42.9372,0.568723,-24.2445,-25.4752,-23.0138,0.625229,1.75064,9.68457e-306,McNemar exact,359,2132,tqa_wgs,7B,normalised word-boundary
+Released rule,7313,68.3167,67.2501,69.3833,0.545992,0,0,0,0,0,1,McNemar exact,0,0,tqa_wgs,13B,normalised word-boundary
+Relevance only,7313,67.4552,66.3883,68.5355,0.550245,-0.86148,-1.58622,-0.123069,0.374154,1.04763,0.0243562,McNemar exact,348,411,tqa_wgs,13B,normalised word-boundary
+Support only,7313,66.9903,65.91,68.0842,0.551973,-1.32641,-1.92807,-0.724737,0.30837,0.863436,2.38503e-05,McNemar exact,211,308,tqa_wgs,13B,normalised word-boundary
+Utility only,7313,62.3274,61.2061,63.4213,0.56535,-5.98933,-6.86483,-5.08683,0.453676,1.27029,2.11143e-39,McNemar exact,349,787,tqa_wgs,13B,normalised word-boundary
+Sequence score only,7313,56.0919,54.9433,57.2132,0.580624,-12.2248,-13.114,-11.336,0.452203,1.26617,3.5233e-164,McNemar exact,153,1047,tqa_wgs,13B,normalised word-boundary
+Drop relevance,7313,67.6877,66.6074,68.7543,0.548541,-0.629017,-0.888828,-0.369206,0.134073,0.375403,3.68865e-06,McNemar exact,26,72,tqa_wgs,13B,normalised word-boundary
+Drop support,7313,66.9903,65.91,68.0569,0.552157,-1.32641,-1.81868,-0.834131,0.253593,0.71006,1.53275e-07,McNemar exact,121,218,tqa_wgs,13B,normalised word-boundary
+Drop utility,7313,67.9612,66.8809,69.0278,0.547967,-0.355531,-0.67004,-0.0546971,0.157899,0.442116,0.0316737,McNemar exact,55,81,tqa_wgs,13B,normalised word-boundary
+Critique signals only (drop sequence score),7313,68.5355,67.4826,69.6158,0.545835,0.218788,-0.28716,0.752085,0.262874,0.736048,0.438008,McNemar exact,195,179,tqa_wgs,13B,normalised word-boundary
+Utility weight 0.5,7313,68.2073,67.1544,69.2876,0.547643,-0.109394,-0.328183,0.09572,0.106987,0.299563,0.374152,McNemar exact,27,35,tqa_wgs,13B,normalised word-boundary
+First passage,7313,63.8315,62.7102,64.9528,0.569671,-4.48516,-5.36032,-3.59634,0.452544,1.26712,1.38375e-22,McNemar exact,403,731,tqa_wgs,13B,normalised word-boundary
+Random passage (expected),7313,53.5813,52.7307,54.4278,0.432775,-14.7354,-15.4752,-13.9642,0.383657,1.07424,1.39889e-269,sign-flip z,973,3799,tqa_wgs,13B,normalised word-boundary
+Oracle passage,7313,81.6218,80.7329,82.4969,0.452751,13.3051,12.5393,14.0845,0.396132,1.10917,2.50521e-293,McNemar exact,973,0,tqa_wgs,13B,normalised word-boundary
+Pre-retrieval answer,7313,51.4153,50.3073,52.5503,0.576803,-16.9014,-18.0364,-15.7528,0.582798,1.63184,2.26454e-175,McNemar exact,407,1643,tqa_wgs,13B,normalised word-boundary
+Released rule,11313,65.1463,64.2535,66.0479,0.456992,0,0,0,0,0,1,McNemar exact,0,0,tqa_full,7B,normalised word-boundary
+Relevance only,11313,65.8004,64.8811,66.6932,0.457119,0.654115,0.106073,1.19332,0.278199,0.778957,0.020163,McNemar exact,531,457,tqa_full,7B,normalised word-boundary
+Support only,11313,64.8988,63.9883,65.7916,0.458218,-0.247503,-0.760187,0.256342,0.257534,0.721096,0.35497,McNemar exact,412,440,tqa_full,7B,normalised word-boundary
+Utility only,11313,56.0417,55.1313,56.961,0.468471,-9.10457,-9.90895,-8.31786,0.406206,1.13738,1.29383e-112,McNemar exact,569,1599,tqa_full,7B,normalised word-boundary
+Sequence score only,11313,61.9995,61.0802,62.9099,0.466216,-3.14682,-3.72138,-2.59856,0.282223,0.790225,2.49424e-29,McNemar exact,331,687,tqa_full,7B,normalised word-boundary
+Drop relevance,11313,64.7574,63.8557,65.6501,0.458043,-0.388933,-0.592239,-0.185627,0.104584,0.292836,0.000250732,McNemar exact,48,92,tqa_full,7B,normalised word-boundary
+Drop support,11313,64.2358,63.3431,65.1286,0.459342,-0.910457,-1.29961,-0.521524,0.197944,0.554242,5.04251e-06,McNemar exact,200,303,tqa_full,7B,normalised word-boundary
+Drop utility,11313,65.2524,64.3507,66.154,0.457458,0.106073,-0.167948,0.380094,0.139179,0.389702,0.481383,McNemar exact,128,116,tqa_full,7B,normalised word-boundary
+Critique signals only (drop sequence score),11313,65.5706,64.669,66.4547,0.455335,0.424291,0,0.857421,0.217977,0.610335,0.0569549,McNemar exact,329,281,tqa_full,7B,normalised word-boundary
+Utility weight 0.5,11313,65.2435,64.3507,66.1363,0.456777,0.0972333,-0.0530363,0.247503,0.0750739,0.210207,0.241645,McNemar exact,42,31,tqa_full,7B,normalised word-boundary
+First passage,11313,60.1697,59.2504,61.0716,0.466928,-4.97658,-5.72792,-4.26059,0.37237,1.04264,1.10335e-41,McNemar exact,597,1160,tqa_full,7B,normalised word-boundary
+Random passage (expected),11313,51.127,50.396,51.866,0.37522,-14.0193,-14.6522,-13.381,0.322984,0.904356,0,sign-flip z,1521,4698,tqa_full,7B,normalised word-boundary
+Oracle passage,11313,78.591,77.8131,79.3512,0.389792,13.4447,12.7994,14.0635,0.320507,0.897419,0,McNemar exact,1521,0,tqa_full,7B,normalised word-boundary
+Pre-retrieval answer,11313,41.5363,40.6258,42.4467,0.467336,-23.61,-24.5912,-22.6465,0.493823,1.3827,0,McNemar exact,550,3221,tqa_full,7B,normalised word-boundary
+Released rule,11313,68.4434,67.586,69.3008,0.440271,0,0,0,0,0,1,McNemar exact,0,0,tqa_full,13B,normalised word-boundary
+Relevance only,11313,68.6732,67.7981,69.5218,0.441742,0.229824,-0.256342,0.689693,0.241531,0.676286,0.358095,McNemar exact,383,357,tqa_full,13B,normalised word-boundary
+Support only,11313,67.3031,66.4189,68.1605,0.445927,-1.14028,-1.58225,-0.698312,0.223789,0.626609,2.91032e-07,McNemar exact,249,378,tqa_full,13B,normalised word-boundary
+Utility only,11313,62.9364,62.0437,63.8204,0.455932,-5.50694,-6.18757,-4.82631,0.34381,0.962669,1.11982e-58,McNemar exact,452,1075,tqa_full,13B,normalised word-boundary
+Sequence score only,11313,65.3142,64.4303,66.1893,0.453749,-3.12914,-3.63299,-2.63414,0.258633,0.724171,1.45359e-34,McNemar exact,250,604,tqa_full,13B,normalised word-boundary
+Drop relevance,11313,67.9219,67.0465,68.7793,0.440795,-0.521524,-0.742509,-0.300539,0.113961,0.319092,5.81405e-06,McNemar exact,54,113,tqa_full,13B,normalised word-boundary
+Drop support,11313,67.8688,66.9849,68.7262,0.445335,-0.57456,-0.910457,-0.247503,0.172359,0.482606,0.00104836,McNemar exact,159,224,tqa_full,13B,normalised word-boundary
+Drop utility,11313,68.1075,67.2324,68.9737,0.441855,-0.335897,-0.565721,-0.106073,0.115384,0.323074,0.00440297,McNemar exact,66,104,tqa_full,13B,normalised word-boundary
+Critique signals only (drop sequence score),11313,68.5937,67.7186,69.4422,0.440292,0.15027,-0.203306,0.503845,0.18153,0.508284,0.434455,McNemar exact,218,201,tqa_full,13B,normalised word-boundary
+Utility weight 0.5,11313,68.3373,67.4708,69.1947,0.440124,-0.106073,-0.256342,0.0441969,0.0753104,0.210869,0.194505,McNemar exact,30,42,tqa_full,13B,normalised word-boundary
+First passage,11313,64.3684,63.458,65.2612,0.459313,-4.07496,-4.76443,-3.40316,0.345649,0.967817,1.13656e-32,McNemar exact,528,989,tqa_full,13B,normalised word-boundary
+Random passage (expected),11313,57.4145,56.6534,58.1596,0.385593,-11.0289,-11.622,-10.4366,0.301887,0.845285,2.74028e-262,sign-flip z,1283,4027,tqa_full,13B,normalised word-boundary
+Oracle passage,11313,79.7843,79.0241,80.5091,0.380778,11.3409,10.7575,11.9243,0.297271,0.832359,0,McNemar exact,1283,0,tqa_full,13B,normalised word-boundary
+Pre-retrieval answer,11313,51.4806,50.5348,52.4087,0.47486,-16.9628,-17.8644,-16.0612,0.466177,1.30529,9.10867e-283,McNemar exact,576,2495,tqa_full,13B,normalised word-boundary
+Released rule,987,71.9352,69.1996,74.6707,1.4092,0,0,0,0,0,1,McNemar exact,0,0,pubhealth,7B,normalised word-boundary
+Relevance only,987,71.8338,68.997,74.5694,1.41552,-0.101317,-1.01317,0.810537,0.458404,1.28353,1,McNemar exact,10,11,pubhealth,7B,normalised word-boundary
+Support only,987,71.4286,68.693,74.1641,1.41641,-0.506586,-1.62107,0.607903,0.544292,1.52402,0.458258,McNemar exact,12,17,pubhealth,7B,normalised word-boundary
+Utility only,987,71.9352,69.1996,74.6707,1.41235,0,-0.405268,0.405268,0.203627,0.570154,1,McNemar exact,2,2,pubhealth,7B,normalised word-boundary
+Sequence score only,987,72.1378,69.4022,74.8734,1.40839,0.202634,0,0.506586,0.143291,0.401214,0.5,McNemar exact,2,0,pubhealth,7B,normalised word-boundary
+Drop relevance,987,72.0365,69.3009,74.772,1.40905,0.101317,0,0.303951,0.101867,0.285229,1,McNemar exact,1,0,pubhealth,7B,normalised word-boundary
+Drop support,987,72.1378,69.4022,74.8734,1.40839,0.202634,0,0.506586,0.143291,0.401214,0.5,McNemar exact,2,0,pubhealth,7B,normalised word-boundary
+Drop utility,987,71.9352,69.0983,74.6707,1.4075,0,-0.607903,0.506586,0.28594,0.800633,1,McNemar exact,4,4,pubhealth,7B,normalised word-boundary
+Critique signals only (drop sequence score),987,71.8338,69.0957,74.5694,1.41056,-0.101317,-0.607903,0.405268,0.267914,0.750159,1,McNemar exact,3,4,pubhealth,7B,normalised word-boundary
+Utility weight 0.5,987,72.0365,69.3009,74.772,1.40789,0.101317,-0.202634,0.506586,0.176102,0.493087,1,McNemar exact,2,1,pubhealth,7B,normalised word-boundary
+First passage,987,71.0233,68.1864,73.7614,1.42543,-0.911854,-2.12766,0.303951,0.619582,1.73483,0.187742,McNemar exact,14,23,pubhealth,7B,normalised word-boundary
+Random passage (expected),987,71.773,69.1185,74.3465,1.33287,-0.162107,-0.810537,0.486322,0.332891,0.932094,0.626354,sign-flip z,51,68,pubhealth,7B,normalised word-boundary
+Oracle passage,987,77.1023,74.4681,79.6353,1.32725,5.16717,3.85005,6.58561,0.70095,1.96266,8.88178e-16,McNemar exact,51,0,pubhealth,7B,normalised word-boundary
+Pre-retrieval answer,987,69.9088,66.9706,72.7457,1.45708,-2.02634,-4.96454,0.70922,1.46061,4.0897,0.187571,McNemar exact,94,114,pubhealth,7B,normalised word-boundary
+Plain plurality vote,987,72.1378,69.4022,74.8734,1.40839,0.202634,0,0.506586,0.143291,0.401214,0.5,McNemar exact,2,0,pubhealth,7B,normalised word-boundary
+"Released score, single best passage",987,71.7325,68.9944,74.4681,1.4119,-0.202634,-1.62107,1.21581,0.732297,2.05043,0.889884,McNemar exact,25,27,pubhealth,7B,normalised word-boundary
+Released rule,987,76.3931,73.6575,78.926,1.35307,0,0,0,0,0,1,McNemar exact,0,0,pubhealth,13B,normalised word-boundary
+Relevance only,987,76.1905,73.4549,78.8247,1.35805,-0.202634,-0.70922,0.303951,0.24628,0.689583,0.6875,McNemar exact,2,4,pubhealth,13B,normalised word-boundary
+Support only,987,75.6839,72.9483,78.3181,1.37095,-0.70922,-1.62107,0.101317,0.443308,1.24126,0.167068,McNemar exact,6,13,pubhealth,13B,normalised word-boundary
+Utility only,987,76.4944,73.7589,79.1287,1.35216,0.101317,-0.303951,0.506586,0.227776,0.637772,1,McNemar exact,3,2,pubhealth,13B,normalised word-boundary
+Sequence score only,987,76.4944,73.7589,79.1287,1.35216,0.101317,-0.303951,0.506586,0.227776,0.637772,1,McNemar exact,3,2,pubhealth,13B,normalised word-boundary
+Drop relevance,987,76.4944,73.7589,79.1287,1.35154,0.101317,0,0.303951,0.0996101,0.278908,1,McNemar exact,1,0,pubhealth,13B,normalised word-boundary
+Drop support,987,76.4944,73.7589,79.1287,1.35216,0.101317,-0.303951,0.506586,0.227776,0.637772,1,McNemar exact,3,2,pubhealth,13B,normalised word-boundary
+Drop utility,987,76.0892,73.3536,78.7234,1.36044,-0.303951,-0.70922,0,0.175303,0.490848,0.25,McNemar exact,0,3,pubhealth,13B,normalised word-boundary
+Critique signals only (drop sequence score),987,76.0892,73.3536,78.7234,1.36044,-0.303951,-0.70922,0,0.175303,0.490848,0.25,McNemar exact,0,3,pubhealth,13B,normalised word-boundary
+Utility weight 0.5,987,76.2918,73.5562,78.926,1.35613,-0.101317,-0.303951,0,0.101711,0.284792,1,McNemar exact,0,1,pubhealth,13B,normalised word-boundary
+First passage,987,75.4813,72.7457,78.1155,1.36466,-0.911854,-2.12766,0.202634,0.586935,1.64342,0.162756,McNemar exact,12,21,pubhealth,13B,normalised word-boundary
+Random passage (expected),987,76.1297,73.5765,78.5613,1.28144,-0.263425,-0.891591,0.344478,0.316116,0.885124,0.406234,sign-flip z,44,59,pubhealth,13B,normalised word-boundary
+Oracle passage,987,80.8511,78.4195,83.1814,1.24769,4.45795,3.24215,5.77508,0.649643,1.819,1.13687e-13,McNemar exact,44,0,pubhealth,13B,normalised word-boundary
+Pre-retrieval answer,987,72.3404,69.6049,75.076,1.39825,-4.05268,-6.68693,-1.51976,1.32472,3.70923,0.00317197,McNemar exact,68,108,pubhealth,13B,normalised word-boundary
+Plain plurality vote,987,76.4944,73.7589,79.1287,1.35216,0.101317,-0.303951,0.506586,0.227776,0.637772,1,McNemar exact,3,2,pubhealth,13B,normalised word-boundary
+"Released score, single best passage",987,75.6839,72.9483,78.3181,1.36642,-0.70922,-2.02634,0.607903,0.679999,1.904,0.371298,McNemar exact,19,26,pubhealth,13B,normalised word-boundary
+Released rule,1172,68.6007,65.9556,71.2457,1.36274,0,0,0,0,0,1,McNemar exact,0,0,arc,7B,"normalised word-boundary, digit keys mapped"
+Relevance only,1172,68.5154,65.8703,71.1604,1.36356,-0.0853242,-0.426621,0.170648,0.147525,0.41307,1,McNemar exact,1,2,arc,7B,"normalised word-boundary, digit keys mapped"
+Support only,1172,68.2594,65.6143,70.9044,1.36834,-0.341297,-1.02389,0.255973,0.317004,0.88761,0.42395,McNemar exact,5,9,arc,7B,"normalised word-boundary, digit keys mapped"
+Utility only,1172,68.686,66.041,71.3311,1.36084,0.0853242,0,0.255973,0.0848354,0.237539,1,McNemar exact,1,0,arc,7B,"normalised word-boundary, digit keys mapped"
+Sequence score only,1172,68.686,66.041,71.3311,1.36084,0.0853242,0,0.255973,0.0848354,0.237539,1,McNemar exact,1,0,arc,7B,"normalised word-boundary, digit keys mapped"
+Drop relevance,1172,68.6007,65.9556,71.2457,1.36274,0,0,0,0,0,1,McNemar exact,0,0,arc,7B,"normalised word-boundary, digit keys mapped"
+Drop support,1172,68.686,66.041,71.3311,1.36084,0.0853242,0,0.255973,0.0848354,0.237539,1,McNemar exact,1,0,arc,7B,"normalised word-boundary, digit keys mapped"
+Drop utility,1172,68.43,65.785,71.0751,1.36436,-0.170648,-0.426621,0,0.121371,0.339837,0.5,McNemar exact,0,2,arc,7B,"normalised word-boundary, digit keys mapped"
+Critique signals only (drop sequence score),1172,68.5154,65.8703,71.1604,1.36388,-0.0853242,-0.255973,0,0.08473,0.237244,1,McNemar exact,0,1,arc,7B,"normalised word-boundary, digit keys mapped"
+Utility weight 0.5,1172,68.6007,65.9556,71.2457,1.36274,0,0,0,0,0,1,McNemar exact,0,0,arc,7B,"normalised word-boundary, digit keys mapped"
+First passage,1172,69.0273,66.3823,71.6724,1.35357,0.426621,-0.341297,1.19454,0.404559,1.13276,0.404873,McNemar exact,14,9,arc,7B,"normalised word-boundary, digit keys mapped"
+Random passage (expected),1172,68.5154,65.9556,71.0922,1.31822,-0.0853242,-0.56314,0.392491,0.243332,0.681328,0.726928,sign-flip z,41,45,arc,7B,"normalised word-boundary, digit keys mapped"
+Oracle passage,1172,72.099,69.4539,74.6587,1.31583,3.49829,2.4744,4.60751,0.536538,1.50231,9.09495e-13,McNemar exact,41,0,arc,7B,"normalised word-boundary, digit keys mapped"
+Pre-retrieval answer,1172,67.7474,65.1024,70.3925,1.3743,-0.853242,-2.30375,0.511945,0.718158,2.01084,0.281979,McNemar exact,30,40,arc,7B,"normalised word-boundary, digit keys mapped"
+Plain plurality vote,1172,68.6007,65.9556,71.2457,1.36148,0,-0.255973,0.255973,0.120444,0.337242,1,McNemar exact,1,1,arc,7B,"normalised word-boundary, digit keys mapped"
+"Released score, single best passage",1172,68.2594,65.6143,70.9044,1.36615,-0.341297,-1.19454,0.511945,0.450149,1.26042,0.571588,McNemar exact,12,16,arc,7B,"normalised word-boundary, digit keys mapped"
+Released rule,1172,74.6587,72.1843,77.2184,1.28445,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,"normalised word-boundary, digit keys mapped"
+Relevance only,1172,74.744,72.2696,77.3038,1.2818,0.0853242,-0.170648,0.426621,0.147612,0.413315,1,McNemar exact,2,1,arc,13B,"normalised word-boundary, digit keys mapped"
+Support only,1172,74.744,72.2696,77.3038,1.28409,0.0853242,-0.426621,0.682594,0.281118,0.78713,1,McNemar exact,6,5,arc,13B,"normalised word-boundary, digit keys mapped"
+Utility only,1172,74.5734,72.099,77.1331,1.28496,-0.0853242,-0.255973,0,0.086135,0.241178,1,McNemar exact,0,1,arc,13B,"normalised word-boundary, digit keys mapped"
+Sequence score only,1172,74.6587,72.1843,77.2184,1.28445,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,"normalised word-boundary, digit keys mapped"
+Drop relevance,1172,74.6587,72.1843,77.2184,1.28445,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,"normalised word-boundary, digit keys mapped"
+Drop support,1172,74.6587,72.1843,77.2184,1.28445,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,"normalised word-boundary, digit keys mapped"
+Drop utility,1172,74.744,72.2696,77.3038,1.28376,0.0853242,0,0.255973,0.086287,0.241604,1,McNemar exact,1,0,arc,13B,"normalised word-boundary, digit keys mapped"
+Critique signals only (drop sequence score),1172,74.6587,72.1843,77.2184,1.28445,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,"normalised word-boundary, digit keys mapped"
+Utility weight 0.5,1172,74.6587,72.1843,77.2184,1.28445,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,"normalised word-boundary, digit keys mapped"
+First passage,1172,74.2321,71.6724,76.7918,1.29247,-0.426621,-1.45051,0.511945,0.497626,1.39335,0.49956,McNemar exact,15,20,arc,13B,"normalised word-boundary, digit keys mapped"
+Random passage (expected),1172,74.1638,71.7914,76.6041,1.22625,-0.494881,-1.05802,0.0682594,0.285866,0.800424,0.085831,sign-flip z,48,65,arc,13B,"normalised word-boundary, digit keys mapped"
+Oracle passage,1172,78.7543,76.3652,81.1433,1.21169,4.09556,3.07167,5.20478,0.567949,1.59026,7.10543e-15,McNemar exact,48,0,arc,13B,"normalised word-boundary, digit keys mapped"
+Pre-retrieval answer,1172,75.3413,72.8669,77.8157,1.26932,0.682594,-0.682594,2.04778,0.704893,1.9737,0.396125,McNemar exact,38,30,arc,13B,"normalised word-boundary, digit keys mapped"
+Plain plurality vote,1172,74.6587,72.1843,77.2184,1.28445,0,0,0,0,0,1,McNemar exact,0,0,arc,13B,"normalised word-boundary, digit keys mapped"
+"Released score, single best passage",1172,74.4027,71.843,76.9625,1.29253,-0.255973,-1.27986,0.853242,0.548044,1.53452,0.755229,McNemar exact,19,22,arc,13B,"normalised word-boundary, digit keys mapped"

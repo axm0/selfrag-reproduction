@@ -1,0 +1,18 @@
+# Checkpoints: SHA-256 of the weight files as hashed on the rented GPU machines.
+#
+# 7B: Hugging Face model repository selfrag/selfrag_llama2_7b, snapshot 190261383b0779ff66d2f95a73c7ad267d94b820.
+# `sha256sum` output on the rented GPU machine of 2026-12-24 (outputs/logs/rented_gpu_setup.log) and again on the
+# machines of 2026-12-25; the copy on the 16 GB machine was made from a download cache with the same blob names.
+# That machine's own record (model.sha256) was not copied off it.
+5c726ea09de32bff5ad0053f98bfd68847e18830d54b4c3d08b67c270380bbd1  selfrag_llama2_7b/pytorch_model-00001-of-00002.bin
+0883291fa5ac8b05ff5afb22cf08921be94c34988424a5e9ae3931663ad8ed93  selfrag_llama2_7b/pytorch_model-00002-of-00002.bin
+# 13B: selfrag/selfrag_llama2_13b, snapshot 3d308b05d77bcff0e199b210bece367461173163. Hashed on each of the five
+# rented machines of 2026-12-25 (the run on the 11,313-row TriviaQA file and the two ASQA runs); the five lists are
+# identical. The 13B files of the earlier 13B runs (2026-12-24) were not hashed at the time; a 40-question check on
+# the machines of 2026-12-25 reproduced the earlier TriviaQA run bit for bit.
+ff5f048465e77c2bfe8c53b1d3c02881e137f63ec8d9860dc9c3bacc2900b9ce  selfrag_llama2_13b/pytorch_model-00001-of-00003.bin
+d5783d521e745d0e99c500b893652bb32f7ef9aed158036bc66d12e93667755e  selfrag_llama2_13b/pytorch_model-00002-of-00003.bin
+93b4e2d1e2df53c489c9e2d3973ce4ee4e08d2e82973ec7a8697f9f57b7e30db  selfrag_llama2_13b/pytorch_model-00003-of-00003.bin
+# All five values equal the SHA-256 that the Hugging Face file listing gives for these files (read 2026-12-25).
+# In both repositories every weight and tokenizer file was last changed by the commit "Checkpoint first release."
+# of 2023-10-18; later commits change README.md only.

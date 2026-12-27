@@ -1,0 +1,1259 @@
+{
+"repository": "RAGLAB/data",
+"source": "https://huggingface.co/api/datasets/RAGLAB/data?blobs=true",
+"fetched": "2026-12-25",
+"revision": "83ec19575bcf252a53a82f68eda4a8921924ca45",
+"created": "2024-08-19T23:40:54.000Z",
+"last_modified": "2024-08-20T15:00:43.000Z",
+"files_in_repository": 4612,
+"files": [
+{
+"path": "eval_datasets/2WikiMultiHopQA/dev.json",
+"size": 55934464,
+"blob_id": "d3e18b8faf7beaeb99aaf4ce3af1dbd847d4c526",
+"lfs_sha256": "48b9bdc69654dc580fda5f935a48b88cb89f11887587310af60d406c8d0111a6"
+},
+{
+"path": "eval_datasets/2WikiMultiHopQA/dev_first_500_samples.jsonl",
+"size": 2235583,
+"blob_id": "45a561900c3b8e270f704e2262677070845687eb",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/2WikiMultiHopQA/test.json",
+"size": 53146143,
+"blob_id": "7a22fa833a19c90bc7817b87c6e134ed5d5f73e0",
+"lfs_sha256": "4f60ba6a108d3409ee039e0be9af42a6a139174fdc86c7451caca402e953fe7a"
+},
+{
+"path": "eval_datasets/ASQA/asqa_eval_gtr_top100.json",
+"size": 84762794,
+"blob_id": "d28d32341647185d7916b7a6dff6f9240e00f61a",
+"lfs_sha256": "d72737ce7d46629d3504fc508f29ec0c270e0ddd5cff3fad69625d2c0e4be35b"
+},
+{
+"path": "eval_datasets/ASQA/asqa_eval_gtr_top100_first_500_samples.jsonl",
+"size": 39378330,
+"blob_id": "3908e6a4bf6aac8619e2d0913c469aff4f6da0ec",
+"lfs_sha256": "d686350b9530073fdea1a39516272c09f3e8c47c88c289ac26fbcd65c2ce36e2"
+},
+{
+"path": "eval_datasets/Arc_Challenge/arc_challenge_processed.jsonl",
+"size": 17117423,
+"blob_id": "981b16ec46691a3e12f293737a3610f54f3ad937",
+"lfs_sha256": "6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a"
+},
+{
+"path": "eval_datasets/Arc_Challenge/arc_challenge_processed_first_500_samples.jsonl",
+"size": 7312754,
+"blob_id": "cb57166cc16a660566d85e6cc9fae981729b249d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/Factscore/factscore_unlabeled_alpaca_13b_retrieval.jsonl",
+"size": 9027459,
+"blob_id": "bd45ec504bee4e34b3d6e7e5fa52064774d9adbc",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/Factscore/factscore_unlabeled_alpaca_13b_retrieval_without_idx62.jsonl",
+"size": 9009135,
+"blob_id": "a41b334755c327482728e1fcc7272965a1a192f8",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/HotPotQA/hotpot_dev_distractor_v1.json",
+"size": 46320117,
+"blob_id": "cd238aea5e179dc4999b2baa222d855cfa90de6f",
+"lfs_sha256": "4e9ecb5c8d3b719f624d66b60f8d56bf227f03914f5f0753d6fa1b359d7104ea"
+},
+{
+"path": "eval_datasets/HotPotQA/hotpot_dev_fullwiki_v1.json",
+"size": 47454698,
+"blob_id": "38ec076bf1c2e1723f52a79bd22afa367c4f434a",
+"lfs_sha256": "2f1f3e594a3066a3084cc57950ca2713c24712adaad03af6ccce18d1846d5618"
+},
+{
+"path": "eval_datasets/HotPotQA/hotpot_dev_fullwiki_v1_first_500_samples.jsonl",
+"size": 3259561,
+"blob_id": "c6fd7fb40a7acb27b0b5c25e0e5fa6a1ae374066",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/README.txt",
+"size": 1486,
+"blob_id": "3494e2df0b418d3cca1a2f9aab666cbb8ae75a72",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/auxiliary_train/arc_easy.csv",
+"size": 472738,
+"blob_id": "85a5e8bd973d1e1bec3430b995fb2008944f03cd",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/auxiliary_train/arc_hard.csv",
+"size": 278099,
+"blob_id": "84b3c686a26ba28903fdd45ff6a3fcc91157a87f",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/auxiliary_train/aux_law_90s.csv",
+"size": 1349326,
+"blob_id": "28905b28214034b56effcab96bbf990f2777064e",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/auxiliary_train/mc_test.csv",
+"size": 1798082,
+"blob_id": "42c35fff675346c149f02fe4d7616f4e7df84579",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/auxiliary_train/obqa.csv",
+"size": 626303,
+"blob_id": "112a7133fc5ac8328bc2032637c498498405ecbb",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/auxiliary_train/race.csv",
+"size": 154030184,
+"blob_id": "25ce94850fe77eba9959a6b40479005cee251933",
+"lfs_sha256": "73949c9a14c2a02049f1ab8b238639f569ffdff91ecc2038aa39746a5fcc47c3"
+},
+{
+"path": "eval_datasets/MMLU/data/auxiliary_train/science_elementary.csv",
+"size": 137117,
+"blob_id": "e5fd0ce3a79881ff2da4512fe48ec991ae62a877",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/auxiliary_train/science_middle.csv",
+"size": 152243,
+"blob_id": "cb3f23ebe187c718ae5420f9c631441c6acd899b",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/abstract_algebra_dev.csv",
+"size": 719,
+"blob_id": "f531d7fd110817dcd34f2f5ee194c891b1bab1bd",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/anatomy_dev.csv",
+"size": 830,
+"blob_id": "d11930515c2a1d1b521d19f853ef3f13bef720ba",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/astronomy_dev.csv",
+"size": 1943,
+"blob_id": "178226f21a061d2b5466f44ea7124d6df2ac4fa5",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/business_ethics_dev.csv",
+"size": 2095,
+"blob_id": "6611405296cd052e185d209169e746f17a7a1d10",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/clinical_knowledge_dev.csv",
+"size": 1078,
+"blob_id": "50cfa71e6848047aa054179f19002ded5d4c5961",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/college_biology_dev.csv",
+"size": 1403,
+"blob_id": "45904f1ec4a17f7e9722e0e5f31883ba37d62a21",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/college_chemistry_dev.csv",
+"size": 1200,
+"blob_id": "7b3b3733c656e4588ed0eb084c21ce251be3c53d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/college_computer_science_dev.csv",
+"size": 2638,
+"blob_id": "1444269dae1e8771c4d6e8326c2867e4918884ea",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/college_mathematics_dev.csv",
+"size": 1366,
+"blob_id": "c6d79fb1270a3bae2a2b70342c5c6be1efc77d8d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/college_medicine_dev.csv",
+"size": 1545,
+"blob_id": "d1ef6d6e0e73631a75bcb3de829b0ef7990ecf01",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/college_physics_dev.csv",
+"size": 1279,
+"blob_id": "e11b26d1b41d4bbbb4fabd9cf53d127365651edd",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/computer_security_dev.csv",
+"size": 974,
+"blob_id": "728ce71e1f51d16f573f75e5e5e038466a446f9b",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/conceptual_physics_dev.csv",
+"size": 799,
+"blob_id": "445ed96b8599b868b7c568b7da4654b0f20a642d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/econometrics_dev.csv",
+"size": 1521,
+"blob_id": "3313762594f92e95e97da928e402e0931c069e0d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/electrical_engineering_dev.csv",
+"size": 851,
+"blob_id": "c57fed3480fa44f1c09adea77d64c38ff47dc29a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/elementary_mathematics_dev.csv",
+"size": 1315,
+"blob_id": "c9770b274f63af4e9964710072cbb4e2eeb26db7",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/formal_logic_dev.csv",
+"size": 1628,
+"blob_id": "9ad1cd1c7fa29b968de4e436746190f4dd9c2f45",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/global_facts_dev.csv",
+"size": 1111,
+"blob_id": "10fe9039916e90967629d4fb9736734abaab34f4",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_biology_dev.csv",
+"size": 1538,
+"blob_id": "601182b6440d18a84ab74fde2925cce0ec6a75ea",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_chemistry_dev.csv",
+"size": 1091,
+"blob_id": "4554e57b02188a2bf45164f0ce7789612453c5ee",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_computer_science_dev.csv",
+"size": 2809,
+"blob_id": "e1c280e02e8f1eaf7a6639e6580920ca7620056e",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_european_history_dev.csv",
+"size": 11445,
+"blob_id": "ffff7095df96e2d754048f6062625b7140abe0db",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_geography_dev.csv",
+"size": 1268,
+"blob_id": "9b0bf3bc50b2fa6b35a5a3d56d05339e02f66006",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_government_and_politics_dev.csv",
+"size": 1648,
+"blob_id": "9fd5c5ddbb93be500d267c36d72b8768a9ef847a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_macroeconomics_dev.csv",
+"size": 1191,
+"blob_id": "00c4b2e780fadc205cba796af12fd386c37dba9a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_mathematics_dev.csv",
+"size": 1168,
+"blob_id": "7e787054c2e269ddd5ef81157ebca8586e0ca4ef",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_microeconomics_dev.csv",
+"size": 1167,
+"blob_id": "7354420cf1cb49186a2ded523ce7facb37a56b7b",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_physics_dev.csv",
+"size": 1367,
+"blob_id": "c9e475bea6ccb57f5b1bee59e36605539faf7dbb",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_psychology_dev.csv",
+"size": 1785,
+"blob_id": "31c32327ffe373ec21721b590d174eb5862b9527",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_statistics_dev.csv",
+"size": 2422,
+"blob_id": "1fdfbccfc613ea1408f5195eba7fd694f1d9b3d4",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_us_history_dev.csv",
+"size": 8758,
+"blob_id": "14c515c0beae98aa693bf0c39022aae1fd367b26",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/high_school_world_history_dev.csv",
+"size": 4771,
+"blob_id": "615765ba5401c3f40a6ddbc4742e641e117bac75",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/human_aging_dev.csv",
+"size": 880,
+"blob_id": "548a9dbfb44fc5f92847ed6001714fb1cdad4787",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/human_sexuality_dev.csv",
+"size": 942,
+"blob_id": "dea0dd8999193a4c6f28c9e22038cb7be142a003",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/international_law_dev.csv",
+"size": 2293,
+"blob_id": "af1d6b5782658223ac3e811f731266cf96fcbcb7",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/jurisprudence_dev.csv",
+"size": 1172,
+"blob_id": "d032d3ad518262d35f5385e863cb107525747d50",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/logical_fallacies_dev.csv",
+"size": 1444,
+"blob_id": "b3636ba1a52b2cd483de85835e9167e656341136",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/machine_learning_dev.csv",
+"size": 2197,
+"blob_id": "0a0c5593e7871c40e6d80cc37e1638ff30ac6aeb",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/management_dev.csv",
+"size": 761,
+"blob_id": "ffe8a084be1b658d59995b6f87af58ace97a5916",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/marketing_dev.csv",
+"size": 1354,
+"blob_id": "38f28b385540a4d1c30914c3bd18f78328e1728f",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/medical_genetics_dev.csv",
+"size": 952,
+"blob_id": "c6726084d26cae4ae1d04ff80eb162507d92a659",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/miscellaneous_dev.csv",
+"size": 562,
+"blob_id": "7013b92177ef42151aeb6c7e88f6a603014810e8",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/moral_disputes_dev.csv",
+"size": 1635,
+"blob_id": "2a9bcf2cb4cafbe916865e4aba3b0828cdbdcc1f",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/moral_scenarios_dev.csv",
+"size": 1974,
+"blob_id": "b8b9f42ab922a3968bb7d2715376a7cce6dcb625",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/nutrition_dev.csv",
+"size": 1971,
+"blob_id": "6552518e577aa951a756fbf8d13c065fa2694e46",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/philosophy_dev.csv",
+"size": 859,
+"blob_id": "a0c5ca48ea97687b6e56b642b43edc23bd3426af",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/prehistory_dev.csv",
+"size": 1758,
+"blob_id": "fffb49ac31d62b28be7f31c4284d5170f7d28583",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/professional_accounting_dev.csv",
+"size": 2041,
+"blob_id": "6317b3a59ea2369418e781f17c0f0699c6285e75",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/professional_law_dev.csv",
+"size": 6503,
+"blob_id": "0ee107807e5b6fe71568f1f92a38f49431c624ec",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/professional_medicine_dev.csv",
+"size": 3678,
+"blob_id": "5de2fd454536abeeeb71587a83598e68f478419f",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/professional_psychology_dev.csv",
+"size": 2148,
+"blob_id": "c91d883dc7b699c5ac91d123a21ac01f539b5b16",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/public_relations_dev.csv",
+"size": 1363,
+"blob_id": "989348b0422cc019c2c423eef90543f5bfcc5125",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/security_studies_dev.csv",
+"size": 5231,
+"blob_id": "3382f77ded50365cb1c03b54d442c2d5c768e030",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/sociology_dev.csv",
+"size": 1484,
+"blob_id": "b1dcd8495350f9db66741942e648647315e485b7",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/us_foreign_policy_dev.csv",
+"size": 1480,
+"blob_id": "d33dc393e287924aff2137fe1562deab8ff9abc5",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/virology_dev.csv",
+"size": 962,
+"blob_id": "ca554f31b1a0900237a81d60a33b3a8831469733",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/dev/world_religions_dev.csv",
+"size": 540,
+"blob_id": "c517402e1a1f877754e1fa6fd0dcd865a6f50f77",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/possibly_contaminated_urls.txt",
+"size": 8831,
+"blob_id": "855d63849609f1f17d15cf9d2d705a97bbcec140",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/abstract_algebra_test.csv",
+"size": 17358,
+"blob_id": "2698dbe2bf963142b9ef5cdcced92906541a48ca",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/anatomy_test.csv",
+"size": 29844,
+"blob_id": "abf5d6d297cebe9c29a51141deaf57e1889d6a01",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/astronomy_test.csv",
+"size": 42999,
+"blob_id": "23dd92361b2e26a8e10bccd93bc15227a546e900",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/business_ethics_test.csv",
+"size": 31394,
+"blob_id": "138903eab98787e3b59515d294e5852d8b28aa38",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/clinical_knowledge_test.csv",
+"size": 56562,
+"blob_id": "7bc6b74522a93e06f6359c6709457b0d1cebd8b7",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/college_biology_test.csv",
+"size": 45351,
+"blob_id": "76326874de4de1eadbef5fd5b3bc41dae9dd54d9",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/college_chemistry_test.csv",
+"size": 22314,
+"blob_id": "526293dae4499e531c4c73dd83d52ed60e610a9a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/college_computer_science_test.csv",
+"size": 40401,
+"blob_id": "93e5af9919ad4c52216bac7d1b8506c322090dbb",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/college_mathematics_test.csv",
+"size": 22429,
+"blob_id": "1363a96be92cd98d39a0d68dc5b938c726f1d890",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/college_medicine_test.csv",
+"size": 78334,
+"blob_id": "1ae6c8a064b971c4f170367b884d533704495c6c",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/college_physics_test.csv",
+"size": 27811,
+"blob_id": "fe91ee321d0f014819e90352bbe96d95eec2e4e3",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/computer_security_test.csv",
+"size": 24840,
+"blob_id": "9deb23981994c611ef730e14c66cabb4d84462cb",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/conceptual_physics_test.csv",
+"size": 34992,
+"blob_id": "d966e7209efd9694e8c5e96d369e210aa5aaadd7",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/econometrics_test.csv",
+"size": 44039,
+"blob_id": "d5c9db58dd383ec5d59e8c15ded1a8ad96f83d14",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/electrical_engineering_test.csv",
+"size": 21595,
+"blob_id": "1b704bf5963b562233d5561e36f5bfa3d36e47a2",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/elementary_mathematics_test.csv",
+"size": 61602,
+"blob_id": "aac67872b65c95848063e4a43e82ff7e7ab7b1d5",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/formal_logic_test.csv",
+"size": 46929,
+"blob_id": "56c29f9fdfdd345049cfe9a7c64141c5a11a542f",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/global_facts_test.csv",
+"size": 16191,
+"blob_id": "578ad241bb80bbde3b30e79bcd58080ff32a644a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_biology_test.csv",
+"size": 102424,
+"blob_id": "a2868ef0056d33b4c479f6595128da7e0514063e",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_chemistry_test.csv",
+"size": 53918,
+"blob_id": "8e4642b29a4aefdf3bb34cb382c431acf84abbb2",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_computer_science_test.csv",
+"size": 42281,
+"blob_id": "fbebcfa65a402be75209bbc02bb7486d8e2f3b4b",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_european_history_test.csv",
+"size": 266888,
+"blob_id": "adc64fa18afb998ce83e0a73f89a6563db9fa270",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_geography_test.csv",
+"size": 37386,
+"blob_id": "f38067fa7b282d5620d56b8b01d895daeb9c9045",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_government_and_politics_test.csv",
+"size": 61553,
+"blob_id": "6444a35b10dbed7b58e818ff9744536fd152417d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_macroeconomics_test.csv",
+"size": 108402,
+"blob_id": "d979353d4dc1219dd59e3987c555b639dcaec92d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_mathematics_test.csv",
+"size": 48584,
+"blob_id": "0787315f71c566a55db8936f6af276028c8ebd9b",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_microeconomics_test.csv",
+"size": 70131,
+"blob_id": "367d8dd7f80b0bd459bfcbabd7f7dd435b7d9355",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_physics_test.csv",
+"size": 56252,
+"blob_id": "320f7aebf9c68ff68afdcbd567f3924118e796ee",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_psychology_test.csv",
+"size": 146542,
+"blob_id": "99270d59226ff88afc2d7624758efa657259e8a4",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_statistics_test.csv",
+"size": 105978,
+"blob_id": "60c788232add93761c19767e9fb2a3970190da3c",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_us_history_test.csv",
+"size": 292834,
+"blob_id": "f9950f8b58f719ca78f33e7a88037ae1004521af",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/high_school_world_history_test.csv",
+"size": 373770,
+"blob_id": "820494a1149a7ba6991cbf46e5a65d1f98d15e02",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/human_aging_test.csv",
+"size": 40617,
+"blob_id": "436168b525fed3822444d0f5f425f216d32d1f6a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/human_sexuality_test.csv",
+"size": 29052,
+"blob_id": "481f2c1ceac13b35110e7965a60890442c3ce681",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/international_law_test.csv",
+"size": 50691,
+"blob_id": "7da5e47f7ce878445ad909a5c88317470b0fe4cf",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/jurisprudence_test.csv",
+"size": 31375,
+"blob_id": "74c18b7b418fef0423214972a6ac36a3e7558296",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/logical_fallacies_test.csv",
+"size": 46290,
+"blob_id": "ecbdc284e6ab90987a0e3615e90d4dfb4b6ebd43",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/machine_learning_test.csv",
+"size": 31698,
+"blob_id": "f6637a7f73d62fbf429ecdb65d8e77f80b1cc44d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/management_test.csv",
+"size": 17457,
+"blob_id": "486ccbf7b799f3aba059c9c046d58dfec9e2843d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/marketing_test.csv",
+"size": 57435,
+"blob_id": "a227c031fa2ae668a4017cdc9c9fe9142c5fc6de",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/medical_genetics_test.csv",
+"size": 18520,
+"blob_id": "884ab512690d3cb78129140ceab51571c6c0be11",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/miscellaneous_test.csv",
+"size": 129221,
+"blob_id": "25d763aefc777931a23c5b7e1b82cd80cb021881",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/moral_disputes_test.csv",
+"size": 99902,
+"blob_id": "38ada4549fcba6e990f1c7b0cdada500fcfe8dcb",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/moral_scenarios_test.csv",
+"size": 361484,
+"blob_id": "47d22c816176c461ba4ed5e40695622436e7ff83",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/nutrition_test.csv",
+"size": 85926,
+"blob_id": "b78a6578e45e0e5f3e00bd08f9306a6d95105eb5",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/philosophy_test.csv",
+"size": 72820,
+"blob_id": "2ac2437311819b4b33de8c235e236cef48180fac",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/prehistory_test.csv",
+"size": 82193,
+"blob_id": "94720ae3614aaa935356d8822bab8abe3c98692b",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/professional_accounting_test.csv",
+"size": 118484,
+"blob_id": "8e3b3e37f186ad3f8342d6ab533a6ddc19fd479c",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/professional_law_test.csv",
+"size": 1867637,
+"blob_id": "f51a517ad1f255a59893cc856bdc7e23f0b2e2e8",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/professional_medicine_test.csv",
+"size": 211585,
+"blob_id": "25f5a5bcfe151c13eefa07d5861fc2a0d6692a9a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/professional_psychology_test.csv",
+"size": 212333,
+"blob_id": "26602270ebe74ab28e2ac5d4b63de8003cc7fef9",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/public_relations_test.csv",
+"size": 26236,
+"blob_id": "ad58e636225085bec7764c04434c30e595cf6069",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/security_studies_test.csv",
+"size": 199745,
+"blob_id": "2bb6dc004b5cdd7860ac182597aceb72916b4950",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/sociology_test.csv",
+"size": 61540,
+"blob_id": "692712d615487f35e68669b8f1db1c8388a24956",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/us_foreign_policy_test.csv",
+"size": 26047,
+"blob_id": "d575b1e0ea2dbf92ecb24e82d152c1ff09c29864",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/virology_test.csv",
+"size": 34689,
+"blob_id": "426fdc7af98bfbf26f652bc7a46ab0b931bfb3e8",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/test/world_religions_test.csv",
+"size": 21156,
+"blob_id": "07850529641d15bb8f3ffe24f0b8c49fcdab88d6",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/abstract_algebra_val.csv",
+"size": 1791,
+"blob_id": "dd3873cd177d1995e9d0271816124d9913d88573",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/anatomy_val.csv",
+"size": 2784,
+"blob_id": "e7fccbb6b4d64818c19dd386382ca6b37adb5379",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/astronomy_val.csv",
+"size": 4615,
+"blob_id": "45d6bded88b1915963fba5d652c08d11a241c6ed",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/business_ethics_val.csv",
+"size": 2815,
+"blob_id": "d30f5b3a25dee651a25bfe64176594caad342ea6",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/clinical_knowledge_val.csv",
+"size": 5980,
+"blob_id": "aacdc4adc44871796a94b40eda7812cabf0d8a53",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/college_biology_val.csv",
+"size": 4417,
+"blob_id": "d1a7d716f3eb9d6a7db20b18e47e7126a5b4e036",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/college_chemistry_val.csv",
+"size": 2140,
+"blob_id": "b00f9ede53d4bdda40646ea1471902d4bf9fea94",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/college_computer_science_val.csv",
+"size": 4410,
+"blob_id": "6db233b4c80c9b188c5296fbc478bb616cd01f6c",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/college_mathematics_val.csv",
+"size": 2405,
+"blob_id": "25cdc2bd77fd56a53bf2a15dbd54e506c6d129f2",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/college_medicine_val.csv",
+"size": 7375,
+"blob_id": "4ca332d1f5f0b95441c818495877d62b2478a3b5",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/college_physics_val.csv",
+"size": 3231,
+"blob_id": "922b838c71c89a8146daad5a385ac45318dee476",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/computer_security_val.csv",
+"size": 4310,
+"blob_id": "306069f574e8176baeefcc6bbc5290763f6873b7",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/conceptual_physics_val.csv",
+"size": 3826,
+"blob_id": "92a26fbf1fc94db0bfcd42ebb6e33bafd859238b",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/econometrics_val.csv",
+"size": 4693,
+"blob_id": "bcccedce569b2ac17c0e47cf75b05e4aa85331f0",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/electrical_engineering_val.csv",
+"size": 2511,
+"blob_id": "ce54d0b25b3399eeb1a427ba6c8e0b520a8c594c",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/elementary_mathematics_val.csv",
+"size": 8034,
+"blob_id": "689996aa73339b6b704499a39ac053607ebb3171",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/formal_logic_val.csv",
+"size": 5930,
+"blob_id": "95e7a92a0656bd457234dd24118432f3130dcc36",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/global_facts_val.csv",
+"size": 1619,
+"blob_id": "0c88e71b94facaf0d5140d090aa1b5b660626875",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_biology_val.csv",
+"size": 10284,
+"blob_id": "f593533a3ee71b08b816537fb12388bf52c35168",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_chemistry_val.csv",
+"size": 6580,
+"blob_id": "9f57ddd5ac3694f6d3f3903af66a7b029c6f4fd0",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_computer_science_val.csv",
+"size": 3148,
+"blob_id": "d9d4d28dc4ea070e0bcff38bc8d9701d52997edc",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_european_history_val.csv",
+"size": 29242,
+"blob_id": "4ab97e8d9155914d9bb55c75d6ba8dd7d94934f2",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_geography_val.csv",
+"size": 3778,
+"blob_id": "a70bdf2f5f7177c846643b37ea9a206cbb4a771b",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_government_and_politics_val.csv",
+"size": 6554,
+"blob_id": "0000547b21856ce0172ebcc1ec3f54657f963154",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_macroeconomics_val.csv",
+"size": 11941,
+"blob_id": "7f8446e6545bb16941c3d93a3abc798e16053494",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_mathematics_val.csv",
+"size": 5084,
+"blob_id": "3968d0a4f0e60ad4d8f89eae7e9a5018fd189708",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_microeconomics_val.csv",
+"size": 6929,
+"blob_id": "232a14534528a2067fbbcadbba7cdf38ff57cd4b",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_physics_val.csv",
+"size": 6370,
+"blob_id": "78eb52ebc22fdb87fcb337b69d41c0baf597c3bd",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_psychology_val.csv",
+"size": 15845,
+"blob_id": "ccc58ea7074cece9f3eb7bb03c06db4a381636e0",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_statistics_val.csv",
+"size": 9482,
+"blob_id": "d0e27c1d4cffd86b9b8ca72894c024e277eb20be",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_us_history_val.csv",
+"size": 31271,
+"blob_id": "49e3a5feaafc31e779a007e9467c3f2adcd5788b",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/high_school_world_history_val.csv",
+"size": 44987,
+"blob_id": "3d628bbed17db136eb8c309eaab271b96ba82c0d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/human_aging_val.csv",
+"size": 4132,
+"blob_id": "80d4f0038456528100f0a374ae21799cc5d8f020",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/human_sexuality_val.csv",
+"size": 2129,
+"blob_id": "37db479995328cf5170762e1f94fd4b968f1c569",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/international_law_val.csv",
+"size": 6160,
+"blob_id": "940344b5d3baa3025c465234c4c389b9606fca35",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/jurisprudence_val.csv",
+"size": 3450,
+"blob_id": "53fa4ae3e2fbfa4709625d1b69dc0b27bb3a4d3a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/logical_fallacies_val.csv",
+"size": 4667,
+"blob_id": "b73335a8efd45011539e25c5a1e528de9e692f30",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/machine_learning_val.csv",
+"size": 2983,
+"blob_id": "4c3d152d1728aeeda7fff7c8b6036fdd363dcd18",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/management_val.csv",
+"size": 1543,
+"blob_id": "093606926d07817e642597bfd07bbde9c3d7d95e",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/marketing_val.csv",
+"size": 6795,
+"blob_id": "868c9e2df0578149fcb41c7e96030740591939fb",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/medical_genetics_val.csv",
+"size": 2722,
+"blob_id": "d7ee21805cfa7dc4eff1100d10e00f39d301b243",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/miscellaneous_val.csv",
+"size": 12300,
+"blob_id": "514792fa6c93b9833a9622e5cd4ab66978303d2a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/moral_disputes_val.csv",
+"size": 11552,
+"blob_id": "2d958ac839a8c0a27b0ef2d4307ecc9870ba8214",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/moral_scenarios_val.csv",
+"size": 40926,
+"blob_id": "cfbf9812359e87cde22f9adf1814b3007927bf5a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/nutrition_val.csv",
+"size": 7712,
+"blob_id": "888f42735e06a09a4a4ea1a420e699bc831261f6",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/philosophy_val.csv",
+"size": 8388,
+"blob_id": "3ce3ca8ac57714b8cd26a2cd5e15183d0c759c3f",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/prehistory_val.csv",
+"size": 9474,
+"blob_id": "e04223628364a9681bc36dcbfba35b4ec801a806",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/professional_accounting_val.csv",
+"size": 13685,
+"blob_id": "9ccf11c8ddec996de970d230a905853118399a5d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/professional_law_val.csv",
+"size": 200624,
+"blob_id": "6042f903b63c6ee0e1963b62c613269ff1aa8f88",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/professional_medicine_val.csv",
+"size": 23126,
+"blob_id": "8dc8d3c2395e1ee7ed4cafbfd4647e048e108daa",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/professional_psychology_val.csv",
+"size": 27484,
+"blob_id": "ab6234492c19f59f13bddbc237afbced6e0e5dec",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/public_relations_val.csv",
+"size": 4270,
+"blob_id": "ded1c97b4fe6a0f980c1ef0c93200114ddcd6dd3",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/security_studies_val.csv",
+"size": 22080,
+"blob_id": "aae17e030bf951b567bd67a8428799cda422a32a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/sociology_val.csv",
+"size": 6664,
+"blob_id": "5468077471f98bb8fe87c3299d1838d6cbcb3317",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/us_foreign_policy_val.csv",
+"size": 2997,
+"blob_id": "208098928d39a609a7a67ea43d85625dbcd0a2aa",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/virology_val.csv",
+"size": 5019,
+"blob_id": "bdb5ff43a63afe32e97d0359cf797acb37d4490c",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/data/val/world_religions_val.csv",
+"size": 2308,
+"blob_id": "c47558fb1e7d07bf0ceb94c4c8b6fdd86efefd76",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/mmlu_all_test_data.jsonl",
+"size": 7722737,
+"blob_id": "8340884782eb1aecdcc4c5ba42bb5918d89be69f",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/MMLU/mmlu_all_test_data_random_500_samples.jsonl",
+"size": 277380,
+"blob_id": "2c7e57c2f09682ec700463b00bdffb0104bc6247",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/PopQA/popqa_longtail_w_gs.jsonl",
+"size": 20332067,
+"blob_id": "70bec48b3d66ff98d8c3ab99715cb463f4f1ad0b",
+"lfs_sha256": "3b9ae00ff8ad42995bf5b0f7c5b920e369c8be2c2f2772d3a8cf728d4795efc3"
+},
+{
+"path": "eval_datasets/PopQA/popqa_longtail_w_gs_first_500_samples.jsonl",
+"size": 7453209,
+"blob_id": "b365cf823b37e3ceaa6093bb49ffbe688c4938dd",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/PubHealth/health_claims_processed.jsonl",
+"size": 14559643,
+"blob_id": "a8cae7977145ada5bacc75aa30520357094150f6",
+"lfs_sha256": "64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0"
+},
+{
+"path": "eval_datasets/PubHealth/health_claims_processed_first_500_samples.jsonl",
+"size": 7408065,
+"blob_id": "7b825fd9bd583797f5d8b0ab64b0852861957cba",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/StrategyQA/strategyqa_test.json",
+"size": 64207,
+"blob_id": "fc7f2ae8c9a301628591d600b7ede61c9c462e7c",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/StrategyQA/strategyqa_train.json",
+"size": 4281955,
+"blob_id": "49c0e4ab0be46f2218c9b05747110367e8e45044",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/StrategyQA/strategyqa_train_filtered.json",
+"size": 681610,
+"blob_id": "cae94cc3aa5c6c5a44590df4e4187f3d99d48943",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/StrategyQA/strategyqa_train_first_500_samples.jsonl",
+"size": 406714,
+"blob_id": "aa68bec8fef0dbcee9050fb651323cdeffd1db7a",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/StrategyQA/strategyqa_train_paragraphs.json",
+"size": 7748648,
+"blob_id": "f6993c8530af30d92da218b8369f762769e0c7e5",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/TriviaQA/triviaqa_test_w_gs.jsonl",
+"size": 139263292,
+"blob_id": "b9d7641431db81e26886895e6b8db6922b56427f",
+"lfs_sha256": "00c5c91013f8897915e1ee674081e218d9a2664d818c9a9dd984ce71bd4a7800"
+},
+{
+"path": "eval_datasets/TriviaQA/triviaqa_test_w_gs_first_500_samples.jsonl",
+"size": 9321059,
+"blob_id": "02b29b8e56479e08091ea83547010b45c16f6b9d",
+"lfs_sha256": null
+},
+{
+"path": "eval_datasets/feverous/feverous_dev_challenges.json",
+"size": 27381159,
+"blob_id": "b3deaed7db6a07380b3e10511585852e56f247d8",
+"lfs_sha256": "6bb7a7108a6611579c32a8beb1f0e6acc10eb3d6760189d7130910268558e569"
+},
+{
+"path": "eval_datasets/feverous/feverous_dev_challenges.jsonl",
+"size": 18058140,
+"blob_id": "126a52e3305e08d58de4d1beb2267b0d6369be91",
+"lfs_sha256": "3779a8cff27e54bfbc61aa55219231a6666a4b8d79ebb7c7a5a28d82bad89f8e"
+}
+]
+}

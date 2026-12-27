@@ -1,0 +1,53 @@
+Text of the evaluation files inside the released model outputs (analysis/content_counts.py)
+
+Rules: question = the whole question or claim, 20 or more characters, verbatim in the text; span = 60 or more consecutive characters of the passage the answer was written from.
+
+Baseline answers (released text only): 25588 of 759319 repeat their question; by evaluation file: arc_challenge_processed.jsonl 1363, health_claims_processed.jsonl 1115, popqa_longtail_w_gs.jsonl 1959, triviaqa_test.jsonl 15261, triviaqa_test_w_gs.jsonl 5890
+Self-RAG, the ten runs of Table 2: 733 of 466458 texts repeat their question; 6776 of 422090 passage answers hold a span of their passage (3851 from passages with a retriever identifier, 2925 from passages without)
+Self-RAG, all 44 short-form run files: 861 of 693619 texts repeat their question
+
+Self-RAG run file                                                                  texts  question   passage   span id span none
+pc_run/out/arc_c.json                                                               7032         0      5860         0         0
+pc_run/out/popqa_adaptive.json                                                     15389         1     13990       144       179
+pc_run/out/pubhealth.json                                                           5922         0      4935         0         0
+pc_run/out2/arc_c.json                                                              7032         0      5860         0         0
+pc_run/out2/popqa_adaptive.json                                                    15389         1     13990       144       179
+pc_run/out2/popqa_noret.json                                                        1399         1         0         0         0
+pc_run/out2/pubhealth.json                                                          5922         0      4935         0         0
+pod_run/extra_controls/run1_tqa_7b_noret/triviaqa_full_7b_noret.json               11313        62         0         0         0
+pod_run/extra_controls/run2_popqa_13b_noret/popqa_13b_noret.json                    1399         1         0         0         0
+pod_run/extra_controls/run3_tqa_13b_noret/triviaqa_full_13b_noret.json             11313        42         0         0         0
+pod_run/extra_controls/run4_arc_13b_noret/arc_13b_noret.json                        1172         0         0         0         0
+pod_run/extra_controls/run5c_pubhealth_13b_ws2_envyml/pubhealth_13b_1gpu_envyml.json      5922         0      4935         0         0
+pod_run/extra_controls/run5c_pubhealth_13b_ws2_envyml/pubhealth_13b_ws2_envyml.json      5922         0      4935         0         0
+pod_run/extra_controls/run6_pubhealth_13b_defaultmem/pubhealth_13b_defaultmem.json      5922         0      4935         0         0
+pod_run/out/arc_c_13b.json                                                          7032         0      5860         0         0
+pod_run/out/arc_c_noret.json                                                        1172         0         0         0         0
+pod_run/out/popqa_13b.json                                                         15389         1     13990       150       175
+pod_run/out/pubhealth_13b.json                                                      5922         0      4935         0         0
+pod_run/out/pubhealth_noret.json                                                     987         0         0         0         0
+pod_run/out/smoke_popqa40.json                                                       440         0       400        11         5
+pod_run/out/triviaqa_13b.json.gz                                                   80443       275     73130       642      1521
+pod_run/out/triviaqa_adaptive.json.gz                                              80443        89     73130       495      1050
+pod_run/out/triviaqa_full_13b.json.gz                                             124443       247    113130      1269         0
+pod_run/out/triviaqa_full_adaptive.json.gz                                        124443       120    113130      1151         0
+pod_run/pod13b_records/smoke/smoke13b_wgs40.json                                     440         7       400         2        14
+pod_run/replication/arm1/out/popqa_longtail_7b.json                                15389         1     13990       215         0
+pod_run/replication/arm2/out/popqa_wgs_7b_new.json                                 15389         2     13990       152       189
+pod_run/replication/arm2/out/popqa_wgs_7b_new_paraspace.json                       15389         2     13990       145       183
+pod_run/replication/arm2/out/popqa_wgs_7b_new_rep2.json                            15389         2     13990       152       190
+pod_run/replication/arm2/out/pubhealth_7b_new.json                                  5922         0      4935         0         0
+pod_run/replication/arm2/out/pubhealth_7b_new_rep2.json                             5922         0      4935         0         0
+pod_run/replication/arm2/out/smoke_popqa40_new.json                                  440         0       400        13         4
+pod_run/replication/arm2/out/smoke_popqa40_new_ids.json                              440         0       400        13         4
+pod_run/replication/arm3/out/popqa_wgs_llama3.json                                 10239         0      8840       216       182
+pod_run/replication/arm3/out/popqa_wgs_llama3_always.json                          13990         0     13990       300       277
+pod_run/replication/arm3/out/pubhealth_llama3.json                                  1987         6      1000         0         0
+pod_run/replication/arm3/out/pubhealth_llama3_always.json                           4935         0      4935         0         0
+pod_run/replication/control_pinned/out/popqa_wgs_7b_pinned.json                    15389         1     13990       143       181
+pod_run/replication/control_pinned/out/pubhealth_7b_pinned.json                     5922         0      4935         0         0
+pod_run/replication13b/arm2/out/pubhealth_13b_new.json                              5922         0      4935         0         0
+pod_run/replication13b/control_pinned_a100/out/pubhealth_13b_pinned.json            5922         0      4935         0         0
+pod_run/replication13b/control_pinned_h100/out/pubhealth_13b_pinned.json            5922         0      4935         0         0
+pod_run/replication13b/control_pinned_l40s/out/pubhealth_13b_pinned.json            5922         0      4935         0         0
+pod_run/replication13b/noret/out/pubhealth_13b_noret.json                            987         0         0         0         0

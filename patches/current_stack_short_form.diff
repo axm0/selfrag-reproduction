@@ -1,0 +1,102 @@
+--- a/retrieval_lm/run_short_form_logged.py
++++ b/retrieval_lm/run_short_form_logged_new.py
+@@ -48,6 +48,25 @@
+     return answer
+ 
+ 
++# --- changes needed to run on the current stack (vLLM 0.35.0); nothing else differs from run_short_form_logged.py ---
++def _lp(x):
++    # vLLM 0.35.0 returns Logprob objects (the float is in .logprob) where 0.2.6 returned floats
++    return x.logprob if hasattr(x, "logprob") else x
++
++
++# NEW_LOGPROBS_MODE=full : the released request, logprobs=32016 / 5000 per generated token (about 15 s per question
++#                          on vLLM 0.35.0, which decodes every returned token to a string)
++# NEW_LOGPROBS_MODE=ids  : ask only for the reflection tokens the script reads (SamplingParams.logprob_token_ids)
++_LOGPROBS_MODE = os.environ.get("NEW_LOGPROBS_MODE", "full")
++
++
++def _sp(max_tokens, n, token_dicts):
++    if _LOGPROBS_MODE == "ids":
++        ids = sorted({i for d in token_dicts if d is not None for i in d.values()})
++        return SamplingParams(temperature=0.0, top_p=1.0, max_tokens=max_tokens, logprob_token_ids=ids)
++    return SamplingParams(temperature=0.0, top_p=1.0, max_tokens=max_tokens, logprobs=n)
++
++
+ _DECISION_LOG = []  # logging only: [Retrieval] / [No Retrieval] log-probabilities per question
+ 
+ 
+@@ -57,8 +76,7 @@
+                                      w_rel=1.0, w_sup=1.0, w_use=0.5, mode="adaptive_retrieval", closed=False):
+     results = {}
+     if mode != "always_retrieve":
+-        sampling_params = SamplingParams(
+-            temperature=0.0, top_p=1.0, max_tokens=max_new_tokens, logprobs=32016)
++        sampling_params = _sp(max_new_tokens, 32016, (ret_tokens, rel_tokens, grd_tokens, ut_tokens))
+         preds = model.generate([prompt], sampling_params)
+         pred_token_ids = preds[0].outputs[0].token_ids
+         pred_text = preds[0].outputs[0].text
+@@ -79,7 +97,7 @@
+                 if id not in pred_log_probs[0]:
+                     score_dict[tok] = -100
+                 prob = pred_log_probs[0][id]
+-                score_dict[tok] = float(prob)
++                score_dict[tok] = float(_lp(prob))
+             do_retrieve = score_dict["[Retrieval]"] / (
+                 score_dict["[Retrieval]"] + score_dict["[No Retrieval]"]) > threshold
+             _DECISION_LOG.append({"logp": {k: float(v) for k, v in score_dict.items()}, "do_retrieve": bool(do_retrieve)})
+@@ -89,8 +107,12 @@
+     if do_retrieve is True:
+         evidence_augmented_inputs = [prompt + "[Retrieval]<paragraph>{0}\n{1}</paragraph>".format(
+             para["title"], para["text"]) for para in evidences]
+-        sampling_params = SamplingParams(
+-            temperature=0.0, top_p=1.0, max_tokens=max_new_tokens, logprobs=5000)
++        if os.environ.get("NEW_PARA_SPACE", "0") == "1":
++            # diagnostic only (off by default): one space after <paragraph>, which makes the current tokenizer give
++            # the pinned stack's token ids on 98% of prompts (transformers 4.36.2 put a word-start marker there)
++            evidence_augmented_inputs = [prompt + "[Retrieval]<paragraph> {0}\n{1}</paragraph>".format(
++                para["title"], para["text"]) for para in evidences]
++        sampling_params = _sp(max_new_tokens, 5000, (ret_tokens, rel_tokens, grd_tokens, ut_tokens))
+         preds = model.generate(evidence_augmented_inputs, sampling_params)
+ 
+         relevance_score_dict = {}
+@@ -110,7 +132,7 @@
+             # Compute reward scores
+             for tok, id in rel_tokens.items():
+                 prob = pred_log_probs[0][id] if id in pred_log_probs[0] else -100
+-                relevance_score_dict[p_idx][tok] = np.exp(float(prob))
++                relevance_score_dict[p_idx][tok] = np.exp(float(_lp(prob)))
+ 
+             if grd_tokens is not None:
+                 groundness_token_appear_indices = []
+@@ -122,7 +144,7 @@
+                     idx = groundness_token_appear_indices[0]
+                     for token, token_id in grd_tokens.items():
+                         prob = pred_log_probs[idx][token_id] if token_id in pred_log_probs[idx] else -100
+-                        grd_score_dict[p_idx][token] = np.exp(float(prob))
++                        grd_score_dict[p_idx][token] = np.exp(float(_lp(prob)))
+ 
+             if ut_tokens is not None:
+                 utility_token_appear_indices = []
+@@ -133,7 +155,7 @@
+                     idx = utility_token_appear_indices[0]
+                     for token, token_id in ut_tokens.items():
+                         prob = pred_log_probs[idx][token_id] if token_id in pred_log_probs[idx] else -100
+-                        ut_score_dict[p_idx][token] = np.exp(float(prob))
++                        ut_score_dict[p_idx][token] = np.exp(float(_lp(prob)))
+ 
+             relevance_score = relevance_score_dict[p_idx]["[Relevant]"] / (
+                 np.sum(list(relevance_score_dict[p_idx].values())))
+@@ -311,10 +333,10 @@
+     tokenizer = AutoTokenizer.from_pretrained(gpt, padding_side="left")
+     if args.dtype is not None:
+         model = LLM(model=gpt, download_dir=args.download_dir,
+-                    dtype=args.dtype, tensor_parallel_size=args.world_size, gpu_memory_utilization=float(os.environ.get("VLLM_GPU_UTIL", "0.9")),)
++                    dtype=args.dtype, tensor_parallel_size=args.world_size, gpu_memory_utilization=float(os.environ.get("VLLM_GPU_UTIL", "0.9")), max_logprobs=32016,)
+     else:
+         model = LLM(model=gpt, download_dir=args.download_dir,
+-                    dtype=args.dtype, tensor_parallel_size=args.world_size, gpu_memory_utilization=float(os.environ.get("VLLM_GPU_UTIL", "0.9")),)
++                    dtype=args.dtype, tensor_parallel_size=args.world_size, gpu_memory_utilization=float(os.environ.get("VLLM_GPU_UTIL", "0.9")), max_logprobs=32016,)
+ 
+     # Get token ids for reflection tokens.
+     ret_tokens, rel_tokens, grd_tokens, ut_tokens = load_special_tokens(

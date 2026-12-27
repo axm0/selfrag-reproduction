@@ -1,0 +1,18 @@
+Checks on other projects' public files (analysis/third_party_checks.py)
+
+1. Files with the same content as a member of the mirror archive (JIM-Zhangxw/eval_self_rag, eval_data.zip)
+   RAGLAB/data (revision 83ec195, created 2024-08-19, last modified 2024-08-20): 6 files: asqa_eval_gtr_top100.json, arc_challenge_processed.jsonl, factscore_unlabeled_alpaca_13b_retrieval.jsonl, popqa_longtail_w_gs.jsonl, health_claims_processed.jsonl, triviaqa_test_w_gs.jsonl
+   jesse-tong/selfrag-eval-data (revision 6b790b9, created 2025-03-08, last modified 2025-03-08): 8 files: arc_challenge_processed.jsonl, asqa_eval_gtr_top100.json, factscore_unlabeled_alpaca_13b_retrieval.jsonl, health_claims_processed.jsonl, popqa_longtail.jsonl, popqa_longtail_w_gs.jsonl, triviaqa_test.jsonl, triviaqa_test_w_gs.jsonl
+   awinml/crag_self_rag_datasets (revision 5b6b00d, created 2025-07-02, last modified 2025-07-02): 8 files: arc_challenge_processed.jsonl, asqa_eval_gtr_top100.json, factscore_unlabeled_alpaca_13b_retrieval.jsonl, health_claims_processed.jsonl, popqa_longtail.jsonl, popqa_longtail_w_gs.jsonl, triviaqa_test.jsonl, triviaqa_test_w_gs.jsonl
+
+2. RAGLAB's first-500 evaluation files against the first 500 rows of the mirror's files
+   triviaqa_test_w_gs.jsonl: RAGLAB's triviaqa_test_w_gs_first_500_samples.jsonl (local copy identical to the listing: True) has 500 rows; identifier, question and references equal those of the mirror's first 500 rows in 500; whole parsed row equal in 500; byte-identical: False; rows with an empty reference: 18
+   arc_challenge_processed.jsonl: RAGLAB's arc_challenge_processed_first_500_samples.jsonl (local copy identical to the listing: True) has 500 rows; identifier, question and references equal those of the mirror's first 500 rows in 500; whole parsed row equal in 500; byte-identical: False; rows with a digit key: 9
+   popqa_longtail_w_gs.jsonl: RAGLAB's popqa_longtail_w_gs_first_500_samples.jsonl (local copy identical to the listing: True) has 500 rows; identifier, question and references equal those of the mirror's first 500 rows in 500; whole parsed row equal in 500; byte-identical: False
+   health_claims_processed.jsonl: RAGLAB's health_claims_processed_first_500_samples.jsonl (local copy identical to the listing: True) has 500 rows; identifier, question and references equal those of the mirror's first 500 rows in 0; whole parsed row equal in 0; byte-identical: False
+
+3. RAGLAB's released per-question outputs (RAGLAB/raglab-eval_results, revision ffec1cf)
+   local files identical to the listed files: 384 of 384
+   runs whose released accuracy, exact match and F1 are all reproduced: 96 of 96 (TriviaQA 24/24, PopQA 24/24, ArcChallenge 24/24, MMLU 24/24)
+   TriviaQA, 24 runs of [500] rows, [18] rows with an empty reference: accuracy falls by 0.4 to 2.8 points when they are removed; 3 of 276 pairs of runs change order
+   ARC-Challenge, 24 runs, [9] rows with a digit key: accuracy rises by 0.6 to 1.8 points when keys are mapped

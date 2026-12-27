@@ -1,0 +1,113 @@
+WARNING 12-25 09:46:09 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+$WORK/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+WARNING 12-25 09:46:09 config.py:467] Casting torch.bfloat16 to torch.float16.
+INFO 12-25 09:46:09 llm_engine.py:73] Initializing an LLM engine with config: model='selfrag/selfrag_llama2_13b', tokenizer='selfrag/selfrag_llama2_13b', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+INFO 12-25 09:46:42 llm_engine.py:223] # GPU blocks: 295, # CPU blocks: 327
+INFO 12-25 09:46:44 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-25 09:46:47 model_runner.py:437] Graph capturing finished in 3 secs.
+1it [00:00,  8.75it/s]average: 0.0
+11it [00:00, 12.41it/s]average: 0.7272727272727273
+21it [00:01, 12.79it/s]average: 0.7619047619047619
+31it [00:02, 12.74it/s]average: 0.7096774193548387
+41it [00:03, 12.70it/s]average: 0.6585365853658537
+51it [00:04, 12.71it/s]average: 0.6862745098039216
+61it [00:04, 12.80it/s]average: 0.7213114754098361
+71it [00:05, 11.76it/s]average: 0.7323943661971831
+81it [00:06, 11.40it/s]average: 0.7037037037037037
+91it [00:07, 11.57it/s]average: 0.7362637362637363
+101it [00:08, 11.98it/s]average: 0.7425742574257426
+111it [00:09, 12.15it/s]average: 0.7387387387387387
+121it [00:09, 12.69it/s]average: 0.743801652892562
+131it [00:10, 12.79it/s]average: 0.7480916030534351
+141it [00:11, 12.66it/s]average: 0.7446808510638298
+151it [00:12, 12.59it/s]average: 0.7549668874172185
+161it [00:12, 12.61it/s]average: 0.7515527950310559
+171it [00:13, 12.69it/s]average: 0.7543859649122807
+181it [00:14, 12.84it/s]average: 0.7624309392265194
+191it [00:15, 12.78it/s]average: 0.7591623036649214
+201it [00:16, 12.69it/s]average: 0.7512437810945274
+211it [00:16, 12.71it/s]average: 0.7535545023696683
+221it [00:17, 12.65it/s]average: 0.751131221719457
+231it [00:18, 12.47it/s]average: 0.7575757575757576
+241it [00:19, 12.56it/s]average: 0.7634854771784232
+251it [00:20, 12.63it/s]average: 0.7649402390438247
+261it [00:20, 12.79it/s]average: 0.7586206896551724
+271it [00:21, 12.71it/s]average: 0.7601476014760148
+281it [00:22, 12.72it/s]average: 0.7544483985765125
+291it [00:23, 12.73it/s]average: 0.7491408934707904
+301it [00:24, 12.69it/s]average: 0.7508305647840532
+311it [00:24, 12.61it/s]average: 0.7556270096463023
+321it [00:25, 12.58it/s]average: 0.7538940809968847
+331it [00:26, 12.62it/s]average: 0.7552870090634441
+341it [00:27, 12.78it/s]average: 0.7478005865102639
+351it [00:27, 12.71it/s]average: 0.7521367521367521
+361it [00:28, 12.70it/s]average: 0.7479224376731302
+371it [00:29, 12.73it/s]average: 0.7493261455525606
+381it [00:30, 12.75it/s]average: 0.7532808398950132
+391it [00:31, 12.54it/s]average: 0.7468030690537084
+401it [00:31, 12.65it/s]average: 0.743142144638404
+411it [00:32, 12.56it/s]average: 0.7469586374695864
+421it [00:33, 12.69it/s]average: 0.7505938242280285
+431it [00:34, 12.70it/s]average: 0.7494199535962877
+441it [00:35, 12.75it/s]average: 0.7505668934240363
+451it [00:35, 12.70it/s]average: 0.753880266075388
+461it [00:36, 12.74it/s]average: 0.754880694143167
+471it [00:37, 12.66it/s]average: 0.7537154989384289
+481it [00:38, 12.51it/s]average: 0.7505197505197505
+491it [00:38, 12.52it/s]average: 0.7535641547861507
+501it [00:39, 12.60it/s]average: 0.7544910179640718
+511it [00:40, 12.67it/s]average: 0.7534246575342466
+521it [00:41, 12.70it/s]average: 0.7562380038387716
+531it [00:42, 12.57it/s]average: 0.751412429378531
+541it [00:42, 12.58it/s]average: 0.7504621072088724
+551it [00:43, 12.77it/s]average: 0.7477313974591652
+561it [00:44, 12.47it/s]average: 0.7450980392156863
+571it [00:45, 12.43it/s]average: 0.7443082311733801
+581it [00:46, 12.54it/s]average: 0.7452667814113597
+591it [00:46, 12.51it/s]average: 0.7445008460236887
+601it [00:47, 11.58it/s]average: 0.7437603993344426
+611it [00:48, 11.57it/s]average: 0.7430441898527005
+621it [00:49, 11.66it/s]average: 0.7455716586151369
+631it [00:50, 12.04it/s]average: 0.7448494453248812
+641it [00:51, 12.49it/s]average: 0.7441497659906396
+651it [00:51, 12.56it/s]average: 0.7419354838709677
+661it [00:52, 12.65it/s]average: 0.745839636913767
+671it [00:53, 12.64it/s]average: 0.7481371087928465
+681it [00:54, 12.65it/s]average: 0.7474302496328928
+691it [00:55, 12.66it/s]average: 0.7467438494934877
+701it [00:55, 12.73it/s]average: 0.7475035663338089
+711it [00:56, 12.48it/s]average: 0.7468354430379747
+721it [00:57, 12.48it/s]average: 0.7489597780859917
+731it [00:58, 12.49it/s]average: 0.7496580027359782
+741it [00:59, 12.70it/s]average: 0.7516869095816464
+751it [00:59, 12.74it/s]average: 0.7523302263648469
+761it [01:00, 12.80it/s]average: 0.7529566360052562
+771it [01:01, 12.76it/s]average: 0.754863813229572
+781it [01:02, 12.72it/s]average: 0.7541613316261203
+791it [01:02, 12.69it/s]average: 0.7534766118836915
+801it [01:03, 12.52it/s]average: 0.7515605493133583
+811it [01:04, 12.51it/s]average: 0.752157829839704
+821it [01:05, 12.60it/s]average: 0.7539585870889159
+831it [01:06, 12.63it/s]average: 0.7545126353790613
+841it [01:06, 12.60it/s]average: 0.7550535077288941
+851it [01:07, 12.69it/s]average: 0.7567567567567568
+861it [01:08, 12.71it/s]average: 0.7560975609756098
+871it [01:09, 12.66it/s]average: 0.756601607347876
+881it [01:10, 12.57it/s]average: 0.7559591373439274
+891it [01:10, 12.47it/s]average: 0.7530864197530864
+901it [01:11, 12.64it/s]average: 0.7524972253052165
+911it [01:12, 12.72it/s]average: 0.75192096597146
+921it [01:13, 12.71it/s]average: 0.753528773072747
+931it [01:14, 12.69it/s]average: 0.7540279269602578
+941it [01:14, 12.62it/s]average: 0.7534537725823592
+951it [01:15, 12.74it/s]average: 0.750788643533123
+961it [01:16, 12.58it/s]average: 0.7523413111342352
+971it [01:17, 12.48it/s]average: 0.752832131822863
+981it [01:17, 12.46it/s]average: 0.7492354740061162
+Final result: 0.7487335359675785
+Retrieval Frequencies: 0.0

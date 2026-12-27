@@ -1,0 +1,11 @@
+WARNING 12-25 00:44:06 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+torch 2.1.2+cu121 cuda True NVIDIA H100 80GB HBM3 vllm 0.2.6 transformers 4.36.2 numpy 1.26.4
+package list identical to the PC
+1fcdc420e48f50a7d7ab1ece5494221b93252e99
+$HOME/.cache/huggingface/hub/models--selfrag--selfrag_llama2_7b/snapshots/190261383b0779ff66d2f95a73c7ad267d94b820
+$HOME/.cache/huggingface/hub/models--selfrag--selfrag_llama2_13b/snapshots/3d308b05d77bcff0e199b210bece367461173163
+5c726ea09de32bff5ad0053f98bfd68847e18830d54b4c3d08b67c270380bbd1  $HOME/.cache/huggingface/hub/models--selfrag--selfrag_llama2_7b/snapshots/190261383b0779ff66d2f95a73c7ad267d94b820/pytorch_model-00001-of-00002.bin
+0883291fa5ac8b05ff5afb22cf08921be94c34988424a5e9ae3931663ad8ed93  $HOME/.cache/huggingface/hub/models--selfrag--selfrag_llama2_7b/snapshots/190261383b0779ff66d2f95a73c7ad267d94b820/pytorch_model-00002-of-00002.bin
+25G	$HOME/.cache/huggingface/hub/models--selfrag--selfrag_llama2_13b
+13G	$HOME/.cache/huggingface/hub/models--selfrag--selfrag_llama2_7b
+SETUP-DONE

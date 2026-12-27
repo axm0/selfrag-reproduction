@@ -1,0 +1,206 @@
+{
+ "mirror_copies": {
+  "RAGLAB/data": {
+   "created": "2024-08-19T23:40:54.000Z",
+   "files_listed": 208,
+   "last_modified": "2024-08-20T15:00:43.000Z",
+   "revision": "83ec19575bcf252a53a82f68eda4a8921924ca45",
+   "same_content": [
+    {
+     "file": "eval_datasets/ASQA/asqa_eval_gtr_top100.json",
+     "member": "eval_data/asqa_eval_gtr_top100.json"
+    },
+    {
+     "file": "eval_datasets/Arc_Challenge/arc_challenge_processed.jsonl",
+     "member": "eval_data/arc_challenge_processed.jsonl"
+    },
+    {
+     "file": "eval_datasets/Factscore/factscore_unlabeled_alpaca_13b_retrieval.jsonl",
+     "member": "eval_data/factscore_unlabeled_alpaca_13b_retrieval.jsonl"
+    },
+    {
+     "file": "eval_datasets/PopQA/popqa_longtail_w_gs.jsonl",
+     "member": "eval_data/popqa_longtail_w_gs.jsonl"
+    },
+    {
+     "file": "eval_datasets/PubHealth/health_claims_processed.jsonl",
+     "member": "eval_data/health_claims_processed.jsonl"
+    },
+    {
+     "file": "eval_datasets/TriviaQA/triviaqa_test_w_gs.jsonl",
+     "member": "eval_data/triviaqa_test_w_gs.jsonl"
+    }
+   ]
+  },
+  "awinml/crag_self_rag_datasets": {
+   "created": "2025-07-02T16:49:28.000Z",
+   "files_listed": 11,
+   "last_modified": "2025-07-02T16:58:24.000Z",
+   "revision": "5b6b00d69799dce4fa484d4d05fbc0a5adfb6982",
+   "same_content": [
+    {
+     "file": "eval_data/arc_challenge_processed.jsonl",
+     "member": "eval_data/arc_challenge_processed.jsonl"
+    },
+    {
+     "file": "eval_data/asqa_eval_gtr_top100.json",
+     "member": "eval_data/asqa_eval_gtr_top100.json"
+    },
+    {
+     "file": "eval_data/factscore_unlabeled_alpaca_13b_retrieval.jsonl",
+     "member": "eval_data/factscore_unlabeled_alpaca_13b_retrieval.jsonl"
+    },
+    {
+     "file": "eval_data/health_claims_processed.jsonl",
+     "member": "eval_data/health_claims_processed.jsonl"
+    },
+    {
+     "file": "eval_data/popqa_longtail.jsonl",
+     "member": "eval_data/popqa_longtail.jsonl"
+    },
+    {
+     "file": "eval_data/popqa_longtail_w_gs.jsonl",
+     "member": "eval_data/popqa_longtail_w_gs.jsonl"
+    },
+    {
+     "file": "eval_data/triviaqa_test.jsonl",
+     "member": "eval_data/triviaqa_test.jsonl"
+    },
+    {
+     "file": "eval_data/triviaqa_test_w_gs.jsonl",
+     "member": "eval_data/triviaqa_test_w_gs.jsonl"
+    }
+   ]
+  },
+  "jesse-tong/selfrag-eval-data": {
+   "created": "2025-03-08T13:27:16.000Z",
+   "files_listed": 9,
+   "last_modified": "2025-03-08T13:28:33.000Z",
+   "revision": "6b790b9ccc37d4d406169ad049399f3682fd87b0",
+   "same_content": [
+    {
+     "file": "eval_data/arc_challenge_processed.jsonl",
+     "member": "eval_data/arc_challenge_processed.jsonl"
+    },
+    {
+     "file": "eval_data/asqa_eval_gtr_top100.json",
+     "member": "eval_data/asqa_eval_gtr_top100.json"
+    },
+    {
+     "file": "eval_data/factscore_unlabeled_alpaca_13b_retrieval.jsonl",
+     "member": "eval_data/factscore_unlabeled_alpaca_13b_retrieval.jsonl"
+    },
+    {
+     "file": "eval_data/health_claims_processed.jsonl",
+     "member": "eval_data/health_claims_processed.jsonl"
+    },
+    {
+     "file": "eval_data/popqa_longtail.jsonl",
+     "member": "eval_data/popqa_longtail.jsonl"
+    },
+    {
+     "file": "eval_data/popqa_longtail_w_gs.jsonl",
+     "member": "eval_data/popqa_longtail_w_gs.jsonl"
+    },
+    {
+     "file": "eval_data/triviaqa_test.jsonl",
+     "member": "eval_data/triviaqa_test.jsonl"
+    },
+    {
+     "file": "eval_data/triviaqa_test_w_gs.jsonl",
+     "member": "eval_data/triviaqa_test_w_gs.jsonl"
+    }
+   ]
+  }
+ },
+ "raglab_first_500": {
+  "arc_challenge_processed.jsonl": {
+   "byte_identical_to_first_500_rows": false,
+   "local_copy_identical_to_listing": true,
+   "raglab_file": "eval_datasets/Arc_Challenge/arc_challenge_processed_first_500_samples.jsonl",
+   "rows": 500,
+   "rows_equal_as_parsed_objects": 500,
+   "rows_equal_in_identifier_question_and_references": 500,
+   "rows_with_digit_key": 9
+  },
+  "health_claims_processed.jsonl": {
+   "byte_identical_to_first_500_rows": false,
+   "local_copy_identical_to_listing": true,
+   "raglab_file": "eval_datasets/PubHealth/health_claims_processed_first_500_samples.jsonl",
+   "rows": 500,
+   "rows_equal_as_parsed_objects": 0,
+   "rows_equal_in_identifier_question_and_references": 0
+  },
+  "popqa_longtail_w_gs.jsonl": {
+   "byte_identical_to_first_500_rows": false,
+   "local_copy_identical_to_listing": true,
+   "raglab_file": "eval_datasets/PopQA/popqa_longtail_w_gs_first_500_samples.jsonl",
+   "rows": 500,
+   "rows_equal_as_parsed_objects": 500,
+   "rows_equal_in_identifier_question_and_references": 500
+  },
+  "triviaqa_test_w_gs.jsonl": {
+   "byte_identical_to_first_500_rows": false,
+   "local_copy_identical_to_listing": true,
+   "raglab_file": "eval_datasets/TriviaQA/triviaqa_test_w_gs_first_500_samples.jsonl",
+   "rows": 500,
+   "rows_equal_as_parsed_objects": 500,
+   "rows_equal_in_identifier_question_and_references": 500,
+   "rows_with_empty_reference": 18
+  }
+ },
+ "raglab_rescoring": {
+  "arc_challenge": {
+   "accuracy_rise_max": 1.8,
+   "accuracy_rise_min": 0.6,
+   "rows_with_digit_key": [
+    9
+   ],
+   "runs": 24
+  },
+  "local_files": 384,
+  "local_files_identical_to_listing": 384,
+  "reproduction": {
+   "ArcChallenge": {
+    "all_three_metrics_reproduced": 24,
+    "rows_per_run": [
+     500
+    ],
+    "runs": 24
+   },
+   "MMLU": {
+    "all_three_metrics_reproduced": 24,
+    "rows_per_run": [
+     500
+    ],
+    "runs": 24
+   },
+   "PopQA": {
+    "all_three_metrics_reproduced": 24,
+    "rows_per_run": [
+     500
+    ],
+    "runs": 24
+   },
+   "TriviaQA": {
+    "all_three_metrics_reproduced": 24,
+    "rows_per_run": [
+     500
+    ],
+    "runs": 24
+   }
+  },
+  "runs": 96,
+  "runs_reproduced": 96,
+  "triviaqa": {
+   "accuracy_drop_max": 2.8,
+   "accuracy_drop_min": 0.4,
+   "pairs": 276,
+   "pairs_whose_order_changes": 3,
+   "rows_with_empty_reference": [
+    18
+   ],
+   "runs": 24
+  }
+ }
+}

@@ -1,0 +1,10 @@
+smoke_popqa40 exit=0 00:48:17 Final result: 0.65
+trivia_1 exit=1 00:50:15
+trivia_2 exit=1 00:51:30
+trivia_3 exit=1 00:52:45
+trivia_4 exit=1 00:54:00
+trivia_0 exit=143 00:54:35
+trivia all shards done 00:54:52
+trivia_2 exit=143 01:12:52
+trivia_4 exit=143 01:12:52
+trivia_3 exit=143 01:12:53

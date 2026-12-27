@@ -1,0 +1,103 @@
+--- a/retrieval_lm/run_baseline_lm.py
++++ b/retrieval_lm/run_baseline_lm_config3.py
+@@ -1,4 +1,5 @@
+ import argparse
++import hashlib  # config3
+ import numpy as np
+ from tqdm import tqdm
+ import argparse
+@@ -11,6 +12,13 @@
+ from openai.error import APIError, Timeout, APIConnectionError
+ ORG_KEY="YOUR_ORG_KEY"
+ 
++# config3 (1): the closed-set instructions as printed in Table 5 of the paper (the repository's TASK_INST has only the
++# first sentence of each).
++PAPER_INST = {
++    "arc_c": "Given four answer candidates, A, B, C and D, choose the best answer choice. Please answer with the capitalized alphabet only, without adding any extra phrase or period.",
++    "fever": "Is the following statement correct or not? Say true if it's correct; otherwise, say false. Don't capitalize or add periods, just say \"true\" or \"false\".",
++}
++
+ @backoff.on_exception(backoff.expo, openai.error.RateLimitError)
+ def completions_with_backoff(**kwargs):
+     return openai.ChatCompletion.create(**kwargs)
+@@ -48,12 +56,14 @@
+ 
+ 
+ def call_model(prompts, model, max_new_tokens=50):
++    # config3 (2): greedy decoding (was temperature=0.8, top_p=0.95)
+     sampling_params = SamplingParams(
+-        temperature=0.8, top_p=0.95, max_tokens=max_new_tokens)
++        temperature=0.0, top_p=1.0, max_tokens=max_new_tokens)
+     preds = model.generate(prompts, sampling_params)
+-    preds = [pred.outputs[0].text.split("\n\n")[0] for pred in preds]
++    raw = [pred.outputs[0].text for pred in preds]  # config3 (3): the uncut text is kept for the record
++    preds = [text.split("\n\n")[0] for text in raw]
+     postprocessed_preds = [postprocess_output(pred) for pred in preds]
+-    return postprocessed_preds, preds
++    return postprocessed_preds, raw
+ 
+ 
+ def postprocess_output(pred):
+@@ -63,6 +73,17 @@
+         pred = pred[1:]
+     return pred
+ 
++def set_output(item, pred, raw, prompt, args):
++    # config3 (5): the closed-set post-processing takes effect for every row (the released script overwrites it in every
++    # full batch), and fact-verification predictions are lower-cased, as Appendix B.2 of the paper says.
++    item["raw_generation"] = raw
++    item["output_before_postprocessing"] = pred
++    item["prompt_sha256"] = hashlib.sha256(prompt.encode("utf-8")).hexdigest()
++    item["output"] = postprocess_answers_closed(pred, args.task, args.choices)
++    if args.task == "fever":
++        item["output"] = item["output"].lower()
++
++
+ def main():
+ 
+     parser = argparse.ArgumentParser()
+@@ -147,8 +168,11 @@
+         if args.instruction is not None:
+             item["instruction"] = args.instruction + \
+                 "\n\n### Input:\n" + item["instruction"]
+-        if args.task == "fever" or args.task == "arc_c":
+-            item["instruction"] = TASK_INST[args.task] + \
++        # config3 (4): paper instruction; ARC choices added by the repository's own, otherwise unused, function
++        if args.task == "arc_c":
++            item["instruction"] = process_arc_instruction(item, PAPER_INST["arc_c"])
++        if args.task == "fever":
++            item["instruction"] = PAPER_INST["fever"] + \
+                 "\n\n### Input:\n" + item["instruction"]
+ 
+     final_results = []
+@@ -168,13 +192,11 @@
+                         input_instance, model=args.model_name, max_tokens=args.max_new_tokens)
+                 preds.append(pred)
+         else:
+-            preds, _ = call_model(
++            preds, raws = call_model(
+                 processed_batch, model=model, max_new_tokens=args.max_new_tokens)
+         for j, item in enumerate(batch):
+             pred = preds[j]
+-            item["output"] = postprocess_answers_closed(
+-                pred, args.task, args.choices)
+-            item["output"] = pred
++            set_output(item, pred, raws[j], prompt=processed_batch[j], args=args)
+             final_results.append(item)
+ 
+     if len(input_data) % args.batch_size > 0:
+@@ -192,12 +214,11 @@
+                         input_instance, model=args.model_name, max_tokens=args.max_new_tokens)
+                 preds.append(pred)
+         else:
+-            preds, _ = call_model(
++            preds, raws = call_model(
+                 processed_batch, model=model, max_new_tokens=args.max_new_tokens)
+         for j, item in enumerate(batch):
+             pred = preds[j]
+-            item["output"] = postprocess_answers_closed(
+-                pred, args.task, args.choices)
++            set_output(item, pred, raws[j], prompt=processed_batch[j], args=args)
+             final_results.append(item)
+ 
+     for item in input_data:

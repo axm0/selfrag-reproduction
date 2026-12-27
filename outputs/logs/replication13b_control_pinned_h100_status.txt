@@ -1,0 +1,7 @@
+pubhealth_13b_pinned_first40 start 09:32:51 used_before=0MiB util=0.37252562252562255 args=--input_file ../../data/health_first40.jsonl --max_new_tokens 50 --ndocs 5 --task fever
+pubhealth_13b_pinned_first40 start 09:33:42 used_before=0MiB util=0.3700589533922867 args=--input_file ../../data/health_first40.jsonl --max_new_tokens 50 --ndocs 5 --task fever
+pubhealth_13b_pinned_first40 exit=0 09:34:31 Final result: 0.7 | # GPU blocks: 295 util=0.3700589533922867
+pubhealth_13b_pinned start 09:34:31 used_before=0MiB util=0.3700589533922867 args=--input_file ../../data/health_claims_processed.jsonl --max_new_tokens 50 --ndocs 5 --task fever
+pubhealth_13b_pinned exit=0 09:38:12 Final result: 0.7639311043566362 | # GPU blocks: 295 util=0.3700589533922867
+pubhealth_13b_noret start 09:46:06 used_before=0MiB util=0.3700589533922867 args=--input_file ../../data/health_claims_processed.jsonl --max_new_tokens 50 --ndocs 5 --task fever --mode no_retrieval
+pubhealth_13b_noret exit=0 09:48:07 Final result: 0.7487335359675785 | # GPU blocks: 295 util=0.3700589533922867

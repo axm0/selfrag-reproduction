@@ -1,0 +1,201 @@
+dataset,model,threshold,rule,fallback,retrieve_share,acc,lo,hi,diff,dlo,dhi,p,gained,lost
+popqa,7B,0.1,paper,separate no-retrieval run,94.2816,54.6104,51.9657,57.2552,-0.428878,-1.00071,0.142959,0.237885,6,12
+popqa,7B,0.1,code,separate no-retrieval run,100,55.0393,52.466,57.6841,0,0,0,1,0,0
+popqa,7B,0.1,paper,pre-retrieval answer,94.2816,54.1816,51.5368,56.8263,-0.857756,-1.50107,-0.285919,0.00753784,3,15
+popqa,7B,0.1,code,pre-retrieval answer,100,55.0393,52.466,57.6841,0,0,0,1,0,0
+popqa,7B,0.2,paper,separate no-retrieval run,89.6355,54.1101,51.4653,56.7548,-0.929235,-1.71551,-0.142959,0.0294494,9,22
+popqa,7B,0.2,code,separate no-retrieval run,100,55.0393,52.466,57.6841,0,0,0,1,0,0
+popqa,7B,0.2,paper,pre-retrieval answer,89.6355,53.3953,50.7505,56.04,-1.64403,-2.50179,-0.857756,0.000116842,6,29
+popqa,7B,0.2,code,pre-retrieval answer,100,55.0393,52.466,57.6841,0,0,0,1,0,0
+popqa,7B,0.3,paper,separate no-retrieval run,85.2037,53.5382,50.822,56.2545,-1.50107,-2.50179,-0.500357,0.00380165,14,35
+popqa,7B,0.3,code,separate no-retrieval run,100,55.0393,52.466,57.6841,0,0,0,1,0,0
+popqa,7B,0.3,paper,pre-retrieval answer,85.2037,52.8234,50.1787,55.4682,-2.21587,-3.21658,-1.21515,2.24756e-05,11,42
+popqa,7B,0.3,code,pre-retrieval answer,100,55.0393,52.466,57.6841,0,0,0,1,0,0
+popqa,7B,0.5,paper,separate no-retrieval run,76.3402,51.3939,48.7491,54.1101,-3.64546,-5.00357,-2.35883,1.03872e-07,21,72
+popqa,7B,0.5,code,separate no-retrieval run,23.6598,32.3088,29.807,34.7391,-22.7305,-25.1608,-20.3717,8.72576e-74,23,341
+popqa,7B,0.5,paper,pre-retrieval answer,76.3402,50.6791,47.9628,53.3238,-4.36026,-5.71837,-3.07184,2.72054e-10,18,79
+popqa,7B,0.5,code,pre-retrieval answer,23.6598,32.1658,29.664,34.5961,-22.8735,-25.3038,-20.5147,1.32832e-75,21,341
+popqa,7B,0.7,paper,separate no-retrieval run,62.5447,47.6769,44.9607,50.3217,-7.3624,-9.07791,-5.64689,2.29039e-17,27,130
+popqa,7B,0.7,code,separate no-retrieval run,0,28.6633,26.233,31.0222,-26.376,-29.0922,-23.8027,2.89546e-76,44,413
+popqa,7B,0.7,paper,pre-retrieval answer,62.5447,46.6762,44.0297,49.3209,-8.36312,-10.0786,-6.64761,1.17504e-21,23,140
+popqa,7B,0.7,code,pre-retrieval answer,0,27.8056,25.3753,30.0929,-27.2337,-29.8785,-24.6605,8.91005e-82,39,420
+popqa,13B,0.1,paper,separate no-retrieval run,99.6426,55.8256,53.1808,58.4703,-0.0714796,-0.214439,0,1,0,1
+popqa,13B,0.1,code,separate no-retrieval run,100,55.8971,53.2523,58.4703,0,0,0,1,0,0
+popqa,13B,0.1,paper,pre-retrieval answer,99.6426,55.8256,53.1808,58.4703,-0.0714796,-0.214439,0,1,0,1
+popqa,13B,0.1,code,pre-retrieval answer,100,55.8971,53.2523,58.4703,0,0,0,1,0,0
+popqa,13B,0.2,paper,separate no-retrieval run,97.2838,55.3252,52.752,57.97,-0.571837,-1.07219,-0.142959,0.0385742,2,10
+popqa,13B,0.2,code,separate no-retrieval run,100,55.8971,53.2523,58.4703,0,0,0,1,0,0
+popqa,13B,0.2,paper,pre-retrieval answer,97.2838,55.2538,52.609,57.827,-0.643317,-1.14367,-0.142959,0.0224609,2,11
+popqa,13B,0.2,code,pre-retrieval answer,100,55.8971,53.2523,58.4703,0,0,0,1,0,0
+popqa,13B,0.3,paper,separate no-retrieval run,91.4939,53.4668,50.822,56.04,-2.43031,-3.35954,-1.57255,1.9465e-08,3,37
+popqa,13B,0.3,code,separate no-retrieval run,100,55.8971,53.2523,58.4703,0,0,0,1,0,0
+popqa,13B,0.3,paper,pre-retrieval answer,91.4939,53.6097,50.965,56.183,-2.28735,-3.1451,-1.42959,6.67787e-08,3,35
+popqa,13B,0.3,code,pre-retrieval answer,100,55.8971,53.2523,58.4703,0,0,0,1,0,0
+popqa,13B,0.5,paper,separate no-retrieval run,81.7727,51.0365,48.3917,53.6097,-4.86061,-6.22051,-3.5025,1.39882e-12,15,83
+popqa,13B,0.5,code,separate no-retrieval run,18.0843,31.0222,28.5204,33.4525,-24.8749,-27.3767,-22.4446,9.79317e-85,19,367
+popqa,13B,0.5,paper,pre-retrieval answer,81.7727,50.822,48.1773,53.4668,-5.07505,-6.43317,-3.78663,3.21139e-14,12,83
+popqa,13B,0.5,code,pre-retrieval answer,18.0843,30.1644,27.6626,32.5947,-25.7327,-28.2345,-23.2309,5.58859e-86,22,382
+popqa,13B,0.7,paper,separate no-retrieval run,66.1901,46.6047,44.0315,49.178,-9.29235,-11.0793,-7.50536,9.35197e-25,23,153
+popqa,13B,0.7,code,separate no-retrieval run,0,26.233,23.9457,28.5204,-29.664,-32.3088,-27.0193,1.6036e-93,34,449
+popqa,13B,0.7,paper,pre-retrieval answer,66.1901,45.8184,43.1737,48.3917,-10.0786,-11.9371,-8.29164,1.99646e-27,23,164
+popqa,13B,0.7,code,pre-retrieval answer,0,25.1608,22.8735,27.3767,-30.7362,-33.4525,-28.0915,1.43227e-97,34,464
+tqa_wgs,7B,0.1,paper,separate no-retrieval run,96.978,65.91,64.8161,66.9903,-0.259811,-0.423903,-0.09572,0.004324,11,30
+tqa_wgs,7B,0.1,code,separate no-retrieval run,100,66.1698,65.0622,67.2501,0,0,0,1,0,0
+tqa_wgs,7B,0.1,paper,pre-retrieval answer,96.978,65.8417,64.734,66.9356,-0.328183,-0.505948,-0.150417,0.000535585,11,35
+tqa_wgs,7B,0.1,code,pre-retrieval answer,100,66.1698,65.0622,67.2501,0,0,0,1,0,0
+tqa_wgs,7B,0.2,paper,separate no-retrieval run,95.0909,65.5955,64.4879,66.6758,-0.57432,-0.806782,-0.355531,4.30284e-07,14,56
+tqa_wgs,7B,0.2,code,separate no-retrieval run,100,66.1698,65.0622,67.2501,0,0,0,1,0,0
+tqa_wgs,7B,0.2,paper,pre-retrieval answer,95.0909,65.4314,64.3238,66.512,-0.738411,-0.984548,-0.505948,3.48585e-10,12,66
+tqa_wgs,7B,0.2,code,pre-retrieval answer,100,66.1698,65.0622,67.2501,0,0,0,1,0,0
+tqa_wgs,7B,0.3,paper,separate no-retrieval run,93.1629,65.4041,64.3098,66.4843,-0.76576,-1.03925,-0.492274,4.47937e-08,25,81
+tqa_wgs,7B,0.3,code,separate no-retrieval run,98.6599,66.0194,64.9388,67.0997,-0.150417,-0.273486,-0.0273486,0.0266037,5,16
+tqa_wgs,7B,0.3,paper,pre-retrieval answer,93.1629,65.2126,64.1187,66.3066,-0.9572,-1.24436,-0.683714,1.41986e-11,21,91
+tqa_wgs,7B,0.3,code,pre-retrieval answer,98.6599,65.9374,64.8434,67.0043,-0.232463,-0.369206,-0.109394,0.000488281,3,20
+tqa_wgs,7B,0.5,paper,separate no-retrieval run,88.0897,64.7614,63.6674,65.8417,-1.40845,-1.79133,-1.03925,2.43979e-13,50,153
+tqa_wgs,7B,0.5,code,separate no-retrieval run,11.8829,51.6067,50.4854,52.7554,-14.5631,-15.6434,-13.4418,3.63159e-149,362,1427
+tqa_wgs,7B,0.5,paper,pre-retrieval answer,88.0897,64.4879,63.394,65.5818,-1.68194,-2.06482,-1.29906,3.0226e-18,43,166
+tqa_wgs,7B,0.5,code,pre-retrieval answer,11.8829,49.2821,48.1608,50.4171,-16.8877,-18.0094,-15.7938,1.17673e-190,335,1570
+tqa_wgs,7B,0.7,paper,separate no-retrieval run,81.7175,63.7085,62.6282,64.7887,-2.46137,-2.95364,-1.9691,1.71767e-23,79,259
+tqa_wgs,7B,0.7,code,separate no-retrieval run,0,50.1983,49.077,51.3606,-15.9716,-17.0795,-14.7956,1.23714e-160,412,1580
+tqa_wgs,7B,0.7,paper,pre-retrieval answer,81.7175,63.394,62.2863,64.4879,-2.77588,-3.28183,-2.26993,6.69504e-29,73,276
+tqa_wgs,7B,0.7,code,pre-retrieval answer,0,47.6002,46.4515,48.7488,-18.5697,-19.7457,-17.4074,3.21109e-207,378,1736
+tqa_wgs,13B,0.1,paper,separate no-retrieval run,97.7574,67.3595,66.2929,68.4401,-0.177766,-0.341857,-0.0273486,0.0409596,11,24
+tqa_wgs,13B,0.1,code,separate no-retrieval run,100,67.5373,66.4707,68.6175,0,0,0,1,0,0
+tqa_wgs,13B,0.1,paper,pre-retrieval answer,97.7574,67.3458,66.2792,68.4261,-0.19144,-0.355531,-0.0273486,0.0384773,13,27
+tqa_wgs,13B,0.1,code,pre-retrieval answer,100,67.5373,66.4707,68.6175,0,0,0,1,0,0
+tqa_wgs,13B,0.2,paper,separate no-retrieval run,94.8174,66.9219,65.8553,68.0159,-0.615343,-0.86148,-0.38288,7.39153e-07,19,64
+tqa_wgs,13B,0.2,code,separate no-retrieval run,100,67.5373,66.4707,68.6175,0,0,0,1,0,0
+tqa_wgs,13B,0.2,paper,pre-retrieval answer,94.8174,66.8809,65.814,67.9612,-0.656365,-0.916177,-0.410228,2.77027e-07,20,68
+tqa_wgs,13B,0.2,code,pre-retrieval answer,100,67.5373,66.4707,68.6175,0,0,0,1,0,0
+tqa_wgs,13B,0.3,paper,separate no-retrieval run,91.7818,66.539,65.4451,67.633,-0.998222,-1.31273,-0.697388,1.01261e-10,29,102
+tqa_wgs,13B,0.3,code,separate no-retrieval run,99.0155,67.4279,66.3613,68.5085,-0.109394,-0.218788,0,0.0768127,4,12
+tqa_wgs,13B,0.3,paper,pre-retrieval answer,91.7818,66.5664,65.4861,67.6467,-0.970874,-1.28538,-0.656365,9.31099e-10,33,104
+tqa_wgs,13B,0.3,code,pre-retrieval answer,99.0155,67.4689,66.4156,68.5628,-0.0683714,-0.177766,0.0410228,0.332306,6,11
+tqa_wgs,13B,0.5,paper,separate no-retrieval run,83.3584,65.7596,64.6657,66.8672,-1.77766,-2.21523,-1.35375,5.05547e-16,67,197
+tqa_wgs,13B,0.5,code,separate no-retrieval run,16.5596,59.0319,57.8966,60.1668,-8.5054,-9.47628,-7.52085,2.31263e-65,375,997
+tqa_wgs,13B,0.5,paper,pre-retrieval answer,83.3584,65.6912,64.611,66.7989,-1.84603,-2.29728,-1.40845,6.61866e-17,67,202
+tqa_wgs,13B,0.5,code,pre-retrieval answer,16.5596,57.432,56.2833,58.5943,-10.1053,-11.1175,-9.0934,5.03184e-86,368,1107
+tqa_wgs,13B,0.7,paper,separate no-retrieval run,71.5985,64.5426,63.435,65.6502,-2.99467,-3.55531,-2.40667,6.40041e-25,123,342
+tqa_wgs,13B,0.7,code,separate no-retrieval run,0,57.2405,56.0919,58.3892,-10.2967,-11.336,-9.24347,4.21048e-80,441,1194
+tqa_wgs,13B,0.7,paper,pre-retrieval answer,71.5985,64.105,63.0111,65.2126,-3.43224,-4.02024,-2.84425,1.13905e-31,114,365
+tqa_wgs,13B,0.7,code,pre-retrieval answer,0,55.5723,54.4236,56.7072,-11.965,-13.0589,-10.8574,9.14638e-102,434,1309
+tqa_full,7B,0.1,paper,separate no-retrieval run,96.5703,65.2435,64.3419,66.1451,-0.318218,-0.468488,-0.176788,1.91997e-05,17,53
+tqa_full,7B,0.1,code,separate no-retrieval run,100,65.5617,64.669,66.4545,0,0,0,1,0,0
+tqa_full,7B,0.1,paper,pre-retrieval answer,96.5703,65.2082,64.3065,66.1098,-0.353576,-0.503845,-0.203306,4.71324e-06,18,58
+tqa_full,7B,0.1,code,pre-retrieval answer,100,65.5617,64.669,66.4545,0,0,0,1,0,0
+tqa_full,7B,0.2,paper,separate no-retrieval run,94.5549,65.0225,64.1298,65.9153,-0.539203,-0.725051,-0.353576,9.92561e-09,27,88
+tqa_full,7B,0.2,code,separate no-retrieval run,100,65.5617,64.669,66.4545,0,0,0,1,0,0
+tqa_full,7B,0.2,paper,pre-retrieval answer,94.5549,64.8899,63.9883,65.8004,-0.671794,-0.86626,-0.477327,5.02787e-12,25,101
+tqa_full,7B,0.2,code,pre-retrieval answer,100,65.5617,64.669,66.4545,0,0,0,1,0,0
+tqa_full,7B,0.3,paper,separate no-retrieval run,92.6014,64.7485,63.8646,65.6415,-0.813224,-1.04305,-0.5834,1.54514e-12,41,133
+tqa_full,7B,0.3,code,separate no-retrieval run,98.6299,65.3408,64.4568,66.2424,-0.220985,-0.327057,-0.123751,1.09286e-05,4,29
+tqa_full,7B,0.3,paper,pre-retrieval answer,92.6014,64.5982,63.6966,65.4999,-0.963493,-1.19332,-0.72483,2.49456e-16,38,147
+tqa_full,7B,0.3,code,pre-retrieval answer,98.6299,65.2789,64.3861,66.1805,-0.28286,-0.397772,-0.167948,9.43038e-07,6,38
+tqa_full,7B,0.5,paper,separate no-retrieval run,87.5807,64.1032,63.2105,65.0049,-1.4585,-1.75904,-1.15796,2.64509e-22,68,233
+tqa_full,7B,0.5,code,separate no-retrieval run,12.4017,51.7988,50.8618,52.7093,-13.7629,-14.6292,-12.8967,3.90145e-214,546,2103
+tqa_full,7B,0.5,paper,pre-retrieval answer,87.5807,63.8381,62.9364,64.7397,-1.72368,-2.0419,-1.4143,2.34497e-29,62,257
+tqa_full,7B,0.5,code,pre-retrieval answer,12.4017,49.642,48.705,50.5613,-15.9197,-16.7862,-15.0535,1.91742e-270,518,2319
+tqa_full,7B,0.7,paper,separate no-retrieval run,80.8274,63.0779,62.1851,63.9883,-2.48387,-2.88186,-2.09494,1.10857e-36,118,399
+tqa_full,7B,0.7,code,separate no-retrieval run,0,50.3403,49.3945,51.2685,-15.2214,-16.1496,-14.311,8.69477e-235,614,2336
+tqa_full,7B,0.7,paper,pre-retrieval answer,80.8274,62.7685,61.8757,63.679,-2.79325,-3.19986,-2.40431,7.21306e-45,110,426
+tqa_full,7B,0.7,code,pre-retrieval answer,0,47.9183,46.9725,48.8376,-17.6434,-18.5627,-16.7241,3.27971e-298,580,2576
+tqa_full,13B,0.1,paper,separate no-retrieval run,97.4808,67.7451,66.8788,68.6113,-0.194467,-0.318218,-0.0795545,0.00208811,13,35
+tqa_full,13B,0.1,code,separate no-retrieval run,100,67.9395,67.0644,68.8146,0,0,0,1,0,0
+tqa_full,13B,0.1,paper,pre-retrieval answer,97.4808,67.7186,66.8523,68.585,-0.220985,-0.344736,-0.0972333,0.000469757,12,37
+tqa_full,13B,0.1,code,pre-retrieval answer,100,67.9395,67.0644,68.8146,0,0,0,1,0,0
+tqa_full,13B,0.2,paper,separate no-retrieval run,94.4842,67.5241,66.6488,68.3903,-0.415451,-0.609918,-0.220985,3.69261e-05,40,87
+tqa_full,13B,0.2,code,separate no-retrieval run,100,67.9395,67.0644,68.8146,0,0,0,1,0,0
+tqa_full,13B,0.2,paper,pre-retrieval answer,94.4842,67.4622,66.5871,68.3285,-0.477327,-0.671794,-0.28286,1.64477e-06,36,90
+tqa_full,13B,0.2,code,pre-retrieval answer,100,67.9395,67.0644,68.8146,0,0,0,1,0,0
+tqa_full,13B,0.3,paper,separate no-retrieval run,91.196,67.197,66.3219,68.081,-0.742509,-0.990011,-0.503845,2.5792e-09,58,142
+tqa_full,13B,0.3,code,separate no-retrieval run,99.1514,67.8511,66.976,68.7265,-0.0883939,-0.176788,-0.00883939,0.0524788,6,16
+tqa_full,13B,0.3,paper,pre-retrieval answer,91.196,67.1705,66.2954,68.0545,-0.769027,-1.01653,-0.521524,1.58202e-09,61,148
+tqa_full,13B,0.3,code,pre-retrieval answer,99.1514,67.8777,66.9937,68.7616,-0.0618757,-0.14143,0.0176788,0.21004,8,15
+tqa_full,13B,0.5,paper,separate no-retrieval run,82.498,66.4192,65.5352,67.2943,-1.52037,-1.86511,-1.17564,5.53636e-18,116,288
+tqa_full,13B,0.5,code,separate no-retrieval run,17.4313,59.5952,58.667,60.4791,-8.34438,-9.13109,-7.57536,4.41366e-100,552,1496
+tqa_full,13B,0.5,paper,pre-retrieval answer,82.498,66.3043,65.4203,67.1882,-1.63529,-1.98002,-1.29033,2.51464e-20,113,298
+tqa_full,13B,0.5,code,pre-retrieval answer,17.4313,58.1013,57.1732,59.0029,-9.83824,-10.6338,-9.06037,8.92548e-131,538,1651
+tqa_full,13B,0.7,paper,separate no-retrieval run,69.9461,65.1993,64.3242,66.0744,-2.74021,-3.2087,-2.28056,1.21561e-31,205,515
+tqa_full,13B,0.7,code,separate no-retrieval run,0,58.0748,57.1555,58.9764,-9.86476,-10.7133,-9.04269,1.58668e-116,667,1783
+tqa_full,13B,0.7,paper,pre-retrieval answer,69.9461,64.8192,63.9353,65.6943,-3.1203,-3.58879,-2.65182,2.58981e-39,198,551
+tqa_full,13B,0.7,code,pre-retrieval answer,0,56.466,55.529,57.3853,-11.4735,-12.3486,-10.6249,2.38529e-149,650,1948
+pubhealth,7B,0.1,paper,separate no-retrieval run,99.1895,71.6312,68.8931,74.3668,-0.303951,-0.70922,0,0.25,0,3
+pubhealth,7B,0.1,code,separate no-retrieval run,100,71.9352,69.1996,74.6707,0,0,0,1,0,0
+pubhealth,7B,0.1,paper,pre-retrieval answer,99.1895,71.6312,68.8931,74.3668,-0.303951,-0.70922,0,0.25,0,3
+pubhealth,7B,0.1,code,pre-retrieval answer,100,71.9352,69.1996,74.6707,0,0,0,1,0,0
+pubhealth,7B,0.2,paper,separate no-retrieval run,98.075,71.6312,68.8931,74.3668,-0.303951,-0.70922,0,0.25,0,3
+pubhealth,7B,0.2,code,separate no-retrieval run,100,71.9352,69.1996,74.6707,0,0,0,1,0,0
+pubhealth,7B,0.2,paper,pre-retrieval answer,98.075,71.6312,68.7943,74.3668,-0.303951,-0.810537,0.101317,0.375,1,4
+pubhealth,7B,0.2,code,pre-retrieval answer,100,71.9352,69.1996,74.6707,0,0,0,1,0,0
+pubhealth,7B,0.3,paper,separate no-retrieval run,96.2513,71.6312,68.7943,74.3668,-0.303951,-0.810537,0.202634,0.453125,2,5
+pubhealth,7B,0.3,code,separate no-retrieval run,100,71.9352,69.1996,74.6707,0,0,0,1,0,0
+pubhealth,7B,0.3,paper,pre-retrieval answer,96.2513,71.5299,68.693,74.2655,-0.405268,-1.01317,0.202634,0.34375,3,7
+pubhealth,7B,0.3,code,pre-retrieval answer,100,71.9352,69.1996,74.6707,0,0,0,1,0,0
+pubhealth,7B,0.5,paper,separate no-retrieval run,90.7801,71.5299,68.693,74.2655,-0.405268,-1.21581,0.405268,0.454498,6,10
+pubhealth,7B,0.5,code,separate no-retrieval run,9.21986,70.5167,67.6798,73.3536,-1.41844,-3.85005,0.911854,0.278615,65,79
+pubhealth,7B,0.5,paper,pre-retrieval answer,90.7801,71.3273,68.4904,74.1641,-0.607903,-1.62107,0.303951,0.307456,9,15
+pubhealth,7B,0.5,code,pre-retrieval answer,9.21986,70.618,67.7812,73.3536,-1.31712,-4.05268,1.31712,0.377687,86,99
+pubhealth,7B,0.7,paper,separate no-retrieval run,82.3708,70.4154,67.5785,73.2523,-1.51976,-2.73556,-0.405268,0.013531,9,24
+pubhealth,7B,0.7,code,separate no-retrieval run,0,70.1114,67.1733,72.9483,-1.82371,-4.35664,0.607903,0.178777,71,89
+pubhealth,7B,0.7,paper,pre-retrieval answer,82.3708,70.1114,67.2746,72.9483,-1.82371,-3.14083,-0.607903,0.00955988,13,31
+pubhealth,7B,0.7,code,pre-retrieval answer,0,70.0101,67.0719,72.847,-1.92503,-4.86322,0.810537,0.213001,95,114
+pubhealth,13B,0.1,paper,separate no-retrieval run,99.5947,76.3931,73.6575,78.926,0,0,0,1,0,0
+pubhealth,13B,0.1,code,separate no-retrieval run,100,76.3931,73.6575,78.926,0,0,0,1,0,0
+pubhealth,13B,0.1,paper,pre-retrieval answer,99.5947,76.3931,73.6575,78.926,0,0,0,1,0,0
+pubhealth,13B,0.1,code,pre-retrieval answer,100,76.3931,73.6575,78.926,0,0,0,1,0,0
+pubhealth,13B,0.2,paper,separate no-retrieval run,98.6829,76.3931,73.6575,78.926,0,0,0,1,0,0
+pubhealth,13B,0.2,code,separate no-retrieval run,100,76.3931,73.6575,78.926,0,0,0,1,0,0
+pubhealth,13B,0.2,paper,pre-retrieval answer,98.6829,76.3931,73.6575,78.926,0,0,0,1,0,0
+pubhealth,13B,0.2,code,pre-retrieval answer,100,76.3931,73.6575,78.926,0,0,0,1,0,0
+pubhealth,13B,0.3,paper,separate no-retrieval run,97.771,76.3931,73.6575,79.0274,0,-0.303951,0.303951,1,1,1
+pubhealth,13B,0.3,code,separate no-retrieval run,100,76.3931,73.6575,78.926,0,0,0,1,0,0
+pubhealth,13B,0.3,paper,pre-retrieval answer,97.771,76.3931,73.6575,79.0274,0,-0.303951,0.303951,1,1,1
+pubhealth,13B,0.3,code,pre-retrieval answer,100,76.3931,73.6575,78.926,0,0,0,1,0,0
+pubhealth,13B,0.5,paper,separate no-retrieval run,92.4012,75.7852,73.0496,78.4195,-0.607903,-1.31712,0,0.109375,2,8
+pubhealth,13B,0.5,code,separate no-retrieval run,7.29483,75.4813,72.847,78.1155,-0.911854,-2.83688,1.01317,0.421523,45,54
+pubhealth,13B,0.5,paper,pre-retrieval answer,92.4012,75.2786,72.5431,77.9129,-1.11449,-2.02634,-0.303951,0.0192108,4,15
+pubhealth,13B,0.5,code,pre-retrieval answer,7.29483,73.2523,70.5167,75.8865,-3.14083,-5.57244,-0.70922,0.0170775,64,95
+pubhealth,13B,0.7,paper,separate no-retrieval run,85.4103,75.5826,72.847,78.2168,-0.810537,-1.72239,0,0.0962524,5,13
+pubhealth,13B,0.7,code,separate no-retrieval run,0,74.8734,72.2391,77.5076,-1.51976,-3.64742,0.506586,0.179671,47,62
+pubhealth,13B,0.7,paper,pre-retrieval answer,85.4103,74.6707,71.9352,77.305,-1.72239,-2.9382,-0.607903,0.00598812,9,26
+pubhealth,13B,0.7,code,pre-retrieval answer,0,72.3404,69.6049,75.076,-4.05268,-6.68693,-1.51976,0.00317197,68,108
+arc,7B,0.1,paper,separate no-retrieval run,21.4164,67.4061,64.7611,70.0512,0.255973,-0.938567,1.45051,0.77545,26,23
+arc,7B,0.1,code,separate no-retrieval run,100,67.1502,64.5051,69.7952,0,0,0,1,0,0
+arc,7B,0.1,paper,pre-retrieval answer,21.4164,66.4676,63.7372,69.198,-0.682594,-1.96246,0.511945,0.340891,23,31
+arc,7B,0.1,code,pre-retrieval answer,100,67.1502,64.5051,69.7952,0,0,0,1,0,0
+arc,7B,0.2,paper,separate no-retrieval run,12.2014,66.9795,64.3345,69.7099,-0.170648,-1.36519,1.10922,0.891923,26,28
+arc,7B,0.2,code,separate no-retrieval run,100,67.1502,64.5051,69.7952,0,0,0,1,0,0
+arc,7B,0.2,paper,pre-retrieval answer,12.2014,66.1263,63.3959,68.8567,-1.02389,-2.38908,0.341297,0.161881,25,37
+arc,7B,0.2,code,pre-retrieval answer,100,67.1502,64.5051,69.7952,0,0,0,1,0,0
+arc,7B,0.3,paper,separate no-retrieval run,8.02048,67.1502,64.5051,69.8805,0,-1.27986,1.27986,1,28,28
+arc,7B,0.3,code,separate no-retrieval run,100,67.1502,64.5051,69.7952,0,0,0,1,0,0
+arc,7B,0.3,paper,pre-retrieval answer,8.02048,66.1263,63.3959,68.8567,-1.02389,-2.38908,0.341297,0.168643,26,38
+arc,7B,0.3,code,pre-retrieval answer,100,67.1502,64.5051,69.7952,0,0,0,1,0,0
+arc,7B,0.5,paper,separate no-retrieval run,4.18089,67.1502,64.4198,69.8805,0,-1.27986,1.27986,1,29,29
+arc,7B,0.5,code,separate no-retrieval run,95.8191,67.3208,64.5904,69.9659,0.170648,0,0.426621,0.5,2,0
+arc,7B,0.5,paper,pre-retrieval answer,4.18089,66.1263,63.3959,68.8567,-1.02389,-2.38908,0.341297,0.168643,26,38
+arc,7B,0.5,code,pre-retrieval answer,95.8191,67.3208,64.6736,69.9659,0.170648,0,0.426621,0.5,2,0
+arc,7B,0.7,paper,separate no-retrieval run,1.79181,67.1502,64.4198,69.8805,0,-1.27986,1.27986,1,29,29
+arc,7B,0.7,code,separate no-retrieval run,0.0853242,67.3208,64.5904,70.0512,0.170648,-1.10922,1.53584,0.897422,31,29
+arc,7B,0.7,paper,pre-retrieval answer,1.79181,66.1263,63.3959,68.8567,-1.02389,-2.38908,0.341297,0.168643,26,38
+arc,7B,0.7,code,pre-retrieval answer,0.0853242,66.2969,63.5666,69.0273,-0.853242,-2.21843,0.511945,0.267812,28,38
+arc,13B,0.1,paper,separate no-retrieval run,38.1399,73.2082,70.6485,75.7679,0,-1.10922,1.10922,1,22,22
+arc,13B,0.1,code,separate no-retrieval run,100,73.2082,70.6485,75.7679,0,0,0,1,0,0
+arc,13B,0.1,paper,pre-retrieval answer,38.1399,73.5495,70.9898,76.1092,0.341297,-0.767918,1.45265,0.665466,26,22
+arc,13B,0.1,code,pre-retrieval answer,100,73.2082,70.6485,75.7679,0,0,0,1,0,0
+arc,13B,0.2,paper,separate no-retrieval run,17.3208,73.1229,70.5631,75.6826,-0.0853242,-1.36519,1.19454,1,29,30
+arc,13B,0.2,code,separate no-retrieval run,100,73.2082,70.6485,75.7679,0,0,0,1,0,0
+arc,13B,0.2,paper,pre-retrieval answer,17.3208,73.2935,70.7338,75.8532,0.0853242,-1.19454,1.36519,1,29,28
+arc,13B,0.2,code,pre-retrieval answer,100,73.2082,70.6485,75.7679,0,0,0,1,0,0
+arc,13B,0.3,paper,separate no-retrieval run,8.7884,73.2935,70.7338,75.8532,0.0853242,-1.19454,1.36519,1,31,30
+arc,13B,0.3,code,separate no-retrieval run,100,73.2082,70.6485,75.7679,0,0,0,1,0,0
+arc,13B,0.3,paper,pre-retrieval answer,8.7884,73.7201,71.1604,76.2799,0.511945,-0.767918,1.79181,0.525773,34,28
+arc,13B,0.3,code,pre-retrieval answer,100,73.2082,70.6485,75.7679,0,0,0,1,0,0
+arc,13B,0.5,paper,separate no-retrieval run,1.62116,73.4642,70.9898,76.0239,0.255973,-1.10922,1.62116,0.801306,33,30
+arc,13B,0.5,code,separate no-retrieval run,98.3788,73.2082,70.6485,75.7679,0,0,0,1,0,0
+arc,13B,0.5,paper,pre-retrieval answer,1.62116,73.9761,71.5017,76.5358,0.767918,-0.59727,2.04778,0.321084,37,28
+arc,13B,0.5,code,pre-retrieval answer,98.3788,73.2082,70.6485,75.7679,0,0,0,1,0,0
+arc,13B,0.7,paper,separate no-retrieval run,0.170648,73.4642,70.9898,76.0239,0.255973,-1.10922,1.62116,0.801306,33,30
+arc,13B,0.7,code,separate no-retrieval run,0,73.4642,70.9898,76.0239,0.255973,-1.10922,1.62116,0.801306,33,30
+arc,13B,0.7,paper,pre-retrieval answer,0.170648,73.9761,71.5017,76.5358,0.767918,-0.59727,2.04778,0.321084,37,28
+arc,13B,0.7,code,pre-retrieval answer,0,73.9761,71.5017,76.5358,0.767918,-0.59727,2.04778,0.321084,37,28

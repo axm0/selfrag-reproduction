@@ -1,0 +1,39 @@
+TriviaQA reference lists traced to the original release (analysis/triviaqa_reference_trace.py)
+
+original unfiltered dev set: 11,313 questions; answer types {'WikipediaEntity': 9768, 'Numerical': 402, 'FreeForm': 1109, 'Range': 34}
+
+triviaqa_test.jsonl
+  rows 11,313; identifiers found in the original 11,313; reference list = all strings of the answer object except Type: 11,313
+  rows with an empty reference: 437 = {'Numerical': 402, 'Range': 34, 'WikipediaEntity': 1}; by empty field: {'Unit': 4, 'Multiplier': 33, 'Multiplier+Unit': 399, 'NormalizedValue': 1}
+  share of each type: {'WikipediaEntity': '1 of 9768', 'Numerical': '402 of 402', 'FreeForm': '0 of 1109', 'Range': '34 of 34'}
+  rows with an empty reference whose type is neither Numerical nor Range: ['qf_1637']
+  rows with a non-empty reference that is only a side field (not an alias or value): {'From': 34, 'Multiplier': 4, 'Number': 29, 'To': 34, 'Unit': 33, 'any of Unit, Multiplier': 37, 'any of the five fields': 69}
+
+triviaqa_test_w_gs.jsonl
+  rows 7,313; identifiers found in the original 7,313; reference list = all strings of the answer object except Type: 7,313
+  rows with an empty reference: 243 = {'Numerical': 213, 'Range': 29, 'WikipediaEntity': 1}; by empty field: {'Multiplier+Unit': 227, 'Multiplier': 15, 'NormalizedValue': 1}
+  share of each type: {'WikipediaEntity': '1 of 6285', 'FreeForm': '0 of 786', 'Numerical': '213 of 213', 'Range': '29 of 29'}
+  rows with an empty reference whose type is neither Numerical nor Range: ['qf_1637']
+  rows with a non-empty reference that is only a side field (not an alias or value): {'From': 29, 'Number': 11, 'To': 29, 'Unit': 15, 'any of Unit, Multiplier': 15, 'any of the five fields': 43}
+
+TriviaQA (7,313), 7B
+  accuracy: released 66.17; empty strings removed 65.14 (75 questions change); also Unit and Multiplier strings removed 65.12 (2 more); only aliases and values kept 64.87 (20 more than empty-removed)
+  numeric questions (Numerical or Range): 242; correct: {'released': 242, 'empty_removed': 168, 'only_aliases_and_values': 148}
+
+TriviaQA (11,313), 7B
+  accuracy: released 65.56; empty strings removed 64.30 (143 questions change); also Unit and Multiplier strings removed 64.25 (5 more); only aliases and values kept 63.99 (35 more than empty-removed)
+  numeric questions (Numerical or Range): 436; correct: {'released': 436, 'empty_removed': 294, 'only_aliases_and_values': 259}
+
+TriviaQA (7,313), 13B
+  accuracy: released 67.54; empty strings removed 66.57 (71 questions change); also Unit and Multiplier strings removed 66.54 (2 more); only aliases and values kept 66.29 (20 more than empty-removed)
+  numeric questions (Numerical or Range): 242; correct: {'released': 242, 'empty_removed': 172, 'only_aliases_and_values': 152}
+
+TriviaQA (11,313), 13B
+  accuracy: released 67.94; empty strings removed 66.77 (132 questions change); also Unit and Multiplier strings removed 66.71 (7 more); only aliases and values kept 66.51 (30 more than empty-removed)
+  numeric questions (Numerical or Range): 436; correct: {'released': 436, 'empty_removed': 305, 'only_aliases_and_values': 275}
+
+DPR: trivia-test.qa.csv.gz (sha256 e8adaadb1e5b4f010b17b34a47e2ccac5dc6e4a863588642d5d292c682f1bc1f): 11,313 rows, 0 with an empty reference
+
+KILT: triviaqa-dev_id-kilt.jsonl (sha256 bb505d8437100589de72256bf0d106a4a72da01df5a977fbc778688b8621d5a6): 5,359 rows, 0 with an empty reference
+
+FlashRAG: test.jsonl (sha256 8f0891dece17a6a6472c87bf0e8c555c80673853d8dc7780be4d47158ec85290): 11,313 rows, 0 with an empty reference
