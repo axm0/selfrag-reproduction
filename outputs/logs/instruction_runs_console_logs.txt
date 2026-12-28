@@ -1,0 +1,277 @@
+===== A0_13b_pubhealth_released
+WARNING 12-28 17:37:44 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+WARNING 12-28 17:37:45 config.py:467] Casting torch.bfloat16 to torch.float16.
+INFO 12-28 17:37:45 llm_engine.py:73] Initializing an LLM engine with config: model='selfrag/selfrag_llama2_13b', tokenizer='selfrag/selfrag_llama2_13b', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+INFO 12-28 17:38:16 llm_engine.py:223] # GPU blocks: 295, # CPU blocks: 327
+INFO 12-28 17:38:18 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:38:21 model_runner.py:437] Graph capturing finished in 3 secs.
+Final result: 0.7639311043566362
+Retrieval Frequencies: 123.375
+
+===== A1_13b_pubhealth_paper
+WARNING 12-28 17:41:23 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+WARNING 12-28 17:41:24 config.py:467] Casting torch.bfloat16 to torch.float16.
+INFO 12-28 17:41:24 llm_engine.py:73] Initializing an LLM engine with config: model='selfrag/selfrag_llama2_13b', tokenizer='selfrag/selfrag_llama2_13b', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+INFO 12-28 17:41:56 llm_engine.py:223] # GPU blocks: 295, # CPU blocks: 327
+INFO 12-28 17:41:58 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:42:01 model_runner.py:437] Graph capturing finished in 3 secs.
+Final result: 0.7588652482269503
+Retrieval Frequencies: 123.375
+
+===== A2_13b_arc_paper
+WARNING 12-28 17:46:00 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+WARNING 12-28 17:46:00 config.py:467] Casting torch.bfloat16 to torch.float16.
+INFO 12-28 17:46:00 llm_engine.py:73] Initializing an LLM engine with config: model='selfrag/selfrag_llama2_13b', tokenizer='selfrag/selfrag_llama2_13b', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+INFO 12-28 17:46:32 llm_engine.py:223] # GPU blocks: 1643, # CPU blocks: 327
+INFO 12-28 17:46:34 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:46:37 model_runner.py:437] Graph capturing finished in 3 secs.
+Final result: 0.7209897610921502
+Retrieval Frequencies: 146.5
+
+===== A3_7b_pubhealth_paper
+WARNING 12-28 17:51:46 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+WARNING 12-28 17:51:46 config.py:467] Casting torch.bfloat16 to torch.float16.
+INFO 12-28 17:51:46 llm_engine.py:73] Initializing an LLM engine with config: model='selfrag/selfrag_llama2_7b', tokenizer='selfrag/selfrag_llama2_7b', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+INFO 12-28 17:52:05 llm_engine.py:223] # GPU blocks: 372, # CPU blocks: 512
+INFO 12-28 17:52:06 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:52:10 model_runner.py:437] Graph capturing finished in 4 secs.
+Final result: 0.7152988855116514
+Retrieval Frequencies: 123.375
+
+===== A4_7b_arc_paper
+WARNING 12-28 17:54:20 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+WARNING 12-28 17:54:21 config.py:467] Casting torch.bfloat16 to torch.float16.
+INFO 12-28 17:54:21 llm_engine.py:73] Initializing an LLM engine with config: model='selfrag/selfrag_llama2_7b', tokenizer='selfrag/selfrag_llama2_7b', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+INFO 12-28 17:54:40 llm_engine.py:223] # GPU blocks: 372, # CPU blocks: 512
+INFO 12-28 17:54:41 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:54:45 model_runner.py:437] Graph capturing finished in 4 secs.
+Final result: 0.6535836177474402
+Retrieval Frequencies: 146.5
+
+===== llama2-7b_noret_arc_old_seed0
+WARNING 12-28 17:36:31 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-7b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 0}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 17:36:31 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-7b-hf', tokenizer='meta-llama/Llama-2-7b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+INFO 12-28 17:36:40 llm_engine.py:223] # GPU blocks: 7386, # CPU blocks: 512
+INFO 12-28 17:36:41 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:36:45 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.2508532423208191
+
+===== llama2-7b_noret_arc_old_seed1
+WARNING 12-28 17:49:41 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-7b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 1}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 17:49:41 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-7b-hf', tokenizer='meta-llama/Llama-2-7b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=1)
+INFO 12-28 17:49:49 llm_engine.py:223] # GPU blocks: 7386, # CPU blocks: 512
+INFO 12-28 17:49:50 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:49:54 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.2645051194539249
+
+===== llama2-7b_noret_arc_old_seed2
+WARNING 12-28 18:02:51 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-7b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 2}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 18:02:51 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-7b-hf', tokenizer='meta-llama/Llama-2-7b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=2)
+INFO 12-28 18:03:00 llm_engine.py:223] # GPU blocks: 7386, # CPU blocks: 512
+INFO 12-28 18:03:01 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 18:03:06 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.28668941979522183
+
+===== llama2-7b_ret_arc_old_seed0
+WARNING 12-28 17:37:58 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-7b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 0}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 17:37:58 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-7b-hf', tokenizer='meta-llama/Llama-2-7b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+INFO 12-28 17:38:05 llm_engine.py:223] # GPU blocks: 7386, # CPU blocks: 512
+INFO 12-28 17:38:07 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:38:11 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.22098976109215018
+
+===== llama2-7b_ret_arc_old_seed1
+WARNING 12-28 17:51:06 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-7b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 1}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 17:51:07 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-7b-hf', tokenizer='meta-llama/Llama-2-7b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=1)
+INFO 12-28 17:51:14 llm_engine.py:223] # GPU blocks: 7386, # CPU blocks: 512
+INFO 12-28 17:51:16 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:51:19 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.23293515358361774
+
+===== llama2-7b_ret_arc_old_seed2
+WARNING 12-28 18:04:18 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-7b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 2}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 18:04:18 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-7b-hf', tokenizer='meta-llama/Llama-2-7b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=2)
+INFO 12-28 18:04:29 llm_engine.py:223] # GPU blocks: 7386, # CPU blocks: 512
+INFO 12-28 18:04:31 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 18:04:37 model_runner.py:437] Graph capturing finished in 6 secs.
+overall result: 0.2363481228668942
+
+===== llama2-13b_noret_arc_old_seed0
+WARNING 12-28 17:39:40 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 0}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 17:39:40 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-hf', tokenizer='meta-llama/Llama-2-13b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+INFO 12-28 17:39:53 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 17:39:55 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:39:59 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.3293515358361775
+
+===== llama2-13b_noret_arc_old_seed1
+WARNING 12-28 17:52:49 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 1}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 17:52:49 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-hf', tokenizer='meta-llama/Llama-2-13b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=1)
+INFO 12-28 17:53:03 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 17:53:05 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:53:09 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.3225255972696246
+
+===== llama2-13b_noret_arc_old_seed2
+WARNING 12-28 18:06:14 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 2}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 18:06:14 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-hf', tokenizer='meta-llama/Llama-2-13b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=2)
+INFO 12-28 18:06:28 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 18:06:30 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 18:06:35 model_runner.py:437] Graph capturing finished in 5 secs.
+overall result: 0.3438566552901024
+
+===== llama2-13b_ret_arc_old_seed0
+WARNING 12-28 17:42:03 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 0}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 17:42:03 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-hf', tokenizer='meta-llama/Llama-2-13b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+INFO 12-28 17:42:17 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 17:42:19 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:42:24 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.2986348122866894
+
+===== llama2-13b_ret_arc_old_seed1
+WARNING 12-28 17:55:12 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 1}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 17:55:12 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-hf', tokenizer='meta-llama/Llama-2-13b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=1)
+INFO 12-28 17:55:27 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 17:55:29 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:55:33 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.28754266211604096
+
+===== llama2-13b_ret_arc_old_seed2
+WARNING 12-28 18:08:39 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 2}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 18:08:39 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-hf', tokenizer='meta-llama/Llama-2-13b-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=2)
+INFO 12-28 18:08:53 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 18:08:55 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 18:08:59 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.29436860068259385
+
+===== llama2-13b-chat_noret_arc_old_seed0
+WARNING 12-28 17:44:55 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-chat-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 0}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 17:44:55 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-chat-hf', tokenizer='meta-llama/Llama-2-13b-chat-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+INFO 12-28 17:45:09 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 17:45:11 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:45:15 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.431740614334471
+
+===== llama2-13b-chat_noret_arc_old_seed1
+WARNING 12-28 17:58:04 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-chat-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 1}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 17:58:04 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-chat-hf', tokenizer='meta-llama/Llama-2-13b-chat-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=1)
+INFO 12-28 17:58:19 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 17:58:21 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:58:24 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.431740614334471
+
+===== llama2-13b-chat_noret_arc_old_seed2
+WARNING 12-28 18:11:30 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-chat-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 2}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 18:11:30 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-chat-hf', tokenizer='meta-llama/Llama-2-13b-chat-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=2)
+INFO 12-28 18:11:44 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 18:11:46 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 18:11:50 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.4189419795221843
+
+===== llama2-13b-chat_ret_arc_old_seed0
+WARNING 12-28 17:46:59 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-chat-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 0}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 17:46:59 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-chat-hf', tokenizer='meta-llama/Llama-2-13b-chat-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=0)
+INFO 12-28 17:47:12 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 17:47:14 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 17:47:18 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.431740614334471
+
+===== llama2-13b-chat_ret_arc_old_seed1
+WARNING 12-28 18:00:09 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-chat-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 1}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 18:00:09 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-chat-hf', tokenizer='meta-llama/Llama-2-13b-chat-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=1)
+INFO 12-28 18:00:23 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 18:00:25 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 18:00:29 model_runner.py:437] Graph capturing finished in 4 secs.
+overall result: 0.41638225255972694
+
+===== llama2-13b-chat_ret_arc_old_seed2
+WARNING 12-28 18:13:36 ray_utils.py:34] Failed to import Ray with ModuleNotFoundError("No module named 'ray.air.util.torch_dist'"). For distributed inference, please install Ray with `pip install ray pandas pyarrow`.
+bl_launcher: vllm.LLM called with () {'model': 'meta-llama/Llama-2-13b-chat-hf', 'download_dir': '.cache', 'tensor_parallel_size': 1, 'seed': 2}
+$BL/.venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+INFO 12-28 18:13:36 llm_engine.py:73] Initializing an LLM engine with config: model='meta-llama/Llama-2-13b-chat-hf', tokenizer='meta-llama/Llama-2-13b-chat-hf', tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=4096, download_dir='.cache', load_format=auto, tensor_parallel_size=1, quantization=None, enforce_eager=False, seed=2)
+INFO 12-28 18:13:49 llm_engine.py:223] # GPU blocks: 3758, # CPU blocks: 327
+INFO 12-28 18:13:51 model_runner.py:394] Capturing the model for CUDA graphs. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 12-28 18:13:55 model_runner.py:437] Graph capturing finished in 3 secs.
+overall result: 0.43856655290102387

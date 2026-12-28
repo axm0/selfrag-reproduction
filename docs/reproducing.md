@@ -73,7 +73,7 @@ All commands run from the repository root. The analysis commands read the releas
 
 | Item of the paper | Command | Saved output |
 |---|---|---|
-| The numbers of the paper that come from our runs (58 of the 1,288 checks need `DATA_DIR`); every saved table against a recomputation; file integrity | `python verify/verify_paper.py` | `verify/README.md` |
+| The numbers of the paper that come from our runs (64 of the 1,317 checks need `DATA_DIR`); every saved table against a recomputation; file integrity | `python verify/verify_paper.py` | `verify/README.md` |
 | Table 2, Figure 1 (short-form reproduction) | `python -I analysis/selfrag_final_tables.py` | `outputs/tables/final/reproduction.csv` |
 | Table 4, Table F1 (scoring corrections) | same run | `defects.csv` |
 | Tables C1 and C2, Figure 2 (selection rules) | same run | `ablation.csv`; under the stricter metric `ablation_strict.csv`; `by_index.csv` |
@@ -101,6 +101,7 @@ All commands run from the repository root. The analysis commands read the releas
 | Figures 1 to 3 | `python -I figures/make_figures.py` (after the tables run) | `figures/fig1_reproduction`, `fig2_selection_rules`, `fig3_retrieval_rule` (PDF and PNG) |
 | Table 1 | summary of the rows above | |
 | Table G1, Appendix G | code read at commit `1fcdc42` (`code_behaviours.md`); the measured effects are checked by the kit | |
+| Tables G2 and L16 (the original paper's instructions; the baseline script of commit `082a201`) | `python -I analysis/selfrag_instruction_tables.py` (reads `outputs/instruction_runs/`, written by `RAW_OUTPUTS=... DATA_DIR=... python -I analysis/export_instruction_runs.py`, and the runs they are compared with) | `outputs/tables/instruction_runs/` (`selfrag_instructions.csv`, `baselines_older_script.csv`) |
 | Appendix B | `run/pc_selfrag_run.sh`, `run/pc_selfrag_run2.sh`, `run/longform/lf_run.sh` | |
 | Corrected reference lists | `python -I fixes/make_corrected_references.py` | `corrected/` (local, not for redistribution) |
 | Per-question files from raw outputs | `RAW_OUTPUTS=... python -I analysis/export_outputs.py`, `RAW_OUTPUTS=... python -I analysis/condense_logs.py`, then `python verify/make_manifest.py` | `outputs/per_question/`, `outputs/logs/`, `MANIFEST.sha256` |
@@ -131,6 +132,7 @@ replication tables and of `baselines/runs.csv`; the other tables name dataset an
 | 13B, no-retrieval and TriviaQA runs | rented NVIDIA H100 80 GB | 7 to 29 minutes per 13B or no-retrieval run; each TriviaQA file in five shards of roughly half an hour, several at once (the 13B run of the 11,313-row file: five machines, 36 to 41 minutes per shard) |
 | The 178 baseline runs of the first two configurations (three Llama-2 models, Section 8) | one rented machine with four NVIDIA A100 80 GB, one process per GPU | 25.1 hours of run time in all, 0.9 to 70.5 minutes per run (`outputs/logs/baseline_runs_info.txt`) |
 | The 28 runs of the third configuration | a second rental of the same type, one process per GPU | 6.3 hours of run time in all, 0.6 to 74.7 minutes per run (`outputs/logs/baseline_config3_runs_info.txt`) |
+| The five runs of Table G2; the 18 runs of Table L16 | one rented NVIDIA H100 80 GB; one rented NVIDIA A100 80 GB; one run at a time | 2.6 to 4.7 minutes per run; 1.4 to 2.9 minutes per run (`outputs/logs/instruction_runs_info.txt`) |
 | ASQA, four 7B configurations of 948 questions, and scoring | rented NVIDIA H100 80 GB | 64 minutes of GPU time with up to four processes at once (`outputs/logs/longform_status.txt`) |
 | ASQA, two 13B configurations, and scoring | rented NVIDIA H100 80 GB, one process per GPU | 13 minutes per half of 474 questions (`outputs/logs/longform13b_status_pod*.txt`); scoring 3 minutes |
 | The runs of Appendix I | one rented NVIDIA H100 80 GB, shared by up to four processes | about 100 minutes of wall-clock time in all |
@@ -185,7 +187,12 @@ replication tables and of `baselines/runs.csv`; the other tables name dataset an
   (`verify/README.md`).
 - **1,795 of the 761,114 baseline answers are not released as text**, because their text looks like a person's
   contact detail or account. Their scores are kept, so every number is still recomputed; their text cannot be
-  read or rescored from this repository (`outputs/README.md`, "Answers that are withheld").
+  read or rescored from this repository (`outputs/README.md`, "Answers that are withheld"). The same holds for 3 of the
+  21,096 answers of Table L16.
+- **The runs of Tables G2 and L16.** Their outputs, records, condensed console logs, setup logs, plan and patch are here.
+  The scripts that started them on the rented machines are not; the command of every run is in its record
+  (`outputs/logs/instruction_runs_info.txt`), and the package list was `env/pip_freeze_rented_gpu.txt` plus `backoff` 2.2.1. The
+  7B run on ARC-Challenge has no control with the released instruction on the same GPU type (Appendix G of the paper).
 - **The baseline runs.** The record and the condensed console log of every run, the scripts, the job lists and
   the package list of the machine are here. The script that downloaded the gated Llama-2 weights with the
   runner's own access token is not, and the scripts were not run again with their folders written as variables.

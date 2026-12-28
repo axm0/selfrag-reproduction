@@ -15,9 +15,11 @@
 | Folder | Contents |
 |---|---|
 | `per_question/` | One file per finished run: the raw output of the run script with prompts and passage text removed (below). `MANIFEST.sha256` in this folder lists the per-question files as exported; `MANIFEST.sha256` at the repository root lists every file under `data/`, `fixes/` and `outputs/` and is what `verify/verify_paper.py` checks. |
+| `instruction_runs/` | The runs of Tables G2 and L16 in the same form as `per_question/` ("Runs of Tables G2 and L16" below). They are in a folder of their own, so the counts given on this page for `per_question/` and for the 206 baseline runs do not include them. |
 | `tables/final/` | The 15 tables of `analysis/selfrag_final_tables.py` that the paper uses, regenerated on 2026-12-25 from the ten short-form runs of the released checkpoints with retrieval and a separate no-retrieval run for each of them (eight output files: the two TriviaQA no-retrieval runs were made on the 11,313-row file, and the rows of the 7,313-row file are taken from them, written `...#rows4000-` in the `file` column): `reproduction`, `defects`, `ablation`, `ablation_strict`, `multiplicity`, `signal_flatness`, `near_ties`, `noise`, `rule_share`, `rule_curve`, `rule_accuracy`, `model_size`, `retrieval_effect`, `by_index`, `determinism` (CSV, six significant digits). |
 | `tables/baselines/` | The four tables of `analysis/selfrag_baseline_tables.py` for Section 8 and Appendix L: `runs.csv` (one row per baseline run), `cells.csv` (one row per cell: accuracy per seed, mean with interval, published value, the rescored variants), `leads.csv` (Self-RAG minus baseline per cell and scoring, with interval) and `batch_check.csv` (batch size 5 against 100). The four tables of `analysis/selfrag_baseline_config3_tables.py` for the third configuration: `config3_cells.csv` (accuracy per cell under the primary rule and every check, with intervals, the published value and the gap), `config3_leads.csv` (Self-RAG minus baseline per cell, checkpoint and rule, with interval and verdict), `config3_movement.csv` (each cell against the same cell of the first two configurations) and `config3_format.csv` (empty kept answers, generated tokens, answers stopped by the token limit, the form of the closed-set answers, mean words per answer of the kept text, the uncut text, the paragraph after an opening line and of Self-RAG's answers). |
 | `tables/replication/` | The four tables of `analysis/selfrag_replication_tables.py` for Appendix I (Table I1): `ablation.csv`, `contrasts.csv`, `passage_list_split.csv`, `retrieval.csv`. |
+| `tables/instruction_runs/` | The two tables of `analysis/selfrag_instruction_tables.py`: `selfrag_instructions.csv` (Table G2) and `baselines_older_script.csv` (Table L16), each also with digit answer keys mapped to letters. |
 | `tables/longform/` | `compare_full948.md` and `compare_full948_13b.md`, the outputs of `analysis/longform/compare_runs.py` for the 7B and the 13B runs (Table 3, Table E4, Appendix E). |
 | `tables/fig3c/` | `selfrag_fig3c_published.json` (the values of the original paper's Figure 3c, read from the vector drawing in the arXiv PDF by `analysis/selfrag_fig3c_read.py`) and `selfrag_fig3c_compare.json`, `.md` (Section 7.2, Table E3, Appendix E). |
 | `tables/token_position/` | `selfrag_token_position.json`, `.md`: where the reflection tokens stand in the pre-retrieval answers, and the script's test without a threshold with the one-word correction of official issue 40 (Appendix E). |
@@ -25,10 +27,10 @@
 | `tables/triviaqa_reference_trace.json`, `.txt` | Output of `analysis/triviaqa_reference_trace.py` (Section 5, Appendix F): the reference lists traced to the original TriviaQA release, the 437 rows with an empty reference with the type of their answer object (identifiers only, no text), and the rescoring. |
 | `tables/third_party/` | `third_party_checks.json`, `.txt` (Appendices A and H) and the four Hugging Face file listings the script reads (`hf_listing_*.json`: repository, revision, and per file its path, size, git blob id and LFS SHA-256, as the Hub's API returned them on 2026-12-25; the listing of `RAGLAB/data` is cut down to its `eval_datasets/` folder). |
 | `tables/tokenizer/` | `tokenizer_comparison.json`, `.txt`: output of `analysis/selfrag_tokenizer_records.py` (Appendix I): how the tokenizer of the released 7B checkpoint loads on the pinned and on the current stack (library version, class, the special tokens it lists, the ids of the fifteen added tokens) and how many of the 2,200 prompts of the first 200 PopQA questions get the same token ids on both. No token ids and no prompt text. |
-| `tables/withheld/baseline_withheld.csv`, `baseline_config3_withheld.csv` | Written by `analysis/export_baselines.py` and, for the third configuration, by `analysis/export_baselines_config3.py`: for every baseline cell file the number of answers, the number withheld for identifier-like text and how many of them match each pattern of `analysis/identifier_patterns.py`; the last row has the totals. |
+| `tables/withheld/baseline_withheld.csv`, `baseline_config3_withheld.csv`, `instruction_runs_withheld.csv` | Written by `analysis/export_baselines.py`, for the third configuration by `analysis/export_baselines_config3.py` and for Table L16 by `analysis/export_instruction_runs.py`: for every baseline cell file the number of answers, the number withheld for identifier-like text and how many of them match each pattern of `analysis/identifier_patterns.py`; the last row has the totals. |
 | `tables/content_counts.json`, `.txt` | Output of `analysis/content_counts.py` (needs the evaluation files): how many released texts repeat their own question, and how many passage answers of each Self-RAG run contain 60 or more characters of their passage, separately for passages with and without a retriever identifier. |
 | `tables/archive_timestamps.txt` | Output of `analysis/archive_timestamps.py` (Section 3.1, Appendix A). |
-| `logs/` | Console logs of the runs on rented GPUs, condensed by `analysis/condense_logs.py` (progress bars dropped, folders written as `$WORK` and `$HOME`): the short-form runs, `baseline_console_logs.txt` (the console log of each of the 178 baseline runs of the first two configurations, one section per run; the console logs of the 28 runs of the third configuration are not here, their records are in `baseline_config3_runs_info.txt`) and `baseline_machine_setup.log` (the setup record of their machine), `longform_*` (ASQA runs and their timeline `longform_status.txt`), `longform13b_*` (the 13B ASQA runs of 2026-12-25 and their status lines), `tqfull13b_*` (the 13B run of the 11,313-row TriviaQA file, five shards), `replication13b_*` (the 13B PubHealth controls: console log and status lines of each run), `extra_controls_*` (the four no-retrieval runs added last, the 13B PubHealth run at another cache size, the unmodified long-form script on 100 questions, the two two-GPU attempts that did not start, whose logs end in the error, and the two runs of run 5c), and `rented_gpu_*` (setup records with commit, checkpoint snapshots and weight hashes; run status; `rented_gpu_13b_setup.log` is the first of the five machines of 2026-12-25 and has the hashes of both checkpoints). The console logs of the runs on the 16 GB machine were not copied off that machine and are not here. |
+| `logs/` | Console logs of the runs on rented GPUs, condensed by `analysis/condense_logs.py` (progress bars dropped, folders written as `$WORK` and `$HOME`): the short-form runs, `baseline_console_logs.txt` (the console log of each of the 178 baseline runs of the first two configurations, one section per run; the console logs of the 28 runs of the third configuration are not here, their records are in `baseline_config3_runs_info.txt`) and `baseline_machine_setup.log` (the setup record of their machine), `longform_*` (ASQA runs and their timeline `longform_status.txt`), `longform13b_*` (the 13B ASQA runs of 2026-12-25 and their status lines), `tqfull13b_*` (the 13B run of the 11,313-row TriviaQA file, five shards), `replication13b_*` (the 13B PubHealth controls: console log and status lines of each run), `extra_controls_*` (the four no-retrieval runs added last, the 13B PubHealth run at another cache size, the unmodified long-form script on 100 questions, the two two-GPU attempts that did not start, whose logs end in the error, and the two runs of run 5c), `instruction_runs_*` (the runs of Tables G2 and L16: records, console logs and the setup log of each machine), and `rented_gpu_*` (setup records with commit, checkpoint snapshots and weight hashes; run status; `rented_gpu_13b_setup.log` is the first of the five machines of 2026-12-25 and has the hashes of both checkpoints). The console logs of the runs on the 16 GB machine were not copied off that machine and are not here. |
 
 Which table of the paper each file is behind: `docs/reproducing.md`, "Commands".
 
@@ -207,6 +209,23 @@ the scripts and job lists of the runs are beside it, and the package list of the
 `env/pip_freeze_baseline_machine.txt`. The third configuration's machine reported the same 133 packages at the
 same versions, so no second list is kept; its patch, plan, scripts and job list are in `run/baselines/config3/`.
 
+### Runs of Tables G2 and L16 (`instruction_runs/`)
+
+The plan is `run/instruction_runs/PLAN.md`; the export is `analysis/export_instruction_runs.py`.
+
+- `selfrag/`: five short-form runs in the form described under "Short form", with their decisions files, on the pinned
+  stack and one rented H100. `A0_13b_pubhealth_released` is the control with the released instruction; its answers and scores
+  equal those of `per_question/pod_run/out/pubhealth_13b.json`. The other four (`A1_13b_pubhealth_paper`,
+  `A2_13b_arc_paper`, `A3_7b_pubhealth_paper`, `A4_7b_arc_paper`) use the instructions of the original paper's Table 5
+  (`patches/utils_paper_instructions.diff`).
+- `baselines/`: six cell files with the fields of the sampled baselines above, seeds 0, 1 and 2 each: ARC-Challenge with
+  `run_baseline_lm.py` and `utils.py` of commit `082a201`, unmodified, and the ARC-Challenge instruction of Table 5.
+
+Of the 21,096 baseline answers, 3 match a pattern and are withheld: two with a link to a profile, account, post or chat server
+and one with an @handle (`tables/withheld/instruction_runs_withheld.csv`). Of the 10,546 released answers of the retrieval runs, 78 hold
+60 or more consecutive characters of the passage in their prompt, and 244 of all 21,093 released answers repeat their
+question. The Self-RAG answers of these runs match no pattern, repeat no question and hold no such span.
+
 ### Long form (ASQA; four configurations of 948 questions with the 7B model, two with the 13B model)
 
 - `pod_run/longform/out/asqa948_<config>.json`: per question the `sample_id`, the final `output` with its citation
@@ -259,10 +278,10 @@ The answers were generated by `selfrag/selfrag_llama2_7b` and `selfrag/selfrag_l
 from Llama 2. Their model cards state the MIT licence; the weights are derivatives of Llama 2 and we treat them
 as subject to the Llama 2 Community License Agreement. Under that agreement the Llama Materials, and any output
 or results of them, may not be used to improve any other large language model (excluding Llama 2 or derivative
-works thereof). Anyone using the files in `per_question/` should observe that restriction. The weights are not
+works thereof). Anyone using the files in `per_question/` or `instruction_runs/` should observe that restriction. The weights are not
 redistributed here.
 
-The files under `per_question/baselines/` were generated by `meta-llama/Llama-2-7b-hf`, `meta-llama/Llama-2-13b-hf`
+The files under `per_question/baselines/` and `instruction_runs/baselines/` were generated by `meta-llama/Llama-2-7b-hf`, `meta-llama/Llama-2-13b-hf`
 and `meta-llama/Llama-2-13b-chat-hf`, which are under the same agreement, and the same restriction applies to
 them. The agreement was read again on 2026-12-26 (`THIRD_PARTY.md`): its conditions on redistribution (Section
 1.b.i to 1.b.iii) name the Llama Materials and derivative works of them, and the only clauses that name outputs
@@ -279,7 +298,7 @@ saved outputs as none of these. Anyone using the `arm3` files should observe the
 
 ## Attribution for quoted passage text and repeated questions
 
-`per_question/` is not under the MIT licence of this repository (`NOTICE`).
+`per_question/` and `instruction_runs/` are not under the MIT licence of this repository (`NOTICE`).
 
 The questions that some answers repeat come from PopQA (Mallen et al., 2023; source repository under the MIT
 licence), TriviaQA (Joshi et al., 2017; its repository states Apache-2.0 for code and data, and the dataset's home

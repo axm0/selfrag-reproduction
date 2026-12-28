@@ -16,3 +16,6 @@ c833c2b80f8a7c90b995cdd370a6645e5c0874295d81dba6d9dd25041708e2f6  retrieval_lm/r
 # Current stack (Appendix I): the two logging copies after the current-stack diffs, the scripts that ran on vLLM 0.35.0.
 3698eb581e9486afb3cd3864b13f44a8667c4d493e840dd48fb4a42a8195a026  retrieval_lm/run_short_form_logged_new.py (run_short_form_logged.py + current_stack_short_form.diff)
 b9ace91ab08e3d4a5f99117f4959074ef0f652ed787d6c9a1c8bf2e17c3f597e  retrieval_lm/run_long_form_logged_new.py (run_long_form_logged.py + current_stack_long_form.diff)
+# Table G2: the helper file with the two instructions of the original paper's Table 5.
+1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c  retrieval_lm/utils.py (official, unpatched)
+74f5ee70e2a536568304acc0b52f2841987ff99697f4965215c0950ed50c6fa9  retrieval_lm/utils.py (after utils_paper_instructions.diff)

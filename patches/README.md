@@ -10,6 +10,15 @@ All diffs are against files of `AkariAsai/self-rag` at commit `1fcdc420e48f50a7d
 | `run_short_form_logged.diff` | official script | `run_short_form_logged.py`, used for every run the tables are computed from | the two changes above plus logging of each passage's relevance, support, utility and sequence scores and of the retrieval-token log-probabilities; nothing reads the logged fields |
 | `patched_to_logged.diff` | patched script | logging copy | the logging lines only (for reading; not needed to build) |
 
+## Instructions of the original paper (Table G2): `retrieval_lm/utils.py`
+
+| File | From | To | What it changes |
+|---|---|---|---|
+| `utils_paper_instructions.diff` | official file | the copy used for the four runs of Table G2 | two values of `TASK_INST`: the PubHealth (`fever`) and ARC-Challenge (`arc_c`) instructions become those of the original paper's Table 5 |
+
+Apply it in a separate checkout, after `../run/apply_patches.sh`, with `patch -p1 < patches/utils_paper_instructions.diff`; the script does
+not apply it. The result has the SHA-256 in `SHA256SUMS`.
+
 ## Long form: `retrieval_lm/run_long_form_static.py`
 
 | File | From | To | What it changes |

@@ -1,8 +1,8 @@
 # Further behaviours of the released Self-RAG code (commit 1fcdc42)
 
-This list belongs to Appendix G of the paper. It holds 36 behaviours of the official repository
+This list belongs to Appendix G of the paper. It holds 34 behaviours of the official repository
 `AkariAsai/self-rag` at commit `1fcdc420e48f50a7d7ab1ece5494221b93252e99` that **the runs of the paper do not
-exercise or that change no number in the paper**. The seven behaviours that the paper measures are in its
+exercise or that change no number in the paper**. The nine behaviours that the paper lists are in its
 Table G1, with the date each entered the code.
 
 Read it with these limits in mind.
@@ -36,12 +36,10 @@ baseline script (`run_baseline_lm.py`).
 | SF | The sequence term is the geometric mean of the probabilities of all sampled tokens, reflection tokens included | None |
 | SF | Support and utility are 0 unless the model generated the corresponding token | None |
 | SF | Closed-set aggregation keys on the generated string; differently written forms of one answer count as different answers | None |
-| SF | The PubHealth and ARC-Challenge instructions lack a sentence of the paper's prompt table; the paper says instructions were adjusted per model | None |
 | SF | The open-domain retrieval path returns the raw passage answer while other paths remove newlines; three arguments are never read | None |
 | SF | The printed retrieval frequency divides by the number of keys in the results dictionary: it printed 2.5 when 20 of 20 questions retrieved (checked on three released logs by `verify/verify_paper.py`) | None |
 | SF | Two fields of the saved output are never filled | None |
 | LF | With reflection tokens absent from the text, the search runs one step and adaptive mode never retrieves (measured on ASQA; Appendix E of the paper) | Symptom in issue 79; the analogous short-form symptom in issue 40 |
-| LF | The sequence-score flag is accepted and not passed on; on all 4,740 ASQA passage answers the score is relevance + support + 0.5 × utility (checked by `verify/verify_paper.py`) | None |
 | LF | The three weight arguments are ignored; fixed values are passed | None |
 | LF | A relevance token missing from the returned log-probabilities is given the value −100 as a probability | None |
 | LF | The no-retrieval mode returns an unassigned variable | Not as such: a comment on issue 79 says that mode also fails |
@@ -70,7 +68,7 @@ One note on the first BL row. Open-RAG (Islam et al., 2024, Appendix B.1) states
 temperature 0.8 and p = 0.95 for its open baseline models and greedy decoding for Open-RAG and Self-RAG. Sampling
 baselines at those values is therefore a setting that at least one later paper adopted on purpose.
 
-## History of the seven measured behaviours (Table G1 of the paper)
+## History of the behaviours in Table G1 of the paper
 
 Read from the repository with `git log` and `git show` on 2026-12-25.
 

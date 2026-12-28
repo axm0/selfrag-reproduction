@@ -2618,7 +2618,7 @@ DECISION_SUMS = {  # run: entries, questions retrieved for, sum of the logged lo
     C13_WS2: (987, 987, -7642.613573, -9667.179972, -13133.953409),         # two GPUs: other low digits
     C13_ENV1: (987, 987, -7641.579618, -9666.53273, -13132.714369),         # three packages changed, one GPU: the sums of the original run
 }
-MANIFEST_COUNT = (360,)     # files listed in MANIFEST.sha256 when this kit was last keyed (verify/make_manifest.py)
+MANIFEST_COUNT = (383,)     # files listed in MANIFEST.sha256 when this kit was last keyed (verify/make_manifest.py)
 EIGHT = [r for r in TEN if r not in (TQF, TQF13)]     # the eight published numbers, the two TriviaQA ones on the _w_gs file
 EIGHT_F = [TQF if r == TQW else TQF13 if r == TQW13 else r for r in EIGHT]   # the same with TriviaQA on the 11,313-row file
 
@@ -3898,6 +3898,213 @@ C3_DATA = [
 ]
 
 
+# ---- the runs of Tables G2 and L16 (outputs/instruction_runs, written by analysis/export_instruction_runs.py). They are
+# kept outside outputs/per_question, so the counts stated for that folder are those of the earlier runs.
+IR_DIR = os.path.join(ROOT, "outputs", "instruction_runs")
+IR = "../instruction_runs/selfrag/"         # as a run name for load(), relative to outputs/per_question
+IR_CONTROL = IR + "A0_13b_pubhealth_released"
+IR_RUN = {PUB7: IR + "A3_7b_pubhealth_paper", PUB13: IR + "A1_13b_pubhealth_paper", ARC7: IR + "A4_7b_arc_paper", ARC13: IR + "A2_13b_arc_paper"}
+IR_ALL = [IR_CONTROL] + [IR_RUN[r] for r in CLOSED]
+IR_G2 = {  # published / released wording / paper's wording / difference, lower, upper / gained, lost / p
+    PUB7: (72.4, 71.9, 71.5, -0.4, -1.5, 0.7, 13, 17, 0.58), PUB13: (74.5, 76.4, 75.9, -0.5, -2.0, 1.0, 28, 33, 0.61),
+    ARC7: (67.3, 67.2, 65.4, -1.8, -3.0, -0.6, 14, 35, 0.004), ARC13: (73.1, 73.2, 72.1, -1.1, -2.1, -0.1, 13, 26, 0.053)}
+IR_L16 = {  # published / seeds 0, 1, 2 / mean, lower, upper / Table L1 / lead of 7B, lower, upper / lead of 13B, lower, upper
+    ("llama2-7b", "noret"): (21.8, 25.1, 26.5, 28.7, 26.7, 25.2, 28.2, 26.0, 40.4, 37.4, 43.5, 46.5, 43.6, 49.3),
+    ("llama2-13b", "noret"): (29.4, 32.9, 32.3, 34.4, 33.2, 31.5, 34.9, 28.2, 34.0, 31.1, 36.9, 40.0, 37.2, 42.9),
+    ("llama2-13b-chat", "noret"): (38.4, 43.2, 43.2, 41.9, 42.7, 40.2, 45.3, 34.2, 24.4, 21.2, 27.7, 30.5, 27.5, 33.6),
+    ("llama2-7b", "ret"): (48.0, 22.1, 23.3, 23.6, 23.0, 21.6, 24.5, 20.0, 44.1, 41.2, 47.2, 50.2, 47.4, 53.1),
+    ("llama2-13b", "ret"): (26.0, 29.9, 28.8, 29.4, 29.4, 27.8, 31.0, 22.7, 37.8, 34.9, 40.7, 43.9, 41.0, 46.7),
+    ("llama2-13b-chat", "ret"): (37.9, 43.2, 41.6, 43.9, 42.9, 40.4, 45.3, 15.7, 24.3, 21.2, 27.4, 30.3, 27.4, 33.3)}
+IR_COMMIT = "082a20176adb7cbcf26f41ab11d2e26daea834dd"
+
+
+def ir_g2(run):
+    a, b = saved(IR_RUN[run]), saved(run)
+    return (PUBLISHED[run], 100 * float(b.mean()), 100 * float(a.mean())) + dci(a, b) + flips(IR_RUN[run], run) + (pvalue(a - b),)
+
+
+def ir_shift(run):            # paper's wording minus released wording, points
+    return 100 * float((saved(IR_RUN[run]) - saved(run)).mean())
+
+
+def ir_bare(run):             # final answers that are a bare label
+    return sum(p in (("true", "false") if run in (PUB7, PUB13) else ("A", "B", "C", "D")) for p in load(run)["preds"])
+
+
+@memo
+def ir_cell(m, mode):
+    p = os.path.join(IR_DIR, "baselines", "%s_%s_arc.json.gz" % (m, mode))
+    if not os.path.exists(p):
+        raise Missing("instruction_runs/baselines/%s_%s_arc" % (m, mode))
+    return json.load(gzip.open(p, "rt", encoding="utf-8"))
+
+
+@memo
+def ir_old(scoring="script"):
+    """Per row of Table L16: per-seed accuracies and (mean, lower, upper) of the older script, of the README configuration, of
+    their paired difference and of the leads of the 7B and the 13B checkpoint."""
+    out = {}
+    for m, mode in BL_ROWORDER:
+        V, W = bl_vec(ir_cell(m, mode), scoring), bl_vec(bl_cell(README_CFG, "%s_%s_arc" % (m, mode)), scoring).mean(axis=0)
+        v = V.mean(axis=0)
+        r = ci_many([v, W, v - W, bl_sr("7B", "arc", scoring) - v, bl_sr("13B", "arc", scoring) - v])
+        out[(m, mode)] = dict(acc=[100 * float(x.mean()) for x in V], mean=r[0], current=r[1], diff=r[2], lead7=r[3], lead13=r[4])
+    return out
+
+
+def ir_l16(m, mode):
+    x = ir_old()[(m, mode)]
+    return (bl_pub(m, mode, "arc"),) + tuple(x["acc"]) + x["mean"] + (x["current"][0],) + x["lead7"] + x["lead13"]
+
+
+def ir_l16_text():
+    R = ir_old()
+    gaps = {k: x["mean"][0] - bl_pub(*k, "arc") for k, x in R.items()}
+    above = [g for g in gaps.values() if g > 0]
+    leads = [x[s] for x in R.values() for s in ("lead7", "lead13")]
+    return (min(x[0] for x in leads), sum(x[1] > 0 for x in leads), len(above), min(above), max(above), -gaps[("llama2-7b", "ret")],
+            min(abs(g) for g in gaps.values()) > 3.0, sum(x["diff"][0] > 0 for x in R.values()), max(R, key=lambda k: R[k]["diff"][0]) == CHAT_RET)
+
+
+def ir_records():
+    """outputs/logs/instruction_runs_info.txt: (records, with exit code 0, Self-RAG runs with the paper's / the released
+    instruction, baseline runs of commit 082a201 with the script and helper file of that commit, of them with an --instruction
+    argument and 20 new tokens, per seed)."""
+    R = re.split(r"(?m)^===== ", log_text("instruction_runs_info.txt"))[1:]
+    old = [r for r in R if "\nrepo_commit: " + IR_COMMIT in r and "\nscript_sha256: 062c6da06716dfb1" in r and "\nutils_sha256: 1d0c2cf9043d725c" in r]
+    return (len(R), sum("\nexit_code: 0" in r for r in R), sum("\ninstruction: paper" in r for r in R), sum("\ninstruction: released" in r for r in R),
+            len(old), sum(" --instruction Given" in r and " --max_new_tokens 20 " in r for r in old), tuple(sum("\nseed: %d " % k in r for r in old) for k in range(3)))
+
+
+def ir_files():
+    """Files under outputs/instruction_runs: (files, baseline answers, withheld, generated texts that match a pattern of
+    analysis/identifier_patterns.py, runs whose withheld list is not the list of their markers, runs or cells whose identifiers
+    or lengths are not those of our run of the same evaluation file, removed fields that are present)."""
+    ip = identifier_patterns()
+    files = answers = held = hits = wrong = order = fields = 0
+    for dp, ds, fs in os.walk(IR_DIR):
+        for fn in sorted(fs):
+            p = os.path.join(dp, fn)
+            raw = (gzip.open(p, "rb") if fn.endswith(".gz") else open(p, "rb")).read().decode("utf-8")
+            files += 1
+            fields += sum('"%s":' % k in raw for k in ("prompts", "text", "question", "answers", "answerKey", "paragraph", "instruction", "ctxs", "choices"))
+            hits += sum(not is_withheld(s) and bool(ip.kinds(s)) for s in _texts(json.loads(raw)) if _QUICK.search(s))
+    for m, mode in BL_ROWORDER:
+        c = ir_cell(m, mode)
+        order += c["ids"] != load(ARC7)["ids"]
+        for r in c["runs"].values():
+            answers += len(r["preds"])
+            held += len(r["withheld"])
+            wrong += {str(i) for i, p in enumerate(r["preds"]) if is_withheld(p)} != set(r["withheld"])
+            order += not len(r["preds"]) == len(r["metric_results"]) == len(r["derived"]["mapped"]) == 1172
+    order += sum(load(IR_RUN[r])["ids"] != load(r)["ids"] or len(saved(IR_RUN[r])) != len(saved(r)) for r in CLOSED)
+    return (files, answers, held, hits, wrong, order, fields)
+
+
+def ir_data_card():           # retrieval cells: released answers, with a span of their passage; all cells: with their own question
+    R = [(mode, r) for m, mode in BL_ROWORDER for r in ir_cell(m, mode)["runs"].values()]
+    return (sum(len(r["preds"]) - len(r["withheld"]) for mode, r in R if mode == "ret"), sum(int(r["answers_with_passage_span"]) for _, r in R),
+            sum(int(r["answers_with_question"]) for _, r in R))
+
+
+def ir_withheld_csv():
+    ip = identifier_patterns()
+    rows = list(_csv_dicts(os.path.join(TABLES, "withheld", "instruction_runs_withheld.csv")))
+    per = {}
+    for m, mode in BL_ROWORDER:
+        R = ir_cell(m, mode)["runs"].values()
+        per["baselines/%s_%s_arc.json.gz" % (m, mode)] = dict(answers=sum(len(r["preds"]) for r in R), withheld=sum(len(r["withheld"]) for r in R),
+                                                             **{k: sum(k in v["patterns"] for r in R for v in r["withheld"].values()) for k in ip.PATTERNS})
+    per["all"] = {c: sum(v[c] for v in per.values()) for c in ["answers", "withheld"] + list(ip.PATTERNS)}
+    return (len(rows), sum(str(per[x["file"]][c]) != x[c] for x in rows for c in x if c != "file"))
+
+
+def _ir_csv(name, want):
+    import csv
+    with open(os.path.join(TABLES, "instruction_runs", name), encoding="utf-8", newline="") as fh:
+        rows = no_repeats(list(csv.DictReader(fh)), name)
+    bad = 0
+    for row in rows:
+        w = want(row)
+        bad += set(w) != set(row) or sum(not _bl_same(row[k], v) for k, v in w.items())
+    return (len(rows), int(bad))
+
+
+def _tri(**k):
+    return {n + e: v[j] for n, v in k.items() for j, e in enumerate(("", "_lo", "_hi"))}
+
+
+def ir_csv_g2():
+    def want(row):
+        run = BL_SR[(row["selfrag"], row["file"])]
+        a, b = (saved(IR_RUN[run]), saved(run)) if row["scoring"] == "script" else (flag(IR_RUN[run], "mapped"), flag(run, "mapped"))
+        d = a - b
+        return dict(file=row["file"], selfrag=row["selfrag"], run=IR_RUN[run].split("/")[-1], scoring=row["scoring"], n=len(a), published=PUBLISHED[run],
+                    gained=int((d > 0).sum()), lost=int((d < 0).sum()), mcnemar_p=pvalue(d), **_tri(released=ci(b), paper=ci(a), difference=ci(d)))
+    return _ir_csv("selfrag_instructions.csv", want)
+
+
+def ir_csv_l16():
+    def want(row):
+        k = (row["model"], row["mode"])
+        x = ir_old(row["scoring"])[k]
+        P = [p for r in ir_cell(*k)["runs"].values() for p in r["preds"]]
+        return dict(model=k[0], mode=k[1], scoring=row["scoring"], n=1172, published=bl_pub(*k, "arc"), empty_answers_share=100 * float(np.mean([p.strip() == "" for p in P])),
+                    **{"acc_seed%d" % j: v for j, v in enumerate(x["acc"])},
+                    **_tri(mean=x["mean"], current_script=x["current"], difference=x["diff"], lead_7b=x["lead7"], lead_13b=x["lead13"]))
+    return _ir_csv("baselines_older_script.csv", want)
+
+
+def ir_rescored():
+    """With the evaluation file: (answers of the 18 runs scored again from their released text, saved scores that differ,
+    digit-key flags that differ)."""
+    G = golds(BL_EVAL["arc"])
+    n = bad = mapped = 0
+    for m, mode in BL_ROWORDER:
+        for r in ir_cell(m, mode)["runs"].values():
+            for p, g, s, d in zip(r["preds"], G, r["metric_results"], r["derived"]["mapped"]):
+                if not is_withheld(p):
+                    n += 1
+                    bad += int(g[0] in p) != s
+                    mapped += int(DIGIT.get(g[0], g[0]) in p) != d
+    return (n, bad, mapped)
+
+
+IR_CHECKS = [
+    "Table G2, Table L16 and the text beside them: the original paper's instructions, and the baseline script of commit 082a201 (outputs/instruction_runs)",
+    *[C("Table G2", f"{NAME[r]}: published / released wording / paper's wording / difference, lower, upper / gained, lost / exact McNemar p", IR_G2[r],
+        (lambda r=r: ir_g2(r)), (0,) + (T1,) * 5 + (0, 0, T2 if IR_G2[r][8] > 0.1 else T3)) for r in CLOSED],
+    C("App G", "control, 13B PubHealth with the released wording, against the run of Table 2: final answers / passage answers / passage scores that differ, passage answers in all, questions whose saved score differs / accuracy", (0, 0, 0, 4935, 0, 76.4),
+      lambda: run_diff(IR_CONTROL, PUB13) + (acc(IR_CONTROL),), (0,) * 5 + (T1,)),
+    C("Sec 4.1", "13B PubHealth with the paper's wording: accuracy / points above the published value", (75.9, 1.4), lambda: (acc(IR_RUN[PUB13]), acc(IR_RUN[PUB13]) - PUBLISHED[PUB13]), T1),
+    C("Table G1", "paper's wording minus released wording: PubHealth 7B, 13B / ARC-Challenge 7B, 13B", (-0.4, -0.5, -1.8, -1.1), lambda: tuple(ir_shift(r) for r in CLOSED), T1),
+    C("App G", "final answers with the released wording that are not a bare label, the four closed-set runs together", 4, lambda: sum(len(saved(r)) - ir_bare(r) for r in CLOSED)),
+    C("App G", "paper's wording: PubHealth intervals that include zero, of 2 / ARC-Challenge runs lower, with an interval below zero, of 2 / ARC-Challenge runs further from the published value than with the released wording, of 2", (2, 2, 2),
+      lambda: (sum(ir_g2(r)[4] < 0 < ir_g2(r)[5] for r in (PUB7, PUB13)), sum(ir_g2(r)[5] < 0 for r in (ARC7, ARC13)),
+               sum(abs(acc(IR_RUN[r]) - PUBLISHED[r]) > abs(acc(r) - PUBLISHED[r]) for r in (ARC7, ARC13)))),
+    *[C("Table L16", f"{bl_name(m, mode)}: published / seeds 0, 1, 2 / mean, lower, upper / Table L1 / 7B lead, lower, upper / 13B lead, lower, upper", IR_L16[(m, mode)],
+        (lambda m=m, mode=mode: ir_l16(m, mode)), (0,) + (T1,) * 13) for (m, mode) in IR_L16],
+    C("Sec 8, App L", "older script: smallest lead of Self-RAG is 24 points or more (24.3) / leads with an interval above zero, of 12 / rows above the published value, smallest and largest distance / Llama-2 7B with retrieval below it by / no row within 3 points / rows higher than with the current script, of 6 / the largest rise is Llama-2-chat with retrieval",
+      (24.3, 12, 5, 3.4, 5.0, 25.0, True, 6, True), ir_l16_text, (T1, 0, 0, T1, T1, T1, 0, 0, 0)),
+    C("App G, App L", "run records: runs / with exit code 0 / Self-RAG runs with the paper's, the released instruction / baseline runs with script and helper file of commit 082a201 / of them with an --instruction argument and 20 new tokens / runs with seed 0, 1, 2",
+      (23, 23, 4, 1, 18, 18, (6, 6, 6)), ir_records),
+]
+IR_SAVED = [
+    C("saved", "outputs/tables/instruction_runs/selfrag_instructions.csv: rows / cells that differ from this kit's recomputation", (6, 0), ir_csv_g2),
+    C("saved", "outputs/tables/instruction_runs/baselines_older_script.csv: rows / cells that differ from this kit's recomputation", (12, 0), ir_csv_l16),
+    C("saved", "outputs/tables/withheld/instruction_runs_withheld.csv: rows / cells that differ from the files", (7, 0), ir_withheld_csv),
+    C("files", "outputs/instruction_runs: files / baseline answers / withheld for identifier-like text / released texts that match a pattern / runs whose list of withheld answers is not the list of their markers / runs or cells with other identifiers or lengths than our run of the same file / removed fields that are present",
+      (16, 21096, 3, 0, 0, 0, 0), ir_files),
+    C("files", "outputs/instruction_runs, as outputs/README.md states: released answers of the baseline runs with retrieval / of them with a verbatim span of their passage / released answers of all 18 runs that repeat their own question", (10546, 78, 244), ir_data_card),
+    C("files", "the five Self-RAG runs of outputs/instruction_runs: passages / largest difference of the logged signals from the logged token probabilities / flags that disagree / largest difference of the saved from the recomputed score / questions retrieved for, of 5,305", (26525, 0.0, 0, 0.0, 5305),
+      lambda: (lambda v: (sum(x[0] for x in v), max(x[1] for x in v), sum(x[2] for x in v), max(formula_gap(r) for r in IR_ALL), sum(decisions_sum(r)[1] for r in IR_ALL)))([probs_gap(r) for r in IR_ALL]), (0, 1e-12, 0, 1e-12, 0)),
+]
+IR_DATA = [
+    C("flags", "Table L16: answers of the 18 runs scored again from their released text / saved scores that differ / digit-key flags that differ", (21093, 0, 0), ir_rescored),
+    *[C("flags", f"{r.split('/')[-1]}: flag entries and saved scores that differ from a recomputation from the reference answers", 0, (lambda r=r: flags_wrong(r))) for r in IR_ALL],
+]
+
+
 CHECKS = [
     "Abstract",
     C("Abstract", "the 13B checkpoint differs from the published PubHealth and TriviaQA values: smallest and largest distance over PubHealth and the two TriviaQA files, points", (1.4, 1.9),
@@ -4727,6 +4934,7 @@ CHECKS = [
 
     *BL_CHECKS,
     *C3_CHECKS,
+    *IR_CHECKS,
 
     "Saved tables: every file under outputs/tables against this kit's own recomputation",
     *[saved_table_check(p, n, fn) for p, n, fn in SAVED_TABLES],
@@ -4738,6 +4946,7 @@ CHECKS = [
 
     *BL_SAVED,
     *C3_SAVED,
+    *IR_SAVED,
 
     "Decisions files, fixes and file integrity",
     C("files", "fixes/affected_question_ids.json: identifiers listed and lists that differ from the rows flagged in the released runs (TriviaQA 7,313 / TriviaQA 11,313 / ARC-Challenge), files named", (243, 0, 437, 0, 22, 0, 3), fixes_ids),
@@ -4768,7 +4977,7 @@ CHECKS = [
     C("files", "MANIFEST.sha256: files listed / listed files missing or with another SHA-256 / files under outputs, fixes and data that are not listed", MANIFEST_COUNT + (0, 0), manifest),
 
     "The list of further code behaviours (docs/code_behaviours.md; the paper does not print these counts)",
-    C("files", "docs/code_behaviours.md: rows of the list / rows marked as resting on reading fixed text / rows shown with the stub model / rows on the baseline script", (36, 5, 31, 6),
+    C("files", "docs/code_behaviours.md: rows of the list / rows marked as resting on reading fixed text / rows shown with the stub model / rows on the baseline script", (34, 5, 29, 6),
       lambda: behaviour_rows()),
 
     "Further checks of the released files (values the paper does not print)",
@@ -4816,6 +5025,7 @@ CHECKS = [
     "Checks that need the evaluation files (DATA_DIR): the archive, and every correctness flag recomputed from the reference answers",
     *BL_DATA,
     *C3_DATA,
+    *IR_DATA,
     C("Sec 3.1", "SHA-256 of eval_data.zip (the mirror's copy used in every run)", "66c5e031ba8a53503b7b0af638c9fcbf26d648f0f6ad3c4ffe526b3b0e2ff226", archive_sha256),
     C("App A", "size of eval_data.zip in bytes", 156826751, lambda: os.path.getsize(_archive())),
     C("App A", "members of the archive / last modified on 2023-10-18 / UTC offset of the machine that built it / first and last time (UT) of the files",

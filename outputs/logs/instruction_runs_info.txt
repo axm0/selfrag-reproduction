@@ -1,0 +1,444 @@
+===== A0_13b_pubhealth_released
+name: A0_13b_pubhealth_released
+command: python run_short_form_logged.py --model_name selfrag/selfrag_llama2_13b --threshold 0.2 --metric match --use_groundness --use_utility --use_seqscore --input_file $BL/data/eval_data/health_claims_processed.jsonl --max_new_tokens 50 --ndocs 5 --task fever --output_file $BL/out/A0_13b_pubhealth_released.json
+cwd: $BL/self-rag/retrieval_lm
+instruction: released
+VLLM_GPU_UTIL: 0.3700589533922867
+gpu: NVIDIA H100 80GB HBM3, 81559 MiB, 595.112.07, 0 MiB
+input_sha256: 64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0
+script_sha256: 42e6d5ece8b53de2a079d7141eb5ad04fe30e64cc306f5f5d55a63da4114d9ac
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-28T17:37:42Z
+end_utc: 2026-12-28T17:41:21Z
+exit_code: 0
+cache_blocks: # GPU blocks: 295, # CPU blocks: 327
+script_printed: Final result: 0.7639311043566362
+
+===== A1_13b_pubhealth_paper
+name: A1_13b_pubhealth_paper
+command: python run_short_form_logged.py --model_name selfrag/selfrag_llama2_13b --threshold 0.2 --metric match --use_groundness --use_utility --use_seqscore --input_file $BL/data/eval_data/health_claims_processed.jsonl --max_new_tokens 50 --ndocs 5 --task fever --output_file $BL/out/A1_13b_pubhealth_paper.json
+cwd: $BL/self-rag-paperinst/retrieval_lm
+instruction: paper
+VLLM_GPU_UTIL: 0.3700589533922867
+gpu: NVIDIA H100 80GB HBM3, 81559 MiB, 595.112.07, 0 MiB
+input_sha256: 64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0
+script_sha256: 42e6d5ece8b53de2a079d7141eb5ad04fe30e64cc306f5f5d55a63da4114d9ac
+utils_sha256: 74f5ee70e2a536568304acc0b52f2841987ff99697f4965215c0950ed50c6fa9
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-28T17:41:21Z
+end_utc: 2026-12-28T17:45:06Z
+exit_code: 0
+cache_blocks: # GPU blocks: 295, # CPU blocks: 327
+script_printed: Final result: 0.7588652482269503
+
+===== A2_13b_arc_paper
+name: A2_13b_arc_paper
+command: python run_short_form_logged.py --model_name selfrag/selfrag_llama2_13b --threshold 0.2 --metric match --use_groundness --use_utility --use_seqscore --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --max_new_tokens 50 --ndocs 5 --task arc_c --output_file $BL/out/A2_13b_arc_paper.json
+cwd: $BL/self-rag-paperinst/retrieval_lm
+instruction: paper
+VLLM_GPU_UTIL: 0.5777463277463277
+gpu: NVIDIA H100 80GB HBM3, 81559 MiB, 595.112.07, 0 MiB
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 42e6d5ece8b53de2a079d7141eb5ad04fe30e64cc306f5f5d55a63da4114d9ac
+utils_sha256: 74f5ee70e2a536568304acc0b52f2841987ff99697f4965215c0950ed50c6fa9
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-28T17:45:57Z
+end_utc: 2026-12-28T17:50:36Z
+exit_code: 0
+cache_blocks: # GPU blocks: 1643, # CPU blocks: 327
+script_printed: Final result: 0.7209897610921502
+
+===== A3_7b_pubhealth_paper
+name: A3_7b_pubhealth_paper
+command: python run_short_form_logged.py --model_name selfrag/selfrag_llama2_7b --threshold 0.2 --metric match --use_groundness --use_utility --use_seqscore --input_file $BL/data/eval_data/health_claims_processed.jsonl --max_new_tokens 50 --ndocs 5 --task fever --output_file $BL/out/A3_7b_pubhealth_paper.json
+cwd: $BL/self-rag-paperinst/retrieval_lm
+instruction: paper
+VLLM_GPU_UTIL: 0.21181065847732514
+gpu: NVIDIA H100 80GB HBM3, 81559 MiB, 595.112.07, 0 MiB
+input_sha256: 64d854f919f21be94862935ee0354c451b13088a4302d7c8f87c71cb3b2cc9c0
+script_sha256: 42e6d5ece8b53de2a079d7141eb5ad04fe30e64cc306f5f5d55a63da4114d9ac
+utils_sha256: 74f5ee70e2a536568304acc0b52f2841987ff99697f4965215c0950ed50c6fa9
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-28T17:51:43Z
+end_utc: 2026-12-28T17:54:18Z
+exit_code: 0
+cache_blocks: # GPU blocks: 372, # CPU blocks: 512
+script_printed: Final result: 0.7152988855116514
+
+===== A4_7b_arc_paper
+name: A4_7b_arc_paper
+command: python run_short_form_logged.py --model_name selfrag/selfrag_llama2_7b --threshold 0.2 --metric match --use_groundness --use_utility --use_seqscore --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --max_new_tokens 50 --ndocs 5 --task arc_c --output_file $BL/out/A4_7b_arc_paper.json
+cwd: $BL/self-rag-paperinst/retrieval_lm
+instruction: paper
+VLLM_GPU_UTIL: 0.21181065847732514
+gpu: NVIDIA H100 80GB HBM3, 81559 MiB, 595.112.07, 0 MiB
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 42e6d5ece8b53de2a079d7141eb5ad04fe30e64cc306f5f5d55a63da4114d9ac
+utils_sha256: 74f5ee70e2a536568304acc0b52f2841987ff99697f4965215c0950ed50c6fa9
+repo_commit: 1fcdc420e48f50a7d7ab1ece5494221b93252e99
+start_utc: 2026-12-28T17:54:18Z
+end_utc: 2026-12-28T17:57:29Z
+exit_code: 0
+cache_blocks: # GPU blocks: 372, # CPU blocks: 512
+script_printed: Final result: 0.6535836177474402
+
+===== llama2-7b_noret_arc_old_seed0
+name: llama2-7b_noret_arc_old_seed0
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-7b_noret_arc_old_seed0.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --prompt_name prompt_no_input 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 0 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T17:36:28Z
+end_utc: 2026-12-28T17:37:55Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.2508532423208191
+result_file: slim rows=1172 raw_sha256=93ab54b753dff40aa690131622f7dc62e034ea7064cc8704373289bae178571f raw_bytes=17958638 rebuilt_equals_raw=True mean_metric=0.2508532423 SLIM-OK
+
+===== llama2-7b_noret_arc_old_seed1
+name: llama2-7b_noret_arc_old_seed1
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-7b_noret_arc_old_seed1.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --prompt_name prompt_no_input 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 1 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T17:49:39Z
+end_utc: 2026-12-28T17:51:04Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.2645051194539249
+result_file: slim rows=1172 raw_sha256=b51016c7bb2a10225295571d1c184569d76de4450130c099153eb0eaba1d6ff5 raw_bytes=17957557 rebuilt_equals_raw=True mean_metric=0.2645051195 SLIM-OK
+
+===== llama2-7b_noret_arc_old_seed2
+name: llama2-7b_noret_arc_old_seed2
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-7b_noret_arc_old_seed2.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --prompt_name prompt_no_input 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 2 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T18:02:48Z
+end_utc: 2026-12-28T18:04:16Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.28668941979522183
+result_file: slim rows=1172 raw_sha256=cbbe9429f7c2752196a662bd5837ddaa0566b6fc85cac12a824759342a575da2 raw_bytes=17957490 rebuilt_equals_raw=True mean_metric=0.2866894198 SLIM-OK
+
+===== llama2-7b_ret_arc_old_seed0
+name: llama2-7b_ret_arc_old_seed0
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-7b_ret_arc_old_seed0.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --mode retrieval --prompt_name prompt_no_input_retrieval 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 0 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T17:37:55Z
+end_utc: 2026-12-28T17:39:37Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.22098976109215018
+result_file: slim rows=1172 raw_sha256=953fcd7c4e46840f3e711ca32b8e2677171079e6f4d69b8bacc844bed59823e4 raw_bytes=18759318 rebuilt_equals_raw=True mean_metric=0.2209897611 SLIM-OK
+
+===== llama2-7b_ret_arc_old_seed1
+name: llama2-7b_ret_arc_old_seed1
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-7b_ret_arc_old_seed1.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --mode retrieval --prompt_name prompt_no_input_retrieval 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 1 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T17:51:04Z
+end_utc: 2026-12-28T17:52:46Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.23293515358361774
+result_file: slim rows=1172 raw_sha256=2c13834aa0054e16a06433e48f7e8d432b15a63220e88b45e5e72547fb8fd28d raw_bytes=18760016 rebuilt_equals_raw=True mean_metric=0.2329351536 SLIM-OK
+
+===== llama2-7b_ret_arc_old_seed2
+name: llama2-7b_ret_arc_old_seed2
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-7b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-7b_ret_arc_old_seed2.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --mode retrieval --prompt_name prompt_no_input_retrieval 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 2 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 01c7f73d771dfac7d292323805ebc428287df4f9
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T18:04:16Z
+end_utc: 2026-12-28T18:06:12Z
+exit_code: 0
+cache_blocks: # GPU blocks: 7386, # CPU blocks: 512
+script_printed: overall result: 0.2363481228668942
+result_file: slim rows=1172 raw_sha256=476c855a6317d6dbd42d8136c7fad067684ee5fcec47657a835ac208d878aaeb raw_bytes=18760008 rebuilt_equals_raw=True mean_metric=0.2363481229 SLIM-OK
+
+===== llama2-13b_noret_arc_old_seed0
+name: llama2-13b_noret_arc_old_seed0
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b_noret_arc_old_seed0.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --prompt_name prompt_no_input 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 0 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T17:39:38Z
+end_utc: 2026-12-28T17:42:00Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.3293515358361775
+result_file: slim rows=1172 raw_sha256=fff1f6300d60b112ad46ea9a2ca198928da90a071422957b4dd504d37c97a4b7 raw_bytes=17968689 rebuilt_equals_raw=True mean_metric=0.3293515358 SLIM-OK
+
+===== llama2-13b_noret_arc_old_seed1
+name: llama2-13b_noret_arc_old_seed1
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b_noret_arc_old_seed1.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --prompt_name prompt_no_input 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 1 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T17:52:46Z
+end_utc: 2026-12-28T17:55:10Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.3225255972696246
+result_file: slim rows=1172 raw_sha256=dc08ba48367073a63dee49a0408f7eb27e4d924e9759de4f864ef42019bd40f1 raw_bytes=17967658 rebuilt_equals_raw=True mean_metric=0.3225255973 SLIM-OK
+
+===== llama2-13b_noret_arc_old_seed2
+name: llama2-13b_noret_arc_old_seed2
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b_noret_arc_old_seed2.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --prompt_name prompt_no_input 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 2 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T18:06:12Z
+end_utc: 2026-12-28T18:08:36Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.3438566552901024
+result_file: slim rows=1172 raw_sha256=cf7955dc429ec0329c1125c8d8bb894823889049ed00ef72023766fdd66b2c93 raw_bytes=17968272 rebuilt_equals_raw=True mean_metric=0.3438566553 SLIM-OK
+
+===== llama2-13b_ret_arc_old_seed0
+name: llama2-13b_ret_arc_old_seed0
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b_ret_arc_old_seed0.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --mode retrieval --prompt_name prompt_no_input_retrieval 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 0 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T17:42:00Z
+end_utc: 2026-12-28T17:44:53Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.2986348122866894
+result_file: slim rows=1172 raw_sha256=84b0ceeea7107b0ee269cbe7723fecb4c9ef392d4731f152e8b9620a2901476e raw_bytes=18755118 rebuilt_equals_raw=True mean_metric=0.2986348123 SLIM-OK
+
+===== llama2-13b_ret_arc_old_seed1
+name: llama2-13b_ret_arc_old_seed1
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b_ret_arc_old_seed1.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --mode retrieval --prompt_name prompt_no_input_retrieval 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 1 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T17:55:10Z
+end_utc: 2026-12-28T17:58:02Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.28754266211604096
+result_file: slim rows=1172 raw_sha256=3c92e1a118eba11732b03d253c6d9a7865f8ad5c2aac3073b1464f0b88569fbe raw_bytes=18755209 rebuilt_equals_raw=True mean_metric=0.2875426621 SLIM-OK
+
+===== llama2-13b_ret_arc_old_seed2
+name: llama2-13b_ret_arc_old_seed2
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b_ret_arc_old_seed2.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --mode retrieval --prompt_name prompt_no_input_retrieval 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 2 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: 5c31dfb671ce7cfe2d7bb7c04375e44c55e815b1
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T18:08:36Z
+end_utc: 2026-12-28T18:11:28Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.29436860068259385
+result_file: slim rows=1172 raw_sha256=e13cc9aefaa0d570afb92ea1051c16d290413b2b0272da7129c1a694ae69dac8 raw_bytes=18755709 rebuilt_equals_raw=True mean_metric=0.2943686007 SLIM-OK
+
+===== llama2-13b-chat_noret_arc_old_seed0
+name: llama2-13b-chat_noret_arc_old_seed0
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b-chat_noret_arc_old_seed0.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --prompt_name prompt_no_input 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 0 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T17:44:53Z
+end_utc: 2026-12-28T17:46:56Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.431740614334471
+result_file: slim rows=1172 raw_sha256=186b382a7afe6e93a0230d21e88922443292595663e10b4b157e999edd68dc21 raw_bytes=17970618 rebuilt_equals_raw=True mean_metric=0.4317406143 SLIM-OK
+
+===== llama2-13b-chat_noret_arc_old_seed1
+name: llama2-13b-chat_noret_arc_old_seed1
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b-chat_noret_arc_old_seed1.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --prompt_name prompt_no_input 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 1 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T17:58:02Z
+end_utc: 2026-12-28T18:00:07Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.431740614334471
+result_file: slim rows=1172 raw_sha256=d8f56de382ca20ba468a6f45b62ce30d1c91d5103189a514b9cc3a5b0559b077 raw_bytes=17970646 rebuilt_equals_raw=True mean_metric=0.4317406143 SLIM-OK
+
+===== llama2-13b-chat_noret_arc_old_seed2
+name: llama2-13b-chat_noret_arc_old_seed2
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b-chat_noret_arc_old_seed2.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --prompt_name prompt_no_input 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 2 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T18:11:28Z
+end_utc: 2026-12-28T18:13:33Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.4189419795221843
+result_file: slim rows=1172 raw_sha256=2a4bea78dad91ce0d81cc5d8f40aae9fdc1571e865fa7241601598c02232c23d raw_bytes=17969398 rebuilt_equals_raw=True mean_metric=0.4189419795 SLIM-OK
+
+===== llama2-13b-chat_ret_arc_old_seed0
+name: llama2-13b-chat_ret_arc_old_seed0
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b-chat_ret_arc_old_seed0.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --mode retrieval --prompt_name prompt_no_input_retrieval 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 0 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T17:46:56Z
+end_utc: 2026-12-28T17:49:38Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.431740614334471
+result_file: slim rows=1172 raw_sha256=4040b87b22025b4254258f6bdb38145bded96801df5e015700657f0338ca14e5 raw_bytes=18752014 rebuilt_equals_raw=True mean_metric=0.4317406143 SLIM-OK
+
+===== llama2-13b-chat_ret_arc_old_seed1
+name: llama2-13b-chat_ret_arc_old_seed1
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b-chat_ret_arc_old_seed1.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --mode retrieval --prompt_name prompt_no_input_retrieval 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 1 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 425 MiB
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T18:00:07Z
+end_utc: 2026-12-28T18:02:48Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.41638225255972694
+result_file: slim rows=1172 raw_sha256=533d565a949fb4318e2471c7c17a64f71bbd5b4528d9774b1d62414c9b3246e2 raw_bytes=18751636 rebuilt_equals_raw=True mean_metric=0.4163822526 SLIM-OK
+
+===== llama2-13b-chat_ret_arc_old_seed2
+name: llama2-13b-chat_ret_arc_old_seed2
+command: python $TOOLS/bl_launcher.py --model_name meta-llama/Llama-2-13b-chat-hf --input_file $BL/data/eval_data/arc_challenge_processed.jsonl --result_fp $BL/out/llama2-13b-chat_ret_arc_old_seed2.raw.jsonl --max_new_tokens 20 --metric accuracy --task arc_c --instruction Given\ four\ answer\ candidates\,\ A\,\ B\,\ C\ and\ D\,\ choose\ the\ best\ answer\ choice.\ Please\ answer\ with\ the\ capitalized\ alphabet\ only\,\ without\ adding\ any\ extra\ phrase\ or\ period. --mode retrieval --prompt_name prompt_no_input_retrieval 
+cwd: $BL/self-rag-old/retrieval_lm
+seed: 2 (bl_launcher.py)
+gpu: NVIDIA A100-SXM4-80GB, 81920 MiB, 595.112.13, 0 MiB
+model_revision: a2cb7a712bb6e5e736ca7f8cd98167f81a0b5bd8
+input_sha256: 6aeb8fb5694dc5cdc9c9e1ebf5c0d31289b18e4dfa7e5bdaa97a6e397be2c34a
+script_sha256: 062c6da06716dfb1d70987b2a988fdd711e9dde990baf4a639a7e0e9aca3a5f6
+utils_sha256: 1d0c2cf9043d725cba2ac21c399b264dbd5e4d58935068284d69cbb291401d5c
+metrics_sha256: 787af7abccb0178442c257ff1088865449572aab90e33fca22b4fc78f45ac98b
+launcher_sha256: aa7a43d982d9d3ed4957e5bab917aa9cd539c4d5471a3a13907aac389e74d270
+repo_commit: 082a20176adb7cbcf26f41ab11d2e26daea834dd
+start_utc: 2026-12-28T18:13:33Z
+end_utc: 2026-12-28T18:16:12Z
+exit_code: 0
+cache_blocks: # GPU blocks: 3758, # CPU blocks: 327
+script_printed: overall result: 0.43856655290102387
+result_file: slim rows=1172 raw_sha256=8d1b72d0d98834b18916744424ad5c35d8569f0d9978584a5098039ab5b74266 raw_bytes=18753255 rebuilt_equals_raw=True mean_metric=0.4385665529 SLIM-OK

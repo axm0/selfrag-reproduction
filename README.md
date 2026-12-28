@@ -34,10 +34,10 @@ Needs Python 3.12 or newer. No GPU.
 ```
 pip install numpy==2.5.5
 python verify/verify_paper.py --headline    # the main results table, a few seconds
-python verify/verify_paper.py               # 1,230 of the 1,288 checks, about a minute
+python verify/verify_paper.py               # 1,253 of the 1,317 checks, about a minute
 ```
 
-The other 58 checks need the evaluation files. Rerunning the models needs a GPU. For both, see [docs/reproducing.md](docs/reproducing.md).
+The other 64 checks need the evaluation files. Rerunning the models needs a GPU. For both, see [docs/reproducing.md](docs/reproducing.md).
 
 ## What's here
 
@@ -51,7 +51,7 @@ The other 58 checks need the evaluation files. Rerunning the models needs a GPU.
 | `data/` | file hashes only |
 | `docs/` | [which command makes which table](docs/reproducing.md) and [other behaviours of the official code](docs/code_behaviours.md) |
 
-**The answers in `outputs/per_question/` are not MIT.** Meta's licences say Llama outputs may not be used to improve other language
+**The answers in `outputs/per_question/` and `outputs/instruction_runs/` are not MIT.** Meta's licences say Llama outputs may not be used to improve other language
 models. See [NOTICE](NOTICE).
 
 ## Data and licence

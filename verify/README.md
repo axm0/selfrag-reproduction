@@ -5,8 +5,8 @@ status 1 if any check fails. It needs only numpy.
 
 ```
 python verify/verify_paper.py --headline         # only the main results table, a few seconds
-python verify/verify_paper.py                    # 1,230 checks from the saved outputs, about a minute
-DATA_DIR=data python verify/verify_paper.py      # all 1,288 checks, two to three minutes
+python verify/verify_paper.py                    # 1,253 checks from the saved outputs, about a minute
+DATA_DIR=data python verify/verify_paper.py      # all 1,317 checks, two to three minutes
 ```
 
 The last command also needs the evaluation files (`bash run/fetch_eval_archive.sh`). One of its checks needs three more public files;

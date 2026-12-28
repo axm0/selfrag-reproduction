@@ -1,0 +1,8 @@
+file,answers,withheld,address_or_prompt,handle,ip_address,profile_or_account_link,user_path_link,home_folder_path,phone_like_number
+baselines/llama2-7b_noret_arc.json.gz,3516,1,0,0,0,1,0,0,0
+baselines/llama2-7b_ret_arc.json.gz,3516,1,0,1,0,0,0,0,0
+baselines/llama2-13b_noret_arc.json.gz,3516,0,0,0,0,0,0,0,0
+baselines/llama2-13b_ret_arc.json.gz,3516,1,0,0,0,1,0,0,0
+baselines/llama2-13b-chat_noret_arc.json.gz,3516,0,0,0,0,0,0,0,0
+baselines/llama2-13b-chat_ret_arc.json.gz,3516,0,0,0,0,0,0,0,0
+all,21096,3,0,1,0,2,0,0,0
