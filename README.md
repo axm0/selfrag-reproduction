@@ -10,8 +10,8 @@ What we found:
 
 - **Most of the short-form accuracies reproduce.** Six of eight are within 0.5 points with one of the two TriviaQA files, and
   five of eight with the other. The 13B model is 1.9 points higher than published on PubHealth and 1.4 to 1.8 lower on TriviaQA.
-- **Citation recall on ASQA depends on the library version.** The pinned libraries strip the special tokens the citations rely
-  on, and recall drops far below the published value. Keep the tokens and it comes back to within one point.
+- **Citation recall on ASQA drops because of a missing setting.** The long-form script doesn't ask vLLM to keep special tokens, and
+  the pinned version strips the ones that mark citations. Keep them and recall comes back to within one point of the paper.
 - **Some questions are scored the same whatever the model says.** 243 of 7,313 TriviaQA questions are always right, and 22 of
   1,172 ARC-Challenge questions are always wrong.
 - **Choosing passages by Self-RAG's own score helps.** It beats always taking the first passage by 3.6 to 5.3 points on
