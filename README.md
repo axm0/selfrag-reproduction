@@ -1,6 +1,7 @@
 # A reproducibility study of Self-RAG
 
-Code and per-question outputs for the paper *A Reproducibility Study of Self-RAG*.
+Code and per-question outputs for the paper *A Reproducibility Study of Self-RAG*
+([PDF](https://axm0.com/self-rag-reproduction.pdf)).
 
 [Self-RAG](https://github.com/AkariAsai/self-rag) (Asai et al., ICLR 2024) trains a language model to decide when to look things
 up and to grade its own answers. We ran the authors' released code and checkpoints again and compared the results with the
