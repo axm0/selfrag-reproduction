@@ -16,7 +16,7 @@ For PubHealth and PopQA and for thresholds 0, 0.1, 0.5 and 0.7 (the four points 
   normalised  accuracy at the threshold divided by accuracy at threshold 0, where a question that does not
   accuracy    retrieve is scored by its fallback answer: the separate no-retrieval run where one exists (7B),
               otherwise the pre-retrieval answer of the same run. This is an estimate: the fallback is not what
-              the script would have generated in every case (Section 6.2 of the manuscript).
+              the script would have generated in every case (Section 7.2 and Appendix E of our paper).
 
 Nothing is generated; no number is typed in except the published values, which come from the JSON file.
 """

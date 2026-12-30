@@ -14,6 +14,9 @@ popqa,7B,Sequence score only,single best passage,0.01,52.3946,49.7498,55.0393,51
 popqa,7B,Released rule,single best passage,0,55.0393,52.466,57.6841,55.0393,52.466,57.6841,55.0393,52.466,57.6841,0,0
 popqa,7B,Released rule,single best passage,0.001,55.0393,52.3946,57.6841,55.0036,52.3946,57.6483,54.9678,52.3946,57.6126,0.0714796,3
 popqa,7B,Released rule,single best passage,0.01,55.6112,53.0379,58.2559,55.0036,52.4422,57.601,54.3245,51.7495,56.9693,1.28663,32
+popqa,7B,Critique signals only (drop sequence score),single best passage,0,54.1101,51.4635,56.6851,54.1101,51.4635,56.6851,54.1101,51.4635,56.6851,0,0
+popqa,7B,Critique signals only (drop sequence score),single best passage,0.001,54.3245,51.6798,56.8978,54.0386,51.3816,56.6476,53.8242,51.1079,56.3974,0.500357,11
+popqa,7B,Critique signals only (drop sequence score),single best passage,0.01,55.3967,52.8217,58.0415,53.676,51.0948,56.2018,52.6805,50.0357,55.3252,2.71623,66
 popqa,13B,Relevance only,single best passage,0,53.1094,50.4646,55.6844,53.1094,50.4646,55.6844,53.1094,50.4646,55.6844,0,0
 popqa,13B,Relevance only,single best passage,0.001,53.6097,50.965,56.2545,53.2404,50.6195,55.8497,52.8234,50.1787,55.4682,0.786276,23
 popqa,13B,Relevance only,single best passage,0.01,55.1823,52.5375,57.827,52.3487,49.8752,54.7923,50.3217,47.7484,52.8949,4.86061,148
@@ -29,6 +32,9 @@ popqa,13B,Sequence score only,single best passage,0.01,45.9614,43.3167,48.5347,4
 popqa,13B,Released rule,single best passage,0,55.8971,53.2523,58.4703,55.8971,53.2523,58.4703,55.8971,53.2523,58.4703,0,0
 popqa,13B,Released rule,single best passage,0.001,55.9685,53.3238,58.6133,55.9328,53.3238,58.5418,55.8971,53.2523,58.4703,0.0714796,1
 popqa,13B,Released rule,single best passage,0.01,56.1115,53.5382,58.6848,55.9685,53.3831,58.5418,55.7541,53.1094,58.3989,0.357398,25
+popqa,13B,Critique signals only (drop sequence score),single best passage,0,55.1823,52.5375,57.827,55.1823,52.5375,57.827,55.1823,52.5375,57.827,0,0
+popqa,13B,Critique signals only (drop sequence score),single best passage,0.001,55.2538,52.609,57.8985,55.2538,52.6447,57.8985,55.2538,52.609,57.8985,0,4
+popqa,13B,Critique signals only (drop sequence score),single best passage,0.01,56.183,53.6079,58.7563,55.417,52.8317,57.988,54.7534,52.1086,57.3981,1.42959,46
 tqa_wgs,7B,Relevance only,single best passage,0,67.8381,66.7305,68.9184,67.8381,66.7305,68.9184,67.8381,66.7305,68.9184,0,0
 tqa_wgs,7B,Relevance only,single best passage,0.001,67.2501,66.1562,68.3304,66.4836,65.4541,67.5274,65.1716,64.064,66.2792,2.07849,564
 tqa_wgs,7B,Relevance only,single best passage,0.01,65.3631,64.2828,66.4707,62.6596,61.7091,63.6212,57.5961,56.4474,58.7447,7.76699,1348
@@ -44,6 +50,9 @@ tqa_wgs,7B,Sequence score only,single best passage,0.01,62.9427,61.8488,64.064,6
 tqa_wgs,7B,Released rule,single best passage,0,66.1698,65.0622,67.2501,66.1698,65.0622,67.2501,66.1698,65.0622,67.2501,0,0
 tqa_wgs,7B,Released rule,single best passage,0.001,66.1835,65.0896,67.2638,66.1425,65.0485,67.2228,66.1151,65.0075,67.1954,0.0683714,27
 tqa_wgs,7B,Released rule,single best passage,0.01,66.539,65.4451,67.6193,66.2883,65.2026,67.3588,65.9237,64.8157,67.0176,0.615343,179
+tqa_wgs,7B,Critique signals only (drop sequence score),single best passage,0,67.2501,66.1835,68.3304,67.2501,66.1835,68.3304,67.2501,66.1835,68.3304,0,0
+tqa_wgs,7B,Critique signals only (drop sequence score),single best passage,0.001,67.3185,66.2519,68.3987,67.1692,66.1151,68.2404,67.045,65.9647,68.1119,0.273486,76
+tqa_wgs,7B,Critique signals only (drop sequence score),single best passage,0.01,66.8946,65.828,67.9885,65.9693,64.9562,67.0112,64.3512,63.2572,65.4451,2.54342,546
 tqa_wgs,13B,Relevance only,single best passage,0,66.9766,65.91,68.0432,66.9766,65.91,68.0432,66.9766,65.91,68.0432,0,0
 tqa_wgs,13B,Relevance only,single best passage,0.001,67.7834,66.7168,68.8637,66.8708,65.8201,67.9236,65.8417,64.7614,66.9219,1.94175,346
 tqa_wgs,13B,Relevance only,single best passage,0.01,67.5783,66.498,68.6859,63.5796,62.6165,64.5585,57.5824,56.4474,58.731,9.9959,1283
@@ -59,6 +68,9 @@ tqa_wgs,13B,Sequence score only,single best passage,0.01,56.6936,55.5586,57.8285
 tqa_wgs,13B,Released rule,single best passage,0,67.5373,66.4707,68.6175,67.5373,66.4707,68.6175,67.5373,66.4707,68.6175,0,0
 tqa_wgs,13B,Released rule,single best passage,0.001,67.5236,66.457,68.6039,67.5031,66.4365,68.5902,67.4826,66.416,68.5632,0.0410228,23
 tqa_wgs,13B,Released rule,single best passage,0.01,67.6877,66.6211,68.7679,67.4393,66.3829,68.5139,67.127,66.0468,68.2073,0.560645,155
+tqa_wgs,13B,Critique signals only (drop sequence score),single best passage,0,67.8791,66.7989,68.9594,67.8791,66.7989,68.9594,67.8791,66.7989,68.9594,0,0
+tqa_wgs,13B,Critique signals only (drop sequence score),single best passage,0.001,67.9885,66.9219,69.0688,67.8723,66.8034,68.948,67.7697,66.6895,68.8637,0.218788,40
+tqa_wgs,13B,Critique signals only (drop sequence score),single best passage,0.01,68.2757,67.1951,69.3559,67.5517,66.5101,68.6033,66.6621,65.5955,67.7564,1.61356,312
 tqa_full,7B,Relevance only,single best passage,0,66.428,65.5352,67.3031,66.4236,65.5308,67.2943,66.4192,65.5264,67.2943,0.00883939,1
 tqa_full,7B,Relevance only,single best passage,0.001,66.3219,65.4203,67.197,65.5353,64.6748,66.3785,64.669,63.7585,65.5529,1.65297,747
 tqa_full,7B,Relevance only,single best passage,0.01,64.6159,63.7229,65.4999,61.9763,61.1626,62.7765,59.6482,58.7201,60.5586,4.96774,1682
@@ -74,6 +86,9 @@ tqa_full,7B,Sequence score only,single best passage,0.01,63.1751,62.2735,64.0679
 tqa_full,7B,Released rule,single best passage,0,65.5617,64.669,66.4545,65.5617,64.669,66.4545,65.5617,64.669,66.4545,0,0
 tqa_full,7B,Released rule,single best passage,0.001,65.6236,64.722,66.5252,65.5426,64.6513,66.4384,65.4645,64.5629,66.3573,0.159109,34
 tqa_full,7B,Released rule,single best passage,0.01,65.8711,64.9607,66.7639,65.5974,64.7115,66.4774,65.2789,64.3949,66.1717,0.592239,261
+tqa_full,7B,Critique signals only (drop sequence score),single best passage,0,66.1982,65.3054,67.0733,66.1982,65.3054,67.0733,66.1982,65.3054,67.0733,0,0
+tqa_full,7B,Critique signals only (drop sequence score),single best passage,0.001,66.3838,65.4999,67.2501,66.1829,65.2987,67.0574,66.0214,65.1286,66.8965,0.362415,105
+tqa_full,7B,Critique signals only (drop sequence score),single best passage,0.01,65.9949,65.1021,66.8788,65.1424,64.2858,65.9987,64.3949,63.5022,65.2966,1.59993,627
 tqa_full,13B,Relevance only,single best passage,0,68.3462,67.4711,69.1947,68.3462,67.4711,69.1947,68.3462,67.4711,69.1947,0,0
 tqa_full,13B,Relevance only,single best passage,0.001,68.2489,67.3738,69.1152,68.1928,67.3301,69.046,68.1517,67.2677,69.0182,0.0972333,269
 tqa_full,13B,Relevance only,single best passage,0.01,67.6832,66.7993,68.5406,66.3955,65.5761,67.2143,65.385,64.5096,66.2777,2.29824,1090
@@ -89,6 +104,9 @@ tqa_full,13B,Sequence score only,single best passage,0.01,65.5529,64.669,66.4192
 tqa_full,13B,Released rule,single best passage,0,67.9395,67.0644,68.8146,67.9395,67.0644,68.8146,67.9395,67.0644,68.8146,0,0
 tqa_full,13B,Released rule,single best passage,0.001,67.9837,67.1086,68.8588,67.9543,67.0821,68.8279,67.9307,67.0556,68.806,0.0530363,12
 tqa_full,13B,Released rule,single best passage,0.01,68.134,67.2589,69.0003,67.9177,67.0563,68.7791,67.7009,66.8258,68.5671,0.43313,201
+tqa_full,13B,Critique signals only (drop sequence score),single best passage,0,68.2843,67.4092,69.1417,68.2843,67.4092,69.1417,68.2843,67.4092,69.1417,0,0
+tqa_full,13B,Critique signals only (drop sequence score),single best passage,0.001,68.302,67.4269,69.1505,68.2799,67.4018,69.1299,68.2578,67.3738,69.1152,0.0441969,43
+tqa_full,13B,Critique signals only (drop sequence score),single best passage,0.01,68.2401,67.3473,69.0977,68.0365,67.1597,68.8881,67.9042,67.0114,68.7704,0.335897,354
 pubhealth,7B,Relevance only,summed vote,0,71.8338,68.997,74.5694,71.8338,68.997,74.5694,71.8338,68.997,74.5694,0,0
 pubhealth,7B,Relevance only,summed vote,0.001,71.8338,68.997,74.5694,71.8338,68.997,74.5694,71.8338,68.997,74.5694,0,0
 pubhealth,7B,Relevance only,summed vote,0.01,71.8338,68.997,74.5694,71.8845,69.0983,74.6201,71.9352,69.0983,74.6707,-0.101317,1
@@ -119,6 +137,12 @@ pubhealth,7B,Released rule,summed vote,0.01,71.9352,69.1996,74.6707,71.9352,69.1
 pubhealth,7B,Released rule,single best passage,0,71.7325,68.9944,74.4681,71.7325,68.9944,74.4681,71.7325,68.9944,74.4681,0,0
 pubhealth,7B,Released rule,single best passage,0.001,71.6312,68.8956,74.3668,71.7325,68.9463,74.4681,71.8338,69.0983,74.5694,-0.202634,2
 pubhealth,7B,Released rule,single best passage,0.01,71.6312,68.7943,74.3668,71.7494,68.9801,74.4685,71.8338,69.0983,74.5694,-0.202634,6
+pubhealth,7B,Critique signals only (drop sequence score),summed vote,0,71.8338,69.0957,74.5694,71.8338,69.0957,74.5694,71.8338,69.0957,74.5694,0,0
+pubhealth,7B,Critique signals only (drop sequence score),summed vote,0.001,71.8338,69.0957,74.5694,71.8338,69.0957,74.5694,71.8338,69.0957,74.5694,0,0
+pubhealth,7B,Critique signals only (drop sequence score),summed vote,0.01,71.8338,69.0957,74.5694,71.8338,69.0957,74.5694,71.8338,69.0957,74.5694,0,0
+pubhealth,7B,Critique signals only (drop sequence score),single best passage,0,71.4286,68.5917,74.1641,71.4286,68.5917,74.1641,71.4286,68.5917,74.1641,0,0
+pubhealth,7B,Critique signals only (drop sequence score),single best passage,0.001,71.4286,68.5917,74.1641,71.4286,68.5917,74.1641,71.4286,68.5917,74.1641,0,0
+pubhealth,7B,Critique signals only (drop sequence score),single best passage,0.01,71.3273,68.4904,74.0628,71.5299,68.693,74.2655,71.7325,68.8956,74.4681,-0.405268,4
 pubhealth,7B,Plain plurality vote,summed vote,0,72.1378,69.4022,74.8734,72.1378,69.4022,74.8734,72.1378,69.4022,74.8734,0,0
 pubhealth,13B,Relevance only,summed vote,0,76.1905,73.4549,78.8247,76.1905,73.4549,78.8247,76.1905,73.4549,78.8247,0,0
 pubhealth,13B,Relevance only,summed vote,0.001,76.1905,73.4549,78.8247,76.1905,73.4549,78.8247,76.1905,73.4549,78.8247,0,0
@@ -150,6 +174,12 @@ pubhealth,13B,Released rule,summed vote,0.01,76.3931,73.6575,78.926,76.3931,73.6
 pubhealth,13B,Released rule,single best passage,0,75.6839,72.9483,78.3181,75.6839,72.9483,78.3181,75.6839,72.9483,78.3181,0,0
 pubhealth,13B,Released rule,single best passage,0.001,75.6839,72.9483,78.3181,75.6332,72.8977,78.2168,75.5826,72.847,78.2168,0.101317,1
 pubhealth,13B,Released rule,single best passage,0.01,75.8865,73.151,78.5208,75.6501,72.9483,78.2675,75.3799,72.6444,78.0142,0.506586,7
+pubhealth,13B,Critique signals only (drop sequence score),summed vote,0,76.0892,73.3536,78.7234,76.0892,73.3536,78.7234,76.0892,73.3536,78.7234,0,0
+pubhealth,13B,Critique signals only (drop sequence score),summed vote,0.001,76.0892,73.3536,78.7234,76.0892,73.3536,78.7234,76.0892,73.3536,78.7234,0,0
+pubhealth,13B,Critique signals only (drop sequence score),summed vote,0.01,76.0892,73.3536,78.7234,76.0892,73.3536,78.7234,76.0892,73.3536,78.7234,0,0
+pubhealth,13B,Critique signals only (drop sequence score),single best passage,0,76.0892,73.3536,78.7234,76.0892,73.3536,78.7234,76.0892,73.3536,78.7234,0,0
+pubhealth,13B,Critique signals only (drop sequence score),single best passage,0.001,76.1905,73.4549,78.8247,76.0892,73.3536,78.6727,75.9878,73.2523,78.6221,0.202634,2
+pubhealth,13B,Critique signals only (drop sequence score),single best passage,0.01,75.9878,73.2523,78.6221,75.9372,73.2523,78.5208,75.8865,73.151,78.5208,0.101317,9
 pubhealth,13B,Plain plurality vote,summed vote,0,76.4944,73.7589,79.1287,76.4944,73.7589,79.1287,76.4944,73.7589,79.1287,0,0
 arc,7B,Relevance only,summed vote,0,67.0648,64.4198,69.7099,67.0648,64.4198,69.7099,67.0648,64.4198,69.7099,0,0
 arc,7B,Relevance only,summed vote,0.001,67.0648,64.4198,69.7099,67.0648,64.4198,69.7099,67.0648,64.4198,69.7099,0,0
@@ -181,6 +211,12 @@ arc,7B,Released rule,summed vote,0.01,67.1502,64.5051,69.7952,67.1502,64.5051,69
 arc,7B,Released rule,single best passage,0,66.8942,64.2491,69.5392,66.8942,64.2491,69.5392,66.8942,64.2491,69.5392,0,0
 arc,7B,Released rule,single best passage,0.001,66.8942,64.2491,69.5392,66.9369,64.2491,69.6246,66.9795,64.3345,69.6246,-0.0853242,1
 arc,7B,Released rule,single best passage,0.01,66.8942,64.2491,69.5392,67.0648,64.3771,69.7099,67.2355,64.5904,69.8805,-0.341297,4
+arc,7B,Critique signals only (drop sequence score),summed vote,0,67.0648,64.4198,69.7099,67.0648,64.4198,69.7099,67.0648,64.4198,69.7099,0,0
+arc,7B,Critique signals only (drop sequence score),summed vote,0.001,67.0648,64.4198,69.7099,67.0648,64.4198,69.7099,67.0648,64.4198,69.7099,0,0
+arc,7B,Critique signals only (drop sequence score),summed vote,0.01,67.0648,64.4198,69.7099,67.0648,64.4198,69.7099,67.0648,64.4198,69.7099,0,0
+arc,7B,Critique signals only (drop sequence score),single best passage,0,66.9795,64.3345,69.6246,66.9795,64.3345,69.6246,66.9795,64.3345,69.6246,0,0
+arc,7B,Critique signals only (drop sequence score),single best passage,0.001,66.8942,64.2491,69.5392,66.8942,64.2491,69.5819,66.8942,64.2491,69.6246,0,2
+arc,7B,Critique signals only (drop sequence score),single best passage,0.01,66.9795,64.3345,69.6267,67.0421,64.3828,69.7015,67.0648,64.4198,69.7952,-0.0853242,9
 arc,7B,Plain plurality vote,summed vote,0,67.1502,64.5051,69.7952,67.1502,64.5051,69.7963,67.1502,64.5051,69.7952,0,2
 arc,13B,Relevance only,summed vote,0,73.2935,70.7338,75.8532,73.2935,70.7338,75.8532,73.2935,70.7338,75.8532,0,0
 arc,13B,Relevance only,summed vote,0.001,73.3788,70.8191,75.9386,73.3362,70.8191,75.8959,73.2935,70.7338,75.8532,0.0853242,1
@@ -212,4 +248,10 @@ arc,13B,Released rule,summed vote,0.01,73.2082,70.6485,75.7679,73.2082,70.6485,7
 arc,13B,Released rule,single best passage,0,73.0375,70.4778,75.6826,73.0375,70.4778,75.6826,73.0375,70.4778,75.6826,0,0
 arc,13B,Released rule,single best passage,0.001,73.0375,70.4778,75.6826,73.0802,70.5631,75.6826,73.1229,70.5631,75.6826,-0.0853242,1
 arc,13B,Released rule,single best passage,0.01,73.2082,70.6485,75.7679,72.9664,70.4352,75.5692,72.7816,70.3072,75.4266,0.426621,7
+arc,13B,Critique signals only (drop sequence score),summed vote,0,73.2082,70.6485,75.7679,73.2082,70.6485,75.7679,73.2082,70.6485,75.7679,0,0
+arc,13B,Critique signals only (drop sequence score),summed vote,0.001,73.2082,70.6485,75.7679,73.2082,70.6485,75.7679,73.2082,70.6485,75.7679,0,0
+arc,13B,Critique signals only (drop sequence score),summed vote,0.01,73.2082,70.6485,75.7679,73.2082,70.6485,75.7679,73.2082,70.6485,75.7679,0,0
+arc,13B,Critique signals only (drop sequence score),single best passage,0,72.6962,70.1365,75.3413,72.6962,70.1365,75.3413,72.6962,70.1365,75.3413,0,0
+arc,13B,Critique signals only (drop sequence score),single best passage,0.001,72.6962,70.1365,75.3413,72.6962,70.1365,75.3413,72.6962,70.1365,75.3413,0,0
+arc,13B,Critique signals only (drop sequence score),single best passage,0.01,72.6109,70.0512,75.1706,72.6323,70.0867,75.2275,72.6109,70.0512,75.256,0,6
 arc,13B,Plain plurality vote,summed vote,0,73.2082,70.6485,75.7679,73.1655,70.6058,75.7253,73.1229,70.5631,75.6826,0.0853242,1

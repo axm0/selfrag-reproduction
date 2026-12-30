@@ -38,7 +38,7 @@ python verify/verify_paper.py --headline    # the main results table, a few seco
 python verify/verify_paper.py               # 1,253 of the 1,317 checks, about a minute
 ```
 
-The other 64 checks need the evaluation files. Rerunning the models needs a GPU. For both, see [docs/reproducing.md](docs/reproducing.md).
+63 of the other checks need the evaluation files and one needs three more public files. Rerunning the models needs a GPU. For both, see [docs/reproducing.md](docs/reproducing.md).
 
 ## What's here
 

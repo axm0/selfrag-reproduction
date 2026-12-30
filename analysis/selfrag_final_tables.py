@@ -698,7 +698,8 @@ def main():
 
             # ---- near-ties in the single signals
             scores, _ = signal_scores(run)
-            for sig in ("Relevance only", "Support only", "Utility only", "Sequence score only", "Released rule"):
+            for sig in ("Relevance only", "Support only", "Utility only", "Sequence score only", "Released rule",
+                        "Critique signals only (drop sequence score)"):
                 s_ = scores[sig]
                 srt = np.sort(np.where(sc.valid, s_, -np.inf), axis=1)
                 gap = srt[:, -1] - srt[:, -2]

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Where the empty reference strings of the two TriviaQA evaluation files come from, and what else the same
-flattening step turns into a reference (Section 5.1 and Appendix F of the paper).
+flattening step turns into a reference (Section 5 and Appendix F of the paper).
 
     TRIVIAQA_TAR=/path/triviaqa-unfiltered.tar.gz DATA_DIR=data python -I analysis/triviaqa_reference_trace.py
 

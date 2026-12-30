@@ -30,7 +30,7 @@ baseline script (`run_baseline_lm.py`).
 | Where | Behaviour | Reported |
 |---|---|---|
 | SF | A missing retrieval-token id would raise an error; this does not occur on the pinned stack | None |
-| SF | Adaptive mode without a threshold reads a variable before assignment and stops (Section 7.2 and Appendix E of the paper estimate what the test would do with the one-word correction that issue proposes) | Issue 40 |
+| SF | Adaptive mode without a threshold reads a variable before assignment and stops (Appendix E of the paper estimates what the test would do with the one-word correction that issue proposes) | Issue 40 |
 | SF | A test on the number of results, used to mean "no retrieval", misfires for always-retrieve with one passage and for adaptive mode with zero passages | Issue 50 (the error; passage count not stated) |
 | SF | An empty selected answer raises an error | None |
 | SF | The sequence term is the geometric mean of the probabilities of all sampled tokens, reflection tokens included | None |

@@ -69,7 +69,8 @@ No dataset, evaluation archive, passage or model weight is in this repository.
 ## Commands
 
 All commands run from the repository root. The analysis commands read the released per-question files and need
-`DATA_DIR` for the gold answers; the verification kit needs neither. Table numbers are those of the paper.
+`DATA_DIR` for the gold answers; the verification kit reads the same files and also runs without
+`DATA_DIR`, skipping 64 checks. Table numbers are those of the paper.
 
 | Item of the paper | Command | Saved output |
 |---|---|---|
@@ -78,7 +79,7 @@ All commands run from the repository root. The analysis commands read the releas
 | Table 4, Table F1 (scoring corrections) | same run | `defects.csv` |
 | Tables C1 and C2, Figure 2 (selection rules) | same run | `ablation.csv`; under the stricter metric `ablation_strict.csv`; `by_index.csv` |
 | Table C3 and the wider family (multiplicity) | same run | `multiplicity.csv` |
-| Table D1 (near-ties, noise) | same run | `near_ties.csv`, `signal_flatness.csv`, `noise.csv` |
+| Table D1 (near-ties, noise); the near-ties of the rule without the sequence score, Section 6 | same run | `near_ties.csv`, `signal_flatness.csv`, `noise.csv` |
 | Tables E1 and E2, Figure 3 (retrieval rule) | same run | `rule_share.csv`, `rule_accuracy.csv`, `rule_curve.csv` |
 | Appendices C and I (logged against unlogged runs, model size, effect of retrieval: Table C4) | same run | `determinism.csv`, `model_size.csv`, `retrieval_effect.csv` |
 | Table 5 (README and second configuration) and L1 to L8, Section 8, Appendix L (the Llama-2 baselines) | `python -I analysis/selfrag_baseline_tables.py` (reads `outputs/per_question/baselines/`, written by `analysis/export_baselines.py` from the raw run folders) | `outputs/tables/baselines/` (`runs.csv`, `cells.csv`, `leads.csv`, `batch_check.csv`) |
@@ -125,7 +126,7 @@ replication tables and of `baselines/runs.csv`; the other tables name dataset an
 
 | Step | Hardware | Time |
 |---|---|---|
-| `verify/verify_paper.py` | laptop (Apple M4 Max), one core, no GPU | about 60 seconds; two to three minutes with `DATA_DIR` (164 seconds with the extracted archive) |
+| `verify/verify_paper.py` | laptop (Apple M4 Max), one core, no GPU | about 60 seconds; three to five minutes with `DATA_DIR` |
 | `selfrag_final_tables.py`; `selfrag_replication_tables.py` | same | 30 seconds; 30 seconds |
 | `figures/make_figures.py`; `longform/compare_runs.py`; the other analysis scripts | same | seconds each (`triviaqa_reference_trace.py`: half a minute) |
 | 7B runs on PopQA, PubHealth, ARC-Challenge | one NVIDIA RTX 4060 Ti 16 GB, WSL2 Ubuntu 24.04 | not recorded |
@@ -193,8 +194,8 @@ replication tables and of `baselines/runs.csv`; the other tables name dataset an
   The scripts that started them on the rented machines are not; the command of every run is in its record
   (`outputs/logs/instruction_runs_info.txt`), and the package list was `env/pip_freeze_rented_gpu.txt` plus `backoff` 2.2.1. The
   7B run on ARC-Challenge has no control with the released instruction on the same GPU type (Appendix G of the paper).
-- **The baseline runs.** The record and the condensed console log of every run, the scripts, the job lists and
-  the package list of the machine are here. The script that downloaded the gated Llama-2 weights with the
+- **The baseline runs.** The record of every run, the condensed console logs of the 178 runs of the first two
+  configurations, the scripts, the job lists and the package list of the machine are here. The script that downloaded the gated Llama-2 weights with the
   runner's own access token is not, and the scripts were not run again with their folders written as variables.
 
 ## What the released files cannot reproduce

@@ -1,4 +1,4 @@
-"""Rebuild corrected reference lists for the two evaluation-file defects of Section 5.1, from the released files.
+"""Rebuild corrected reference lists for the two evaluation-file defects of Section 5, from the released files.
 
 The evaluation files are not redistributed, and neither are corrected copies of them. This script reads the
 files of the archive from DATA_DIR and writes, into OUT_DIR, copies in which

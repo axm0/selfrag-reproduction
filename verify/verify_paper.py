@@ -14,11 +14,11 @@ no analysis of analysis/: the selection rules, the two retrieval rules, the test
 are implemented again here. One file of analysis/ is loaded as data: identifier_patterns.py, the list of patterns
 by which answers are withheld, which the kit must share with the export.
 
-Besides the manuscript's numbers the kit checks the released files themselves:
+Besides the paper's numbers the kit checks the released files themselves:
     saved tables   every file under outputs/tables is compared with this kit's own recomputation, cell by cell for
                    the CSV tables (group "Saved tables"); the saved outputs of the analyses that need files which
                    are not redistributed (the original TriviaQA release, other projects' files, the token ids of
-                   the tokenizer comparison) are compared with the manuscript and, where the released runs allow,
+                   the tokenizer comparison) are compared with the paper and, where the released runs allow,
                    recomputed in part
     decisions      every <run>.json_decisions.json is read: by the retrieval-rule checks, and by a fingerprint
                    (entries, retrievals, sums of the logged log-probabilities)
@@ -1348,8 +1348,8 @@ def exp_rep_retrieval(r):
 SAVED_TABLES = [  # file under outputs/tables, rows in the released file, how each row is recomputed
     (("final", "reproduction.csv"), 20, exp_reproduction), (("final", "defects.csv"), 80, exp_defects),
     (("final", "ablation.csv"), 148, exp_ablation()), (("final", "ablation_strict.csv"), 148, exp_ablation(strict=True)),
-    (("final", "multiplicity.csv"), 15, exp_multiplicity), (("final", "signal_flatness.csv"), 50, exp_flatness),
-    (("final", "near_ties.csv"), 214, exp_near_ties), (("final", "noise.csv"), 60, exp_noise),
+    (("final", "multiplicity.csv"), 15, exp_multiplicity), (("final", "signal_flatness.csv"), 60, exp_flatness),
+    (("final", "near_ties.csv"), 256, exp_near_ties), (("final", "noise.csv"), 60, exp_noise),
     (("final", "rule_share.csv"), 50, exp_rule_share), (("final", "rule_curve.csv"), 1010, exp_rule_curve),
     (("final", "rule_accuracy.csv"), 200, exp_rule_accuracy), (("final", "model_size.csv"), 25, exp_model_size),
     (("final", "retrieval_effect.csv"), 32, exp_retrieval_effect), (("final", "by_index.csv"), 10, exp_by_index),
@@ -2625,7 +2625,7 @@ EIGHT_F = [TQF if r == TQW else TQF13 if r == TQW13 else r for r in EIGHT]   # t
 # sum of the per-question ROUGE-L values of each ASQA configuration (fingerprints of the released metric files)
 LF_ROUGE_SUMS = {BASE: 33899.075923907425, FIXA: 33953.22167042383, FIXB: 33908.74007351103, FIXAB: 33968.347487804254,
                  NEW: 33734.459693761506, B13: 34075.79189191203, B13K: 34119.519701846}
-# ---- Llama-2 baselines: the cells of Table 5 (README and second configuration) and L1 to L8 as printed (typed in from the manuscript)
+# ---- Llama-2 baselines: the cells of Table 5 (README and second configuration) and L1 to L8 as printed (typed in from the paper)
 BL_T7 = {('7B', 'popqa'): (3.1, 3.6, 1.4, 5.9, -0.9, -2.8, 1.1),
  ('7B', 'tqa7313'): (6.6, 7.9, 6.9, 8.9, 4.2, 3.2, 5.1),
  ('7B', 'tqa11313'): (6.6, 5.7, 4.9, 6.5, -0.8, -1.5, -0.1),
@@ -4760,7 +4760,7 @@ CHECKS = [
     "Sections 4 and 6, Table I1: further values",
     C("Sec 4.2", "Open-RAG's Self-RAG 13B row on ASQA (str_em 31.6, ROUGE-L 35.9; typed in) within 0.1 of ours as released / our two values", (True, True, 31.65, 35.94),
       lambda: (abs(lf_ci(B13, "str_em")[0] - 31.6) <= 0.1, abs(lf_ci(B13, "rouge")[0] - 35.9) <= 0.1, lf_ci(B13, "str_em")[0], lf_ci(B13, "rouge")[0]), (0, 0, T2, T2)),
-    C("App E", "13B citation precision a user reported in issue 4 (68.67088607594937, typed in) equals ours as released in every digit / ours and the user's recall at two decimals", (True, 58.56, 58.35),
+    C("App E", "13B citation precision a user reported in issue 4 (68.67088607594937, typed in) equals ours as released in every digit / ours and the reporter's recall at two decimals", (True, 58.56, 58.35),
       lambda: (abs(float(np.mean(lf(B13)["prec"])) - 68.67088607594937) < 1e-12, lf_ci(B13, "rec")[0], 58.35016073940123), (0, T2, T2)),
     C("Sec 6", "relevance alone against the released score, six open-domain columns: not detectably different (does not survive Holm) / significantly below / significantly above", (3, 1, 2),
       lambda: (sum(family(r)["rel"]["holm"] >= 0.05 for r in OPEN), sum(family(r)["rel"]["holm"] < 0.05 and family(r)["rel"]["diff"] < 0 for r in OPEN),
